@@ -1,0 +1,10 @@
+# Proposes updates to the SHA-pinned GitHub Actions in .github/workflows. A
+# SHA pin is safe but never moves on its own, so without this the actions
+# would quietly fall behind their security fixes. github-actions only: the
+# Python tools are pinned by hand in pyproject.toml's dev extra.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"

@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Testing / coverage
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+cover/
+htmlcov/
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project-specific
+.secrets.json
+/eidr.xml
+/tmp/
+/scratch/
+
+# Credentials (paranoia — never commit, even if renamed)
+*credentials*.json
+*secrets*.json
+*.pem
+*.key
+
+# Build artifacts
+/site/
+/.tox/
+
+# Milestone / live-test captures (contain auth-redacted response bodies;
+# useful as fixture ground truth, never repo content)
+*.log
+
+# Local to a maintainer's checkout, never repository content
+/CLAUDE.local.md
+/HANDOFF-*.md
+/EIDR-CORE-DICTIONARY.md
+/SESSION_BRIEF.md

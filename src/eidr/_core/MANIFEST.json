@@ -1,0 +1,28 @@
+{
+  "spec_version": "1.1.0",
+  "source": "https://github.com/EIDR-ID/eidr-core.git",
+  "commit": "1a32e024ecb10f2caea7999c4c40b8565c7fa47b",
+  "version": "0.97.0",
+  "package": "eidr._core",
+  "modules": [
+    "ids",
+    "mddf_json"
+  ],
+  "synced_at": "2026-12-08T23:34:01+00:00",
+  "files": {
+    "__init__.py": "cdaa7613eb25f080e7f47566eb61d7e18818155eb9b7a1081874c458900550da",
+    "_version.py": "9e14067563306aa4e491792d1fed5ad98b0067f148ae3591357c0bb35e0660af",
+    "ids/__init__.py": "c62dfbc41763a16bf544fe5df44741bfc9af09b9a94b2fb785df13568e98d430",
+    "mddf_json/__init__.py": "89c095c9200ca15cc74c43d98d7fad93441bdeeaa2006f673f7fd46b68ace55f",
+    "mddf_json/_schema.py": "782afe0690d3e908a034f714ce2e8b7c03f49985ab8b57fa8f8e3fcb70d6f238",
+    "mddf_json/schemas/eidr-2.7.0/api-common.xsd": "32ef7bfc30834f81b85d774ead3c094de53cc426fe4c688468e968a396865cca",
+    "mddf_json/schemas/eidr-2.7.0/api.xsd": "860e827b5a34cf2fbe64e7195848ac5cabc3d3025269f8ef75acff7b1b95cde2",
+    "mddf_json/schemas/eidr-2.7.0/common.xsd": "2e410e51abefb15ce3fb07bce09adaf7b0d13d9135580d6a839c2a4396c128b0",
+    "mddf_json/schemas/eidr-2.7.0/doi.xsd": "4381583d087a1fee630785c642f70f911b48ca3200ec66c1219924a24999b003",
+    "mddf_json/schemas/eidr-2.7.0/doiavs.xsd": "7e7f4c0e7383421a44a78b422f3f0c2f4e5f7d2146a43038dcecd358631678b8",
+    "mddf_json/schemas/eidr-2.7.0/iso3166a2.xsd": "f674f9d58acfd15e059212f06e4a220a74a4a9d444863c9555acbfc0a64c520c",
+    "mddf_json/schemas/eidr-2.7.0/md-v28-eidr.xsd": "1f6859a76c5c120a10d57cb2df1faf8e7e9c52ca34067ee3997973383c7da1d2",
+    "mddf_json/schemas/eidr-2.7.0/service.xsd": "08c972c92b493ff0559a9a7bee61447527d4cc95bb859279b7262f7b1261d0ec",
+    "README.md": "356b7fae3a709b98b69ef29ca8db38eaf35e8bd5fe3e689d70e271dc9da25287"
+  }
+}

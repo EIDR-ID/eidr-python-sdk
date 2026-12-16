@@ -1,0 +1,755 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EIDRToolResults>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/0000-02ED-1DCE-6AAF-99F7-M</ID>
+    
+  <IssueNumber>3</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/superparty</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-001</CreatedBy>
+    
+  <CreationDate>2024-07-27T04:39:58Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-002</LastModifiedBy>
+    
+  <LastModificationDate>2025-05-06T03:37:53Z</LastModificationDate>
+    
+  <PublicationDate>2025-05-06T03:37:53.985Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/0000-553D-3BC1-BDE9-25A3-B</ID>
+    
+  <IssueNumber>6</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/B24E-ADB7</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-003</CreatedBy>
+    
+  <CreationDate>2017-04-28T03:27:57Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-002</LastModifiedBy>
+    
+  <LastModificationDate>2025-05-10T09:51:03Z</LastModificationDate>
+    
+  <PublicationDate>2025-05-10T09:51:31.759Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/0000-0499-56AA-E3A5-FE92-J</ID>
+    
+  <IssueNumber>11</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/AD45-F060</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-004</CreatedBy>
+    
+  <CreationDate>2016-07-06T07:55:14Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-005</LastModifiedBy>
+    
+  <LastModificationDate>2024-09-19T18:48:22Z</LastModificationDate>
+    
+  <PublicationDate>2024-09-19T18:48:22.796Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/0000-043A-FEBE-F925-2E1C-7</ID>
+    
+  <IssueNumber>6</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/A929-C667</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-006</CreatedBy>
+    
+  <CreationDate>2021-10-14T17:37:53Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-005</LastModifiedBy>
+    
+  <LastModificationDate>2024-09-17T23:37:43Z</LastModificationDate>
+    
+  <PublicationDate>2024-09-17T23:37:44.229Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/000C-1A35-FF06-FE50-D8E8-L</ID>
+    
+  <IssueNumber>5</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/89CB-D6AB</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-001</CreatedBy>
+    
+  <CreationDate>2018-10-08T21:16:02Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-005</LastModifiedBy>
+    
+  <LastModificationDate>2024-09-16T06:57:34Z</LastModificationDate>
+    
+  <PublicationDate>2024-09-16T06:57:35.056Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/0005-01A0-62A9-F164-5F47-7</ID>
+    
+  <IssueNumber>8</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/F012-89FD</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-007</CreatedBy>
+    
+  <CreationDate>2018-12-22T23:23:49Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-008</LastModifiedBy>
+    
+  <LastModificationDate>2026-03-15T13:32:47Z</LastModificationDate>
+    
+  <PublicationDate>2026-03-15T13:32:49.639Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/0003-EF30-5C19-9CF8-05FE-G</ID>
+    
+  <IssueNumber>2</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/C889-DFAF</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-009</CreatedBy>
+    
+  <CreationDate>2020-01-08T07:30:24Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-005</LastModifiedBy>
+    
+  <LastModificationDate>2024-09-17T23:47:08Z</LastModificationDate>
+    
+  <PublicationDate>2024-09-17T23:47:09.419Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/0000-0000-0000-0000-0000-X</ID>
+    
+  <IssueNumber>22</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/superparty</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-010</CreatedBy>
+    
+  <CreationDate>2010-12-16T16:11:55Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-001</LastModifiedBy>
+    
+  <LastModificationDate>2025-04-25T16:42:34Z</LastModificationDate>
+    
+  <PublicationDate>2025-04-25T16:42:36.075Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/0000-0000-0000-0000-0000-X</ID>
+    
+  <IssueNumber>22</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/superparty</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-010</CreatedBy>
+    
+  <CreationDate>2010-12-16T16:11:55Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-001</LastModifiedBy>
+    
+  <LastModificationDate>2025-04-25T16:42:34Z</LastModificationDate>
+    
+  <PublicationDate>2025-04-25T16:42:36.075Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/0000-0CBC-37BB-E157-8E50-H</ID>
+    
+  <IssueNumber>4</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/7718-CB5F</Registrant>
+        
+    <MetadataAuthority>10.5237/7718-CB5F</MetadataAuthority>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-001</CreatedBy>
+    
+  <CreationDate>2025-04-04T17:05:50Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-001</LastModifiedBy>
+    
+  <LastModificationDate>2026-01-20T15:17:25Z</LastModificationDate>
+    
+  <PublicationDate>2026-01-21T06:10:12.306Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/0000-D047-3A62-6A0A-CD4B-B</ID>
+    
+  <IssueNumber>18</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/A406-32BD</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-011</CreatedBy>
+    
+  <CreationDate>2014-08-08T08:01:31Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-001</LastModifiedBy>
+    
+  <LastModificationDate>2026-01-31T06:41:04Z</LastModificationDate>
+    
+  <PublicationDate>2026-01-31T07:54:42.324Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/004C-5238-046A-B8A9-8BE4-V</ID>
+    
+  <IssueNumber>6</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/0105-38B9</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-012</CreatedBy>
+    
+  <CreationDate>2021-11-03T20:12:42Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-002</LastModifiedBy>
+    
+  <LastModificationDate>2025-05-21T22:46:47Z</LastModificationDate>
+    
+  <PublicationDate>2025-05-21T22:46:48.455Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/0000-1009-4D63-692B-152D-5</ID>
+    
+  <IssueNumber>2</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/C889-DFAF</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-013</CreatedBy>
+    
+  <CreationDate>2024-05-21T09:14:16Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-005</LastModifiedBy>
+    
+  <LastModificationDate>2024-09-09T10:27:24Z</LastModificationDate>
+    
+  <PublicationDate>2024-09-09T10:27:24.806Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/0002-7A27-7765-F644-0C0E-D</ID>
+    
+  <IssueNumber>8</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/superparty</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-001</CreatedBy>
+    
+  <CreationDate>2017-10-10T22:50:57Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-005</LastModifiedBy>
+    
+  <LastModificationDate>2024-09-20T07:42:57Z</LastModificationDate>
+    
+  <PublicationDate>2024-09-20T07:42:58.498Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/0000-07C4-6E6A-3998-3C83-L</ID>
+    
+  <IssueNumber>12</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/F012-89FD</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-007</CreatedBy>
+    
+  <CreationDate>2013-02-07T02:29:29Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-001</LastModifiedBy>
+    
+  <LastModificationDate>2025-08-17T19:20:52Z</LastModificationDate>
+    
+  <PublicationDate>2025-08-17T19:39:49.096Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/0000-485F-A427-609E-5D28-S</ID>
+    
+  <IssueNumber>3</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/A929-C667</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-006</CreatedBy>
+    
+  <CreationDate>2021-03-24T23:09:36Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-005</LastModifiedBy>
+    
+  <LastModificationDate>2024-09-15T10:18:46Z</LastModificationDate>
+    
+  <PublicationDate>2024-09-15T10:18:46.702Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/0053-2654-EACE-1F5E-D1AC-7</ID>
+    
+  <IssueNumber>8</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/F793-47B9</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-014</CreatedBy>
+    
+  <CreationDate>2012-11-15T05:07:49Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-005</LastModifiedBy>
+    
+  <LastModificationDate>2024-09-10T18:52:22Z</LastModificationDate>
+    
+  <PublicationDate>2024-09-10T18:52:23.651Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/000A-4EE6-8640-C63D-3737-7</ID>
+    
+  <IssueNumber>13</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/9DD9-E249</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-015</CreatedBy>
+    
+  <CreationDate>2012-11-15T00:48:11Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-001</LastModifiedBy>
+    
+  <LastModificationDate>2026-01-31T06:41:14Z</LastModificationDate>
+    
+  <PublicationDate>2026-01-31T07:56:33.201Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/00F5-491F-1DF8-7F83-1D33-P</ID>
+    
+  <IssueNumber>2</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/2FE2-24F2</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-016</CreatedBy>
+    
+  <CreationDate>2016-02-05T00:23:07Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-005</LastModifiedBy>
+    
+  <LastModificationDate>2024-09-19T15:26:32Z</LastModificationDate>
+    
+  <PublicationDate>2024-09-19T15:26:32.896Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/0143-E805-8251-6123-C271-2</ID>
+    
+  <IssueNumber>5</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/AD45-F060</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-017</CreatedBy>
+    
+  <CreationDate>2022-11-19T00:08:00Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-005</LastModifiedBy>
+    
+  <LastModificationDate>2024-09-24T15:14:20Z</LastModificationDate>
+    
+  <PublicationDate>2024-09-24T15:14:21.413Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/0000-5E61-F1AA-C5DA-162C-8</ID>
+    
+  <IssueNumber>4</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/C5C0-F4BC</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-018</CreatedBy>
+    
+  <CreationDate>2017-06-19T17:17:02Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-005</LastModifiedBy>
+    
+  <LastModificationDate>2024-09-21T03:52:34Z</LastModificationDate>
+    
+  <PublicationDate>2024-09-21T03:52:34.924Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/EBD3-6F85-90E0-98DF-1101-M</ID>
+    
+  <IssueNumber>18</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/AD45-F060</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-019</CreatedBy>
+    
+  <CreationDate>2011-09-15T21:41:50Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-001</LastModifiedBy>
+    
+  <LastModificationDate>2025-06-07T23:52:28Z</LastModificationDate>
+    
+  <PublicationDate>2025-06-07T23:52:32.403Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/DB80-AEE8-1CF5-03F3-7293-9</ID>
+    
+  <IssueNumber>3</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/99EC-15FD</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-020</CreatedBy>
+    
+  <CreationDate>2021-09-26T15:04:41Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-005</LastModifiedBy>
+    
+  <LastModificationDate>2024-09-05T00:19:55Z</LastModificationDate>
+    
+  <PublicationDate>2024-09-05T00:19:56.295Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/2695-92EA-0A85-10D0-9A4E-E</ID>
+    
+  <IssueNumber>16</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/superparty</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-011</CreatedBy>
+    
+  <CreationDate>2014-08-08T08:01:26Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-001</LastModifiedBy>
+    
+  <LastModificationDate>2025-04-26T19:19:20Z</LastModificationDate>
+    
+  <PublicationDate>2025-04-26T19:19:23.238Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/01AB-EC3B-26F9-179E-7FE3-I</ID>
+    
+  <IssueNumber>5</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/4641-C56E</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-021</CreatedBy>
+    
+  <CreationDate>2016-11-12T06:47:14Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-002</LastModifiedBy>
+    
+  <LastModificationDate>2025-05-13T03:05:27Z</LastModificationDate>
+    
+  <PublicationDate>2025-05-13T03:05:28.459Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/0001-798B-29E1-0C0C-3BAC-5</ID>
+    
+  <IssueNumber>2</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/4C72-BE2C</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-022</CreatedBy>
+    
+  <CreationDate>2014-01-30T20:58:15Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-005</LastModifiedBy>
+    
+  <LastModificationDate>2024-09-18T11:40:22Z</LastModificationDate>
+    
+  <PublicationDate>2024-09-18T11:40:26.238Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/0003-F8BC-024C-957A-84B2-B</ID>
+    
+  <IssueNumber>3</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/C889-DFAF</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-023</CreatedBy>
+    
+  <CreationDate>2017-07-12T07:35:12Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-001</LastModifiedBy>
+    
+  <LastModificationDate>2025-04-27T08:53:27Z</LastModificationDate>
+    
+  <PublicationDate>2025-04-27T08:53:29.435Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/0000-7ADC-D6AE-83CD-27E9-B</ID>
+    
+  <IssueNumber>5</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/BBBE-4B4A</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-024</CreatedBy>
+    
+  <CreationDate>2023-04-15T00:44:09Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-001</LastModifiedBy>
+    
+  <LastModificationDate>2025-05-16T09:03:24Z</LastModificationDate>
+    
+  <PublicationDate>2025-05-16T09:03:38.781Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/000A-2BF8-0370-CEA2-2164-X</ID>
+    
+  <IssueNumber>5</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/AD45-F060</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-017</CreatedBy>
+    
+  <CreationDate>2022-10-06T18:30:00Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-001</LastModifiedBy>
+    
+  <LastModificationDate>2025-06-04T23:31:18Z</LastModificationDate>
+    
+  <PublicationDate>2025-06-04T23:49:57.832Z</PublicationDate>
+  
+</ProvenanceMetadata>
+<ProvenanceMetadata xmlns="http://www.eidr.org/schema">
+    
+  <ID>10.5240/0099-848D-715C-D6D9-A485-I</ID>
+    
+  <IssueNumber>12</IssueNumber>
+    
+  <Status>valid</Status>
+    
+  <Administrators>
+        
+    <Registrant>10.5237/75BF-5FB9</Registrant>
+      
+  </Administrators>
+    
+  <CreatedBy>10.5238/user-025</CreatedBy>
+    
+  <CreationDate>2015-08-13T10:44:29Z</CreationDate>
+    
+  <LastModifiedBy>10.5238/user-002</LastModifiedBy>
+    
+  <LastModificationDate>2025-05-05T01:22:18Z</LastModificationDate>
+    
+  <PublicationDate>2025-05-05T01:23:45.288Z</PublicationDate>
+  
+</ProvenanceMetadata>
+</EIDRToolResults>

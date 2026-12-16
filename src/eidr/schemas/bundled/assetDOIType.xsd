@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:eidr="http://www.eidr.org/schema" targetNamespace="http://www.eidr.org/schema" elementFormDefault="qualified" attributeFormDefault="unqualified">
+	<!-- this file is the standard reference for the asset DOI in its various forms.
+	eidr-base just uses a string so it's easy to redefine.
+    common.xsd redefines it to support only the 10.5240 forms
+    bulk.xsd includes this to support the 10.5240 forms and LOCAL: as well
+    api.xsd includes common, and so doesn't need to do anything else.
+	-->
+	<xs:annotation>
+		<xs:documentation>
+		</xs:documentation>
+	</xs:annotation>
+	<xs:complexType name="baseAssetDOIType">
+		<xs:simpleContent>
+			<xs:extension base="xs:string"/>
+		</xs:simpleContent>
+	</xs:complexType>
+	<xs:complexType name="assetDOIType">
+		<xs:annotation>
+			<xs:documentation>
+				prefix is 10.5240
+				suffix is 20 hex digits, with a check digit; dashes must be every 4 characters, or not present
+				LOCAL: is a special case for bulk ingest; common.xsd redefines the type to not include it; bulk.xsd leaves it as is.
+				LOCAL: is followed by 5-128 characters form the set 0-9 a-z A-Z _ # . - ( )
+			</xs:documentation>
+		</xs:annotation>
+		<xs:simpleContent>
+			<xs:restriction base="eidr:baseAssetDOIType">
+				<xs:pattern value="10\.5240/[\dA-F]{4}-[\dA-F]{4}-[\dA-F]{4}-[\dA-F]{4}-[\dA-F]{4}-[\dA-Z]"/>
+				<xs:pattern value="10\.5240/[\dA-F]{20}[\dA-Z]"/>
+				<xs:pattern value="LOCAL:[0-9a-zA-Z_#\.\-\(\)]{1,128}"/>
+				<!-- uncomment to allow non-DOI handle prefixes -->
+				<!-- <xs:pattern value="[^/]+/[\dA-F]{4}-[\dA-F]{4}-[\dA-F]{4}-[\dA-F]{4}-[\dA-F]{4}-[\dA-Z]"/> -->
+				<!-- <xs:pattern value="[^/]+/[\dA-F]{20}[\dA-Z]"/> -->				
+			</xs:restriction>
+		</xs:simpleContent>
+	</xs:complexType>
+	<xs:simpleType name="localIDType">
+		<xs:restriction base="xs:string">
+			<xs:pattern value="LOCAL:[0-9a-zA-Z_#\.\-\(\)]{1,128}"/>
+		</xs:restriction>
+	</xs:simpleType>
+</xs:schema>

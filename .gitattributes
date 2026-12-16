@@ -1,0 +1,3 @@
+# Default for everything: keep text but normalize to LF in repo,
+# Git will convert to native on checkout for editor friendliness.
+* text=auto eol=lf

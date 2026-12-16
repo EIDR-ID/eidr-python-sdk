@@ -1,0 +1,1903 @@
+{
+  "generated_from": "XML_to_JSON-ConversionTable.xlsx",
+  "row_count": 271,
+  "paths": [
+    {
+      "xml_path": "/AliasContinuation",
+      "xml_path_dedup": "/AliasContinuation",
+      "json_key": "AliasContinuation",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/AliasContinuation/LastAliased",
+      "xml_path_dedup": "/AliasContinuation/LastAliased",
+      "json_key": "LastAliased",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/AliasContinuation/TargetOfLastAliased",
+      "xml_path_dedup": "/AliasContinuation/TargetOfLastAliased",
+      "json_key": "TargetOfLastAliased",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/AliasContinuation@xmlns",
+      "xml_path_dedup": "/AliasContinuation@xmlns",
+      "json_key": "_xmlns",
+      "is_attribute": true,
+      "is_namespace_decl": true
+    },
+    {
+      "xml_path": "/FullMetadata",
+      "xml_path_dedup": "/",
+      "json_key": "FullMetadata",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/",
+      "xml_path_dedup": "/BaseObjectData/",
+      "json_key": "BaseObjectData",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/Administrators/MetadataAuthority",
+      "xml_path_dedup": "/BaseObjectData/Administrators/MetadataAuthority",
+      "json_key": "MetadataAuthority",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/Administrators/MetadataAuthority",
+      "xml_path_dedup": "/BaseObjectData/Administrators/MetadataAuthority",
+      "json_key": "MetadataAuthority",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/Administrators/Registrant",
+      "xml_path_dedup": "/BaseObjectData/Administrators/Registrant",
+      "json_key": "Registrant",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/Administrators/Registrant",
+      "xml_path_dedup": "/BaseObjectData/Administrators/Registrant",
+      "json_key": "Registrant",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/AlternateID",
+      "xml_path_dedup": "/BaseObjectData/AlternateID",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/AlternateID@domain",
+      "xml_path_dedup": "/BaseObjectData/AlternateID@domain",
+      "json_key": "_domain",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/AlternateID@relation",
+      "xml_path_dedup": "/BaseObjectData/AlternateID@relation",
+      "json_key": "_relation",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/AlternateID@xsi:type",
+      "xml_path_dedup": "/BaseObjectData/AlternateID@xsi:type",
+      "json_key": "_type",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/AlternateResourceName",
+      "xml_path_dedup": "/BaseObjectData/AlternateResourceName",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/AlternateResourceName@lang",
+      "xml_path_dedup": "/BaseObjectData/AlternateResourceName@lang",
+      "json_key": "_lang",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/AlternateResourceName@titleClass",
+      "xml_path_dedup": "/BaseObjectData/AlternateResourceName@titleClass",
+      "json_key": "_titleClass",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/ApproximateLength",
+      "xml_path_dedup": "/BaseObjectData/ApproximateLength",
+      "json_key": "ApproximateLength",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/AssociatedOrg",
+      "xml_path_dedup": "/BaseObjectData/AssociatedOrg",
+      "json_key": "AssociatedOrg",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/AssociatedOrg/md:AlternateName",
+      "xml_path_dedup": "/BaseObjectData/AssociatedOrg/md:AlternateName",
+      "json_key": "AlternateName",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/AssociatedOrg/md:DisplayName",
+      "xml_path_dedup": "/BaseObjectData/AssociatedOrg/md:DisplayName",
+      "json_key": "DisplayName",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/AssociatedOrg@idType",
+      "xml_path_dedup": "/BaseObjectData/AssociatedOrg@idType",
+      "json_key": "_idType",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/AssociatedOrg@organizationID",
+      "xml_path_dedup": "/BaseObjectData/AssociatedOrg@organizationID",
+      "json_key": "_organizationID",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/AssociatedOrg@role",
+      "xml_path_dedup": "/BaseObjectData/AssociatedOrg@role",
+      "json_key": "_role",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/CountryOfOrigin",
+      "xml_path_dedup": "/BaseObjectData/CountryOfOrigin",
+      "json_key": "CountryOfOrigin",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/Credits",
+      "xml_path_dedup": "/BaseObjectData/Credits",
+      "json_key": "Credits",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/Credits/Actor",
+      "xml_path_dedup": "/BaseObjectData/Credits/Actor",
+      "json_key": "Actor",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/Credits/Actor/md:DisplayName",
+      "xml_path_dedup": "/BaseObjectData/Credits/Actor/md:DisplayName",
+      "json_key": "DisplayName",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/Credits/Actor/md:SortName",
+      "xml_path_dedup": "/BaseObjectData/Credits/Actor/md:SortName",
+      "json_key": "SortName",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/Credits/Director",
+      "xml_path_dedup": "/BaseObjectData/Credits/Director",
+      "json_key": "Director",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/Credits/Director/md:DisplayName",
+      "xml_path_dedup": "/BaseObjectData/Credits/Director/md:DisplayName",
+      "json_key": "DisplayName",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/Credits/Director/md:SortName",
+      "xml_path_dedup": "/BaseObjectData/Credits/Director/md:SortName",
+      "json_key": "SortName",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/Description",
+      "xml_path_dedup": "/BaseObjectData/Description",
+      "json_key": "Description",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/Description@lang",
+      "xml_path_dedup": "/BaseObjectData/Description@lang",
+      "json_key": "_lang",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/ID",
+      "xml_path_dedup": "/BaseObjectData/ID",
+      "json_key": "ID",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/Mode",
+      "xml_path_dedup": "/BaseObjectData/Mode",
+      "json_key": "Mode",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/OriginalLanguage",
+      "xml_path_dedup": "/BaseObjectData/OriginalLanguage",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/OriginalLanguage@mode",
+      "xml_path_dedup": "/BaseObjectData/OriginalLanguage@mode",
+      "json_key": "_mode",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/ReferentType",
+      "xml_path_dedup": "/BaseObjectData/ReferentType",
+      "json_key": "ReferentType",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/RegistrantExtra",
+      "xml_path_dedup": "/BaseObjectData/RegistrantExtra",
+      "json_key": "RegistrantExtra",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/ReleaseDate",
+      "xml_path_dedup": "/BaseObjectData/ReleaseDate",
+      "json_key": "ReleaseDate",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/ResourceName",
+      "xml_path_dedup": "/BaseObjectData/ResourceName",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/ResourceName@lang",
+      "xml_path_dedup": "/BaseObjectData/ResourceName@lang",
+      "json_key": "_lang",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/ResourceName@systemGenerated",
+      "xml_path_dedup": "/BaseObjectData/ResourceName@systemGenerated",
+      "json_key": "_systemGenerated",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/ResourceName@titleClass",
+      "xml_path_dedup": "/BaseObjectData/ResourceName@titleClass",
+      "json_key": "_titleClass",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/Status",
+      "xml_path_dedup": "/BaseObjectData/Status",
+      "json_key": "Status",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/StructuralType",
+      "xml_path_dedup": "/BaseObjectData/StructuralType",
+      "json_key": "StructuralType",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/VersionLanguage",
+      "xml_path_dedup": "/BaseObjectData/VersionLanguage",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/BaseObjectData/VersionLanguage@mode",
+      "xml_path_dedup": "/BaseObjectData/VersionLanguage@mode",
+      "json_key": "_mode",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata",
+      "xml_path_dedup": "/ExtraObjectMetadata",
+      "json_key": "ExtraObjectMetadata",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/AlternateContentInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/AlternateContentInfo",
+      "json_key": "AlternateContentInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/AlternateContentInfo/AlternateContentClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/AlternateContentInfo/AlternateContentClass",
+      "json_key": "AlternateContentClass",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/AlternateContentInfo/ID",
+      "xml_path_dedup": "/ExtraObjectMetadata/AlternateContentInfo/ID",
+      "json_key": "ID",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/ClipInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/ClipInfo",
+      "json_key": "ClipInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/ClipInfo/ComponentsMode",
+      "xml_path_dedup": "/ExtraObjectMetadata/ClipInfo/ComponentsMode",
+      "json_key": "ComponentsMode",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/ClipInfo/Duration",
+      "xml_path_dedup": "/ExtraObjectMetadata/ClipInfo/Duration",
+      "json_key": "Duration",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/ClipInfo/Parent",
+      "xml_path_dedup": "/ExtraObjectMetadata/ClipInfo/Parent",
+      "json_key": "Parent",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/ClipInfo/Start",
+      "xml_path_dedup": "/ExtraObjectMetadata/ClipInfo/Start",
+      "json_key": "Start",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/CompilationInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompilationInfo",
+      "json_key": "CompilationInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/CompilationInfo/CompilationClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompilationInfo/CompilationClass",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/CompilationInfo/CompilationClass@hasOtherInclusions",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompilationInfo/CompilationClass@hasOtherInclusions",
+      "json_key": "_hasOtherInclusions",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/CompilationInfo/md:Entry",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompilationInfo/md:Entry",
+      "json_key": "Entry",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/CompilationInfo/md:Entry/md:ContentID",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompilationInfo/md:Entry/md:ContentID",
+      "json_key": "ID",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/CompilationInfo/md:Entry/md:DisplayName",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompilationInfo/md:Entry/md:DisplayName",
+      "json_key": "DisplayName",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/CompilationInfo/md:Entry/md:EntryClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompilationInfo/md:Entry/md:EntryClass",
+      "json_key": "EntryClass",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/CompilationInfo/md:Entry/md:EntryNumber",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompilationInfo/md:Entry/md:EntryNumber",
+      "json_key": "EntryNumber",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/CompositeInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo",
+      "json_key": "CompositeInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/CompositeInfo/CompositeClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/CompositeClass",
+      "json_key": "CompositeClass",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/CompositeInfo/Element",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element",
+      "json_key": "Element",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/CompositeInfo/Element/ComponentsMode",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element/ComponentsMode",
+      "json_key": "ComponentsMode",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/CompositeInfo/Element/Description",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element/Description",
+      "json_key": "Description",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/CompositeInfo/Element/DestDuration",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element/DestDuration",
+      "json_key": "DestinationDuration",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/CompositeInfo/Element/DestStart",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element/DestStart",
+      "json_key": "DestinationStart",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/CompositeInfo/Element/ID",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element/ID",
+      "json_key": "ID",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/CompositeInfo/Element/OtherID",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element/OtherID",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/CompositeInfo/Element/OtherID@domain",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element/OtherID@domain",
+      "json_key": "_domain",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/CompositeInfo/Element/OtherID@relation",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element/OtherID@relation",
+      "json_key": "_relation",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/CompositeInfo/Element/OtherID@xsi:type",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element/OtherID@xsi:type",
+      "json_key": "_type",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/CompositeInfo/Element/SourceDuration",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element/SourceDuration",
+      "json_key": "SourceDuration",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/CompositeInfo/Element/SourceStart",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element/SourceStart",
+      "json_key": "SourceStart",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/EditInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/EditInfo",
+      "json_key": "EditInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/EditInfo/ColorType",
+      "xml_path_dedup": "/ExtraObjectMetadata/EditInfo/ColorType",
+      "json_key": "ColorType",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/EditInfo/EditClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/EditInfo/EditClass",
+      "json_key": "EditClass",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/EditInfo/EditDetails",
+      "xml_path_dedup": "/ExtraObjectMetadata/EditInfo/EditDetails",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/EditInfo/EditDetails@domain",
+      "xml_path_dedup": "/ExtraObjectMetadata/EditInfo/EditDetails@domain",
+      "json_key": "_domain",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/EditInfo/EditUse",
+      "xml_path_dedup": "/ExtraObjectMetadata/EditInfo/EditUse",
+      "json_key": "EditUse",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/EditInfo/MadeForRegion",
+      "xml_path_dedup": "/ExtraObjectMetadata/EditInfo/MadeForRegion",
+      "json_key": "MadeForRegion",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/EditInfo/Parent",
+      "xml_path_dedup": "/ExtraObjectMetadata/EditInfo/Parent",
+      "json_key": "Parent",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/EditInfo/ThreeD",
+      "xml_path_dedup": "/ExtraObjectMetadata/EditInfo/ThreeD",
+      "json_key": "ThreeD",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/EpisodeInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/EpisodeInfo",
+      "json_key": "EpisodeInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/EpisodeInfo/EpisodeClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/EpisodeInfo/EpisodeClass",
+      "json_key": "EpisodeClass",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/EpisodeInfo/Parent",
+      "xml_path_dedup": "/ExtraObjectMetadata/EpisodeInfo/Parent",
+      "json_key": "Parent",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/EpisodeInfo/SequenceInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/EpisodeInfo/SequenceInfo",
+      "json_key": "SequenceInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:AlternateNumber",
+      "xml_path_dedup": "/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:AlternateNumber",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:AlternateNumber@domain",
+      "xml_path_dedup": "/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:AlternateNumber@domain",
+      "json_key": "_domain",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:DistributionNumber",
+      "xml_path_dedup": "/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:DistributionNumber",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:DistributionNumber@domain",
+      "xml_path_dedup": "/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:DistributionNumber@domain",
+      "json_key": "_domain",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:HouseSequence",
+      "xml_path_dedup": "/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:HouseSequence",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:HouseSequence@domain",
+      "xml_path_dedup": "/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:HouseSequence@domain",
+      "json_key": "_domain",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/EpisodeInfo/TimeSlot",
+      "xml_path_dedup": "/ExtraObjectMetadata/EpisodeInfo/TimeSlot",
+      "json_key": "TimeSlot",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/ManifestationInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/ManifestationInfo",
+      "json_key": "ManifestationInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/ManifestationInfo/Digital",
+      "xml_path_dedup": "/ExtraObjectMetadata/ManifestationInfo/Digital",
+      "json_key": "Digital",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/ManifestationInfo/MadeForRegion",
+      "xml_path_dedup": "/ExtraObjectMetadata/ManifestationInfo/MadeForRegion",
+      "json_key": "MadeForRegion",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/ManifestationInfo/ManifestationClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/ManifestationInfo/ManifestationClass",
+      "json_key": "ManifestationClass",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/ManifestationInfo/ManifestationDetails",
+      "xml_path_dedup": "/ExtraObjectMetadata/ManifestationInfo/ManifestationDetails",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/ManifestationInfo/ManifestationDetails@domain",
+      "xml_path_dedup": "/ExtraObjectMetadata/ManifestationInfo/ManifestationDetails@domain",
+      "json_key": "_domain",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/ManifestationInfo/Parent",
+      "xml_path_dedup": "/ExtraObjectMetadata/ManifestationInfo/Parent",
+      "json_key": "Parent",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/PackagingInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/PackagingInfo",
+      "json_key": "PackagingInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/PackagingInfo/ID",
+      "xml_path_dedup": "/ExtraObjectMetadata/PackagingInfo/ID",
+      "json_key": "ID",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/PackagingInfo/PackagingClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/PackagingInfo/PackagingClass",
+      "json_key": "PackagingClass",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/PromotionInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/PromotionInfo",
+      "json_key": "PromotionInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/PromotionInfo/ID",
+      "xml_path_dedup": "/ExtraObjectMetadata/PromotionInfo/ID",
+      "json_key": "ID",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/PromotionInfo/PromotionClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/PromotionInfo/PromotionClass",
+      "json_key": "PromotionClass",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/SeasonInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeasonInfo",
+      "json_key": "SeasonInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/SeasonInfo/DateRequired",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeasonInfo/DateRequired",
+      "json_key": "DateRequired",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/SeasonInfo/EndDate",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeasonInfo/EndDate",
+      "json_key": "EndDate",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/SeasonInfo/NumberRequired",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeasonInfo/NumberRequired",
+      "json_key": "NumberRequired",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/SeasonInfo/OriginalTitleRequired",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeasonInfo/OriginalTitleRequired",
+      "json_key": "OriginalTitleRequired",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/SeasonInfo/Parent",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeasonInfo/Parent",
+      "json_key": "Parent",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/SeasonInfo/SeasonClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeasonInfo/SeasonClass",
+      "json_key": "SeasonClass",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/SeasonInfo/SequenceNumber",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeasonInfo/SequenceNumber",
+      "json_key": "SequenceNumber",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/SeriesInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeriesInfo",
+      "json_key": "SeriesInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/SeriesInfo/DateRequired",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeriesInfo/DateRequired",
+      "json_key": "DateRequired",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/SeriesInfo/EndDate",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeriesInfo/EndDate",
+      "json_key": "EndDate",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/SeriesInfo/NumberRequired",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeriesInfo/NumberRequired",
+      "json_key": "NumberRequired",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/SeriesInfo/OriginalTitleRequired",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeriesInfo/OriginalTitleRequired",
+      "json_key": "OriginalTitleRequired",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/SeriesInfo/SeriesClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeriesInfo/SeriesClass",
+      "json_key": "SeriesClass",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/SupplementalContentInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/SupplementalContentInfo",
+      "json_key": "SupplementalContentInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/SupplementalContentInfo/ID",
+      "xml_path_dedup": "/ExtraObjectMetadata/SupplementalContentInfo/ID",
+      "json_key": "ID",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata/ExtraObjectMetadata/SupplementalContentInfo/SupplementalContentClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/SupplementalContentInfo/SupplementalContentClass",
+      "json_key": "SupplementalContentClass",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/FullMetadata@xmlns",
+      "xml_path_dedup": "@xmlns",
+      "json_key": "_xmlns",
+      "is_attribute": true,
+      "is_namespace_decl": true
+    },
+    {
+      "xml_path": "/FullMetadata@xmlns:md",
+      "xml_path_dedup": "@xmlns:md",
+      "json_key": "_xmlns:md",
+      "is_attribute": true,
+      "is_namespace_decl": true
+    },
+    {
+      "xml_path": "/FullMetadata@xmlns:xsi",
+      "xml_path_dedup": "@xmlns:xsi",
+      "json_key": "_xmlns:xsi",
+      "is_attribute": true,
+      "is_namespace_decl": true
+    },
+    {
+      "xml_path": "/ProvenanceMetadata",
+      "xml_path_dedup": "/ProvenanceMetadata",
+      "json_key": "ProvenanceMetadata",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/ProvenanceMetadata/Administrators",
+      "xml_path_dedup": "/ProvenanceMetadata/Administrators",
+      "json_key": "Administrators",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/ProvenanceMetadata/Administrators/MetadataAuthority",
+      "xml_path_dedup": "/ProvenanceMetadata/Administrators/MetadataAuthority",
+      "json_key": "MetadataAuthority",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/ProvenanceMetadata/Administrators/Registrant",
+      "xml_path_dedup": "/ProvenanceMetadata/Administrators/Registrant",
+      "json_key": "Registrant",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/ProvenanceMetadata/CreatedBy",
+      "xml_path_dedup": "/ProvenanceMetadata/CreatedBy",
+      "json_key": "CreatedBy",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/ProvenanceMetadata/CreationDate",
+      "xml_path_dedup": "/ProvenanceMetadata/CreationDate",
+      "json_key": "CreationDate",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/ProvenanceMetadata/ID",
+      "xml_path_dedup": "/ProvenanceMetadata/ID",
+      "json_key": "ID",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/ProvenanceMetadata/IssueNumber",
+      "xml_path_dedup": "/ProvenanceMetadata/IssueNumber",
+      "json_key": "IssueNumber",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/ProvenanceMetadata/LastModificationDate",
+      "xml_path_dedup": "/ProvenanceMetadata/LastModificationDate",
+      "json_key": "LastModificationDate",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/ProvenanceMetadata/LastModifiedBy",
+      "xml_path_dedup": "/ProvenanceMetadata/LastModifiedBy",
+      "json_key": "LastModifiedBy",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/ProvenanceMetadata/PublicationDate",
+      "xml_path_dedup": "/ProvenanceMetadata/PublicationDate",
+      "json_key": "PublicationDate",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/ProvenanceMetadata/Status",
+      "xml_path_dedup": "/ProvenanceMetadata/Status",
+      "json_key": "Status",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/ProvenanceMetadata@xmlns",
+      "xml_path_dedup": "/ProvenanceMetadata@xmlns",
+      "json_key": "_xmlns",
+      "is_attribute": true,
+      "is_namespace_decl": true
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata",
+      "xml_path_dedup": "/",
+      "json_key": "SelfDefinedMetadata",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/",
+      "xml_path_dedup": "/BaseObjectData/",
+      "json_key": "BaseObjectData",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/AlternateID",
+      "xml_path_dedup": "/BaseObjectData/AlternateID",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/AlternateID@domain",
+      "xml_path_dedup": "/BaseObjectData/AlternateID@domain",
+      "json_key": "_domain",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/AlternateID@relation",
+      "xml_path_dedup": "/BaseObjectData/AlternateID@relation",
+      "json_key": "_relation",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/AlternateID@xsi:type",
+      "xml_path_dedup": "/BaseObjectData/AlternateID@xsi:type",
+      "json_key": "_type",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/AlternateResourceName",
+      "xml_path_dedup": "/BaseObjectData/AlternateResourceName",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/AlternateResourceName@lang",
+      "xml_path_dedup": "/BaseObjectData/AlternateResourceName@lang",
+      "json_key": "_lang",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/AlternateResourceName@titleClass",
+      "xml_path_dedup": "/BaseObjectData/AlternateResourceName@titleClass",
+      "json_key": "_titleClass",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/ApproximateLength",
+      "xml_path_dedup": "/BaseObjectData/ApproximateLength",
+      "json_key": "ApproximateLength",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/AssociatedOrg",
+      "xml_path_dedup": "/BaseObjectData/AssociatedOrg",
+      "json_key": "AssociatedOrg",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/AssociatedOrg/md:AlternateName",
+      "xml_path_dedup": "/BaseObjectData/AssociatedOrg/md:AlternateName",
+      "json_key": "AlternateName",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/AssociatedOrg/md:DisplayName",
+      "xml_path_dedup": "/BaseObjectData/AssociatedOrg/md:DisplayName",
+      "json_key": "DisplayName",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/AssociatedOrg@idType",
+      "xml_path_dedup": "/BaseObjectData/AssociatedOrg@idType",
+      "json_key": "_idType",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/AssociatedOrg@organizationID",
+      "xml_path_dedup": "/BaseObjectData/AssociatedOrg@organizationID",
+      "json_key": "_organizationID",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/AssociatedOrg@role",
+      "xml_path_dedup": "/BaseObjectData/AssociatedOrg@role",
+      "json_key": "_role",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/CountryOfOrigin",
+      "xml_path_dedup": "/BaseObjectData/CountryOfOrigin",
+      "json_key": "CountryOfOrigin",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/Credits",
+      "xml_path_dedup": "/BaseObjectData/Credits",
+      "json_key": "Credits",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/Credits/Actor",
+      "xml_path_dedup": "/BaseObjectData/Credits/Actor",
+      "json_key": "Actor",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/Credits/Actor/md:DisplayName",
+      "xml_path_dedup": "/BaseObjectData/Credits/Actor/md:DisplayName",
+      "json_key": "DisplayName",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/Credits/Actor/md:SortName",
+      "xml_path_dedup": "/BaseObjectData/Credits/Actor/md:SortName",
+      "json_key": "SortName",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/Credits/Director",
+      "xml_path_dedup": "/BaseObjectData/Credits/Director",
+      "json_key": "Director",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/Credits/Director/md:DisplayName",
+      "xml_path_dedup": "/BaseObjectData/Credits/Director/md:DisplayName",
+      "json_key": "DisplayName",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/Credits/Director/md:SortName",
+      "xml_path_dedup": "/BaseObjectData/Credits/Director/md:SortName",
+      "json_key": "SortName",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/Description",
+      "xml_path_dedup": "/BaseObjectData/Description",
+      "json_key": "Description",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/Description@lang",
+      "xml_path_dedup": "/BaseObjectData/Description@lang",
+      "json_key": "_lang",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/ID",
+      "xml_path_dedup": "/BaseObjectData/ID",
+      "json_key": "ID",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/Mode",
+      "xml_path_dedup": "/BaseObjectData/Mode",
+      "json_key": "Mode",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/OriginalLanguage",
+      "xml_path_dedup": "/BaseObjectData/OriginalLanguage",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/OriginalLanguage@mode",
+      "xml_path_dedup": "/BaseObjectData/OriginalLanguage@mode",
+      "json_key": "_mode",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/ReferentType",
+      "xml_path_dedup": "/BaseObjectData/ReferentType",
+      "json_key": "ReferentType",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/RegistrantExtra",
+      "xml_path_dedup": "/BaseObjectData/RegistrantExtra",
+      "json_key": "RegistrantExtra",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/ReleaseDate",
+      "xml_path_dedup": "/BaseObjectData/ReleaseDate",
+      "json_key": "ReleaseDate",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/ResourceName",
+      "xml_path_dedup": "/BaseObjectData/ResourceName",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/ResourceName@lang",
+      "xml_path_dedup": "/BaseObjectData/ResourceName@lang",
+      "json_key": "_lang",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/ResourceName@systemGenerated",
+      "xml_path_dedup": "/BaseObjectData/ResourceName@systemGenerated",
+      "json_key": "_systemGenerated",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/ResourceName@titleClass",
+      "xml_path_dedup": "/BaseObjectData/ResourceName@titleClass",
+      "json_key": "_titleClass",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/Status",
+      "xml_path_dedup": "/BaseObjectData/Status",
+      "json_key": "Status",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/StructuralType",
+      "xml_path_dedup": "/BaseObjectData/StructuralType",
+      "json_key": "StructuralType",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/VersionLanguage",
+      "xml_path_dedup": "/BaseObjectData/VersionLanguage",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/BaseObjectData/VersionLanguage@mode",
+      "xml_path_dedup": "/BaseObjectData/VersionLanguage@mode",
+      "json_key": "_mode",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata",
+      "xml_path_dedup": "/ExtraObjectMetadata",
+      "json_key": "ExtraObjectMetadata",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/AlternateContentInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/AlternateContentInfo",
+      "json_key": "AlternateContentInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/AlternateContentInfo/AlternateContentClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/AlternateContentInfo/AlternateContentClass",
+      "json_key": "AlternateContentClass",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/AlternateContentInfo/ID",
+      "xml_path_dedup": "/ExtraObjectMetadata/AlternateContentInfo/ID",
+      "json_key": "ID",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/ClipInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/ClipInfo",
+      "json_key": "ClipInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/ClipInfo/ComponentsMode",
+      "xml_path_dedup": "/ExtraObjectMetadata/ClipInfo/ComponentsMode",
+      "json_key": "ComponentsMode",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/ClipInfo/Duration",
+      "xml_path_dedup": "/ExtraObjectMetadata/ClipInfo/Duration",
+      "json_key": "Duration",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/ClipInfo/Parent",
+      "xml_path_dedup": "/ExtraObjectMetadata/ClipInfo/Parent",
+      "json_key": "Parent",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/ClipInfo/Start",
+      "xml_path_dedup": "/ExtraObjectMetadata/ClipInfo/Start",
+      "json_key": "Start",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/CompilationInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompilationInfo",
+      "json_key": "CompilationInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/CompilationInfo/CompilationClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompilationInfo/CompilationClass",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/CompilationInfo/CompilationClass@hasOtherInclusions",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompilationInfo/CompilationClass@hasOtherInclusions",
+      "json_key": "_hasOtherInclusions",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/CompilationInfo/md:Entry",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompilationInfo/md:Entry",
+      "json_key": "Entry",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/CompilationInfo/md:Entry/md:ContentID",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompilationInfo/md:Entry/md:ContentID",
+      "json_key": "ID",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/CompilationInfo/md:Entry/md:DisplayName",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompilationInfo/md:Entry/md:DisplayName",
+      "json_key": "DisplayName",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/CompilationInfo/md:Entry/md:EntryClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompilationInfo/md:Entry/md:EntryClass",
+      "json_key": "EntryClass",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/CompilationInfo/md:Entry/md:EntryNumber",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompilationInfo/md:Entry/md:EntryNumber",
+      "json_key": "EntryNumber",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/CompositeInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo",
+      "json_key": "CompositeInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/CompositeInfo/CompositeClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/CompositeClass",
+      "json_key": "CompositeClass",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/CompositeInfo/Element",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element",
+      "json_key": "Element",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/CompositeInfo/Element/ComponentsMode",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element/ComponentsMode",
+      "json_key": "ComponentsMode",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/CompositeInfo/Element/Description",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element/Description",
+      "json_key": "Description",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/CompositeInfo/Element/DestDuration",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element/DestDuration",
+      "json_key": "DestinationDuration",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/CompositeInfo/Element/DestStart",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element/DestStart",
+      "json_key": "DestinationStart",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/CompositeInfo/Element/ID",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element/ID",
+      "json_key": "ID",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/CompositeInfo/Element/OtherID",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element/OtherID",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/CompositeInfo/Element/OtherID@domain",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element/OtherID@domain",
+      "json_key": "_domain",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/CompositeInfo/Element/OtherID@relation",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element/OtherID@relation",
+      "json_key": "_relation",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/CompositeInfo/Element/OtherID@xsi:type",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element/OtherID@xsi:type",
+      "json_key": "_type",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/CompositeInfo/Element/SourceDuration",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element/SourceDuration",
+      "json_key": "SourceDuration",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/CompositeInfo/Element/SourceStart",
+      "xml_path_dedup": "/ExtraObjectMetadata/CompositeInfo/Element/SourceStart",
+      "json_key": "SourceStart",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/EditInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/EditInfo",
+      "json_key": "EditInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/EditInfo/ColorType",
+      "xml_path_dedup": "/ExtraObjectMetadata/EditInfo/ColorType",
+      "json_key": "ColorType",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/EditInfo/EditClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/EditInfo/EditClass",
+      "json_key": "EditClass",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/EditInfo/EditDetails",
+      "xml_path_dedup": "/ExtraObjectMetadata/EditInfo/EditDetails",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/EditInfo/EditDetails@domain",
+      "xml_path_dedup": "/ExtraObjectMetadata/EditInfo/EditDetails@domain",
+      "json_key": "_domain",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/EditInfo/EditUse",
+      "xml_path_dedup": "/ExtraObjectMetadata/EditInfo/EditUse",
+      "json_key": "EditUse",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/EditInfo/MadeForRegion",
+      "xml_path_dedup": "/ExtraObjectMetadata/EditInfo/MadeForRegion",
+      "json_key": "MadeForRegion",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/EditInfo/Parent",
+      "xml_path_dedup": "/ExtraObjectMetadata/EditInfo/Parent",
+      "json_key": "Parent",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/EditInfo/ThreeD",
+      "xml_path_dedup": "/ExtraObjectMetadata/EditInfo/ThreeD",
+      "json_key": "ThreeD",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/EpisodeInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/EpisodeInfo",
+      "json_key": "EpisodeInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/EpisodeInfo/EpisodeClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/EpisodeInfo/EpisodeClass",
+      "json_key": "EpisodeClass",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/EpisodeInfo/Parent",
+      "xml_path_dedup": "/ExtraObjectMetadata/EpisodeInfo/Parent",
+      "json_key": "Parent",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/EpisodeInfo/SequenceInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/EpisodeInfo/SequenceInfo",
+      "json_key": "SequenceInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:AlternateNumber",
+      "xml_path_dedup": "/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:AlternateNumber",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:AlternateNumber@domain",
+      "xml_path_dedup": "/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:AlternateNumber@domain",
+      "json_key": "_domain",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:DistributionNumber",
+      "xml_path_dedup": "/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:DistributionNumber",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:DistributionNumber@domain",
+      "xml_path_dedup": "/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:DistributionNumber@domain",
+      "json_key": "_domain",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:HouseSequence",
+      "xml_path_dedup": "/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:HouseSequence",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:HouseSequence@domain",
+      "xml_path_dedup": "/ExtraObjectMetadata/EpisodeInfo/SequenceInfo/md:HouseSequence@domain",
+      "json_key": "_domain",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/EpisodeInfo/TimeSlot",
+      "xml_path_dedup": "/ExtraObjectMetadata/EpisodeInfo/TimeSlot",
+      "json_key": "TimeSlot",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/ManifestationInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/ManifestationInfo",
+      "json_key": "ManifestationInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/ManifestationInfo/Digital",
+      "xml_path_dedup": "/ExtraObjectMetadata/ManifestationInfo/Digital",
+      "json_key": "Digital",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/ManifestationInfo/MadeForRegion",
+      "xml_path_dedup": "/ExtraObjectMetadata/ManifestationInfo/MadeForRegion",
+      "json_key": "MadeForRegion",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/ManifestationInfo/ManifestationClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/ManifestationInfo/ManifestationClass",
+      "json_key": "ManifestationClass",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/ManifestationInfo/ManifestationDetails",
+      "xml_path_dedup": "/ExtraObjectMetadata/ManifestationInfo/ManifestationDetails",
+      "json_key": "value",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/ManifestationInfo/ManifestationDetails@domain",
+      "xml_path_dedup": "/ExtraObjectMetadata/ManifestationInfo/ManifestationDetails@domain",
+      "json_key": "_domain",
+      "is_attribute": true,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/ManifestationInfo/Parent",
+      "xml_path_dedup": "/ExtraObjectMetadata/ManifestationInfo/Parent",
+      "json_key": "Parent",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/PackagingInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/PackagingInfo",
+      "json_key": "PackagingInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/PackagingInfo/ID",
+      "xml_path_dedup": "/ExtraObjectMetadata/PackagingInfo/ID",
+      "json_key": "ID",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/PackagingInfo/PackagingClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/PackagingInfo/PackagingClass",
+      "json_key": "PackagingClass",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/PromotionInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/PromotionInfo",
+      "json_key": "PromotionInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/PromotionInfo/ID",
+      "xml_path_dedup": "/ExtraObjectMetadata/PromotionInfo/ID",
+      "json_key": "ID",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/PromotionInfo/PromotionClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/PromotionInfo/PromotionClass",
+      "json_key": "PromotionClass",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/SeasonInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeasonInfo",
+      "json_key": "SeasonInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/SeasonInfo/DateRequired",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeasonInfo/DateRequired",
+      "json_key": "DateRequired",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/SeasonInfo/EndDate",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeasonInfo/EndDate",
+      "json_key": "EndDate",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/SeasonInfo/NumberRequired",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeasonInfo/NumberRequired",
+      "json_key": "NumberRequired",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/SeasonInfo/OriginalTitleRequired",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeasonInfo/OriginalTitleRequired",
+      "json_key": "OriginalTitleRequired",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/SeasonInfo/Parent",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeasonInfo/Parent",
+      "json_key": "Parent",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/SeasonInfo/SeasonClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeasonInfo/SeasonClass",
+      "json_key": "SeasonClass",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/SeasonInfo/SequenceNumber",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeasonInfo/SequenceNumber",
+      "json_key": "SequenceNumber",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/SeriesInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeriesInfo",
+      "json_key": "SeriesInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/SeriesInfo/DateRequired",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeriesInfo/DateRequired",
+      "json_key": "DateRequired",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/SeriesInfo/EndDate",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeriesInfo/EndDate",
+      "json_key": "EndDate",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/SeriesInfo/NumberRequired",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeriesInfo/NumberRequired",
+      "json_key": "NumberRequired",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/SeriesInfo/OriginalTitleRequired",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeriesInfo/OriginalTitleRequired",
+      "json_key": "OriginalTitleRequired",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/SeriesInfo/SeriesClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/SeriesInfo/SeriesClass",
+      "json_key": "SeriesClass",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/SupplementalContentInfo",
+      "xml_path_dedup": "/ExtraObjectMetadata/SupplementalContentInfo",
+      "json_key": "SupplementalContentInfo",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/SupplementalContentInfo/ID",
+      "xml_path_dedup": "/ExtraObjectMetadata/SupplementalContentInfo/ID",
+      "json_key": "ID",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata/ExtraObjectMetadata/SupplementalContentInfo/SupplementalContentClass",
+      "xml_path_dedup": "/ExtraObjectMetadata/SupplementalContentInfo/SupplementalContentClass",
+      "json_key": "SupplementalContentClass",
+      "is_attribute": false,
+      "is_namespace_decl": false
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata@xmlns",
+      "xml_path_dedup": "@xmlns",
+      "json_key": "_xmlns",
+      "is_attribute": true,
+      "is_namespace_decl": true
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata@xmlns:md",
+      "xml_path_dedup": "@xmlns:md",
+      "json_key": "_xmlns:md",
+      "is_attribute": true,
+      "is_namespace_decl": true
+    },
+    {
+      "xml_path": "/SelfDefinedMetadata@xmlns:xsi",
+      "xml_path_dedup": "@xmlns:xsi",
+      "json_key": "_xmlns:xsi",
+      "is_attribute": true,
+      "is_namespace_decl": true
+    }
+  ]
+}

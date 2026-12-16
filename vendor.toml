@@ -1,0 +1,16 @@
+# eidr-core vendoring manifest (eidr-core specs/vendoring.md 1.1.0).
+#
+# The SDK cannot depend on eidr-core (eidr-core depends on THIS package), so the
+# one implementation of the EIDR ID rules is copied in mechanically, pinned by
+# commit, and checked in CI:
+#
+#   python -m eidr_core.vendor sync  --config vendor.toml     # refresh (needs eidr-core as a TOOL)
+#   python -m eidr_core.vendor check --config vendor.toml     # CI gate: exit 1 on drift
+#
+# src/eidr/_core is GENERATED and read-only: fix in eidr-core, move the pin.
+[vendor]
+source  = "https://github.com/EIDR-ID/eidr-core.git"
+commit  = "1a32e024ecb10f2caea7999c4c40b8565c7fa47b"
+target  = "src/eidr/_core"
+package = "eidr._core"
+modules = ["ids", "mddf_json"]

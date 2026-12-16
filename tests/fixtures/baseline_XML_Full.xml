@@ -1,0 +1,2675 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<EIDRToolResults>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/0000-02ED-1DCE-6AAF-99F7-M</ID>
+        
+    <StructuralType>Abstraction</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>Series</ReferentType>
+        
+    <ResourceName lang="en">Election: Pilot</ResourceName>
+        
+    <OriginalLanguage mode="Audio">en</OriginalLanguage>
+        
+    <AssociatedOrg role="producer">
+            
+      <md:DisplayName>Stained Iris Productions</md:DisplayName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>2016</ReleaseDate>
+        
+    <CountryOfOrigin>XX</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT0M</ApproximateLength>
+        
+    <AlternateID domain="fabricorigin.com" xsi:type="Proprietary">Show/47194</AlternateID>
+        
+    <AlternateID xsi:type="IMDB">tt5821900</AlternateID>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gwt84b</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/superparty</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Actor>
+                
+        <md:DisplayName>Kirin Kim</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Elise Metcalf</md:DisplayName>
+              
+      </Actor>
+          
+    </Credits>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <SeriesInfo>
+            
+      <NumberRequired>false</NumberRequired>
+          
+    </SeriesInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/0000-553D-3BC1-BDE9-25A3-B</ID>
+        
+    <StructuralType>Abstraction</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>Season</ReferentType>
+        
+    <ResourceName lang="fr" systemGenerated="true" titleClass="series numeric">La Minute Vieille: Season 5</ResourceName>
+        
+    <OriginalLanguage mode="Audio">fr</OriginalLanguage>
+        
+    <AssociatedOrg role="producer">
+            
+      <md:DisplayName>LM Productions</md:DisplayName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>2016</ReleaseDate>
+        
+    <CountryOfOrigin>FR</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT0M</ApproximateLength>
+        
+    <AlternateID domain="allocine.fr/season" xsi:type="Proprietary">29214</AlternateID>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gpx7n7</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/B24E-ADB7</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Actor>
+                
+        <md:DisplayName>Claudine Acs</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Sophie Sam</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Michèle Hery</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Anna Strelva</md:DisplayName>
+              
+      </Actor>
+          
+    </Credits>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <SeasonInfo>
+            
+      <Parent>10.5240/4A4D-FE48-BAE8-477D-D31D-0</Parent>
+            
+      <SequenceNumber>5</SequenceNumber>
+          
+    </SeasonInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/0000-0499-56AA-E3A5-FE92-J</ID>
+        
+    <StructuralType>Abstraction</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>TV</ReferentType>
+        
+    <ResourceName lang="en" systemGenerated="true" titleClass="series numeric">Live with Kelly and Ryan: Season 18: Episode 4282</ResourceName>
+        
+    <OriginalLanguage mode="Audio">en</OriginalLanguage>
+        
+    <AssociatedOrg idType="EIDRPartyID" organizationID="10.5237/ECC1-684E" role="producer">
+            
+      <md:DisplayName>Buena Vista Television</md:DisplayName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>2005</ReleaseDate>
+        
+    <CountryOfOrigin>US</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT1H0M</ApproximateLength>
+        
+    <AlternateID domain="disney.com/ProductID" xsi:type="Proprietary">98066</AlternateID>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gpx7np</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/AD45-F060</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Actor>
+                
+        <md:DisplayName>Regis Philbin</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Kelly Ripa</md:DisplayName>
+              
+      </Actor>
+          
+    </Credits>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <EpisodeInfo>
+            
+      <Parent>10.5240/1642-86F6-F203-EE39-9CBF-Q</Parent>
+            
+      <SequenceInfo>
+                
+        <md:DistributionNumber>4282</md:DistributionNumber>
+              
+      </SequenceInfo>
+          
+    </EpisodeInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/0000-043A-FEBE-F925-2E1C-7</ID>
+        
+    <StructuralType>Performance</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>TV</ReferentType>
+        
+    <ResourceName lang="en" systemGenerated="true" titleClass="series numeric">Judge Mathis: Season 19: Episode 11</ResourceName>
+        
+    <OriginalLanguage mode="Audio" type="primary">en</OriginalLanguage>
+        
+    <AssociatedOrg idType="EIDRPartyID" organizationID="10.5237/A929-C667" role="distributor">
+            
+      <md:DisplayName>Warner Bros</md:DisplayName>
+            
+      <md:AlternateName>WB</md:AlternateName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>2017</ReleaseDate>
+        
+    <CountryOfOrigin>US</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT44M</ApproximateLength>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gzt6gz</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/A929-C667</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Actor>
+                
+        <md:DisplayName>Greg Mathis</md:DisplayName>
+              
+      </Actor>
+          
+    </Credits>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <EditInfo>
+            
+      <Parent>10.5240/75FE-1FC4-14BA-1B8A-B853-X</Parent>
+            
+      <EditUse>Broadcast</EditUse>
+            
+      <EditClass>Original</EditClass>
+            
+      <MadeForRegion>Domestic</MadeForRegion>
+            
+      <ColorType>color</ColorType>
+            
+      <ThreeD>false</ThreeD>
+          
+    </EditInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/000C-1A35-FF06-FE50-D8E8-L</ID>
+        
+    <StructuralType>Performance</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>TV</ReferentType>
+        
+    <ResourceName lang="en">Joy</ResourceName>
+        
+    <OriginalLanguage mode="Audio" type="primary">en</OriginalLanguage>
+        
+    <AssociatedOrg idType="EIDRPartyID" organizationID="10.5237/89CB-D6AB" role="producer">
+            
+      <md:DisplayName>Austin PBS</md:DisplayName>
+            
+      <md:AlternateName>KLRU</md:AlternateName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>1999</ReleaseDate>
+        
+    <CountryOfOrigin>US</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT8M52.03S</ApproximateLength>
+        
+    <AlternateID domain="klru.org" xsi:type="Proprietary">ACL024_04B_EM_SS_05</AlternateID>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gpx79n</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/89CB-D6AB</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Director>
+                
+        <md:DisplayName>Gary Menotti</md:DisplayName>
+              
+      </Director>
+            
+      <Actor>
+                
+        <md:DisplayName>Lucinda Williams</md:DisplayName>
+              
+      </Actor>
+          
+    </Credits>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <ClipInfo>
+            
+      <Parent>10.5240/9F86-CD04-2E46-B512-B929-9</Parent>
+            
+      <ComponentsMode>AudioVisual</ComponentsMode>
+            
+      <Start>PT47M1.23S</Start>
+            
+      <Duration>PT8M52.03S</Duration>
+          
+    </ClipInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/0005-01A0-62A9-F164-5F47-7</ID>
+        
+    <StructuralType>Digital</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>TV</ReferentType>
+        
+    <ResourceName lang="en">The Macon 7</ResourceName>
+        
+    <OriginalLanguage mode="Audio">en</OriginalLanguage>
+        
+    <VersionLanguage mode="Audio">pt-BR</VersionLanguage>
+        
+    <AssociatedOrg idType="EIDRPartyID" organizationID="10.5237/DB4F-2450" role="producer">
+            
+      <md:DisplayName>Sony Pictures Television</md:DisplayName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>2016-03-09</ReleaseDate>
+        
+    <CountryOfOrigin>US</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT55M44S</ApproximateLength>
+        
+    <AlternateID domain="spe.sony.com/IMFBarcode" relation="IsSameAs" xsi:type="Proprietary">IMF10583226</AlternateID>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gpx7v8</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/F012-89FD</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Director>
+                
+        <md:DisplayName>Anthony Hemingway</md:DisplayName>
+              
+      </Director>
+            
+      <Actor>
+                
+        <md:DisplayName>Aldis Hodge</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Jurnee Smollett-Bell</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Christopher Meloni</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Jussie Smollett</md:DisplayName>
+              
+      </Actor>
+          
+    </Credits>
+        
+    <Description lang="en">IMF Localization Master</Description>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <ManifestationInfo>
+            
+      <Parent>10.5240/4544-EA98-4186-0EFB-1243-P</Parent>
+            
+      <ManifestationClass>UHD</ManifestationClass>
+            
+      <ManifestationDetails domain="spe.sony.com">16x9 FF 1.78</ManifestationDetails>
+            
+      <ManifestationDetails domain="spe.sony.com">REC.709</ManifestationDetails>
+          
+    </ManifestationInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/0003-EF30-5C19-9CF8-05FE-G</ID>
+        
+    <StructuralType>Abstraction</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>Compilation</ReferentType>
+        
+    <ResourceName lang="en">Little Baby Bum: Underwater Season 1</ResourceName>
+        
+    <OriginalLanguage mode="Audio" type="primary">en</OriginalLanguage>
+        
+    <AssociatedOrg role="producer">
+            
+      <md:DisplayName>Moonbug</md:DisplayName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>2014</ReleaseDate>
+        
+    <CountryOfOrigin>GB</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT4M</ApproximateLength>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gpx7t3</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/C889-DFAF</Registrant>
+          
+    </Administrators>
+        
+    <Description lang="en">Distribution bundle: Underwater Volume 1</Description>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <CompilationInfo>
+            
+      <md:Entry>
+                
+        <md:DisplayName>10 Little Babies Version 3 (Waterpark)</md:DisplayName>
+                
+        <md:EntryNumber>1</md:EntryNumber>
+                
+        <md:EntryClass>Episode</md:EntryClass>
+                
+        <md:ContentID>10.5240/2C45-1F6A-8AEF-8916-2DA3-Q</md:ContentID>
+              
+      </md:Entry>
+            
+      <md:Entry>
+                
+        <md:DisplayName>5 Little Ducks</md:DisplayName>
+                
+        <md:EntryNumber>2</md:EntryNumber>
+                
+        <md:EntryClass>Episode</md:EntryClass>
+                
+        <md:ContentID>10.5240/B248-A86D-4D55-CA96-E59E-2</md:ContentID>
+              
+      </md:Entry>
+            
+      <md:Entry>
+                
+        <md:DisplayName>Crocodile Song</md:DisplayName>
+                
+        <md:EntryNumber>3</md:EntryNumber>
+                
+        <md:EntryClass>Episode</md:EntryClass>
+                
+        <md:ContentID>10.5240/C7D6-A6A5-A958-1D59-EEED-I</md:ContentID>
+              
+      </md:Entry>
+            
+      <md:Entry>
+                
+        <md:DisplayName>Halloween Shark</md:DisplayName>
+                
+        <md:EntryNumber>4</md:EntryNumber>
+                
+        <md:EntryClass>Episode</md:EntryClass>
+                
+        <md:ContentID>10.5240/1BD6-B3C2-2934-4292-B837-0</md:ContentID>
+              
+      </md:Entry>
+            
+      <md:Entry>
+                
+        <md:DisplayName>Row Row Row Your Boat Version 2</md:DisplayName>
+                
+        <md:EntryNumber>5</md:EntryNumber>
+                
+        <md:EntryClass>Episode</md:EntryClass>
+                
+        <md:ContentID>10.5240/7F30-ADBB-EFB1-89E7-C257-1</md:ContentID>
+              
+      </md:Entry>
+            
+      <md:Entry>
+                
+        <md:DisplayName>Row Row Row Your Boat Version 3</md:DisplayName>
+                
+        <md:EntryNumber>6</md:EntryNumber>
+                
+        <md:EntryClass>Episode</md:EntryClass>
+                
+        <md:ContentID>10.5240/255B-66F6-94AA-0AA0-790D-E</md:ContentID>
+              
+      </md:Entry>
+            
+      <md:Entry>
+                
+        <md:DisplayName>Swimming Song</md:DisplayName>
+                
+        <md:EntryNumber>7</md:EntryNumber>
+                
+        <md:EntryClass>Episode</md:EntryClass>
+                
+        <md:ContentID>10.5240/8541-1C87-973E-FDEE-AB27-2</md:ContentID>
+              
+      </md:Entry>
+            
+      <md:Entry>
+                
+        <md:DisplayName>The Little Mermaid</md:DisplayName>
+                
+        <md:EntryNumber>8</md:EntryNumber>
+                
+        <md:EntryClass>Episode</md:EntryClass>
+                
+        <md:ContentID>10.5240/2820-E434-51C7-DF3B-3C84-F</md:ContentID>
+              
+      </md:Entry>
+            
+      <md:Entry>
+                
+        <md:DisplayName>10 Little Animals (From The Sea)</md:DisplayName>
+                
+        <md:EntryNumber>9</md:EntryNumber>
+                
+        <md:EntryClass>Episode</md:EntryClass>
+                
+        <md:ContentID>10.5240/2789-C1D4-BF68-96B6-73F6-O</md:ContentID>
+              
+      </md:Entry>
+            
+      <md:Entry>
+                
+        <md:DisplayName>Frogs Lifecycle</md:DisplayName>
+                
+        <md:EntryNumber>10</md:EntryNumber>
+                
+        <md:EntryClass>Episode</md:EntryClass>
+                
+        <md:ContentID>10.5240/13B5-07A0-A4EB-81A6-F244-T</md:ContentID>
+              
+      </md:Entry>
+            
+      <md:Entry>
+                
+        <md:DisplayName>Tropical Corals</md:DisplayName>
+                
+        <md:EntryNumber>11</md:EntryNumber>
+                
+        <md:EntryClass>Episode</md:EntryClass>
+                
+        <md:ContentID>10.5240/9D76-FCC1-FB7A-D440-1069-0</md:ContentID>
+              
+      </md:Entry>
+            
+      <md:CompilationClass>Season</md:CompilationClass>
+          
+    </CompilationInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/0000-0000-0000-0000-0000-X</ID>
+        
+    <StructuralType>Restricted</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>Web</ReferentType>
+        
+    <ResourceName lang="en">EIDR Tombstone Object</ResourceName>
+        
+    <OriginalLanguage mode="Visual">zxx</OriginalLanguage>
+        
+    <AssociatedOrg idType="EIDRPartyID" organizationID="10.5237/superparty" role="producer">
+            
+      <md:DisplayName>EIDR Operations</md:DisplayName>
+            
+      <md:SortName>EIDR Operations</md:SortName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>0001</ReleaseDate>
+        
+    <CountryOfOrigin>XX</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT0S</ApproximateLength>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gpx7nn</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/superparty</Registrant>
+          
+    </Administrators>
+        
+    <Description lang="en">This object serves as the alias target for deleted objects.</Description>
+      
+  </BaseObjectData>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/0000-0000-0000-0000-0000-X</ID>
+        
+    <StructuralType>Restricted</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>Web</ReferentType>
+        
+    <ResourceName lang="en">EIDR Tombstone Object</ResourceName>
+        
+    <OriginalLanguage mode="Visual">zxx</OriginalLanguage>
+        
+    <AssociatedOrg idType="EIDRPartyID" organizationID="10.5237/superparty" role="producer">
+            
+      <md:DisplayName>EIDR Operations</md:DisplayName>
+            
+      <md:SortName>EIDR Operations</md:SortName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>0001</ReleaseDate>
+        
+    <CountryOfOrigin>XX</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT0S</ApproximateLength>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gpx7nn</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/superparty</Registrant>
+          
+    </Administrators>
+        
+    <Description lang="en">This object serves as the alias target for deleted objects.</Description>
+      
+  </BaseObjectData>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/0000-0CBC-37BB-E157-8E50-H</ID>
+        
+    <StructuralType>Abstraction</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>TV</ReferentType>
+        
+    <ResourceName lang="en">Francis Bacon</ResourceName>
+        
+    <OriginalLanguage mode="Audio">und</OriginalLanguage>
+        
+    <AssociatedOrg role="distributor">
+            
+      <md:DisplayName>Stephen Crowe</md:DisplayName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>2012-08-01</ReleaseDate>
+        
+    <CountryOfOrigin>GB</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT2H0M</ApproximateLength>
+        
+    <AlternateID domain="operaonvideo.com" relation="IsSameAs" xsi:type="Proprietary">56267</AlternateID>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/g9cq5m</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/7718-CB5F</Registrant>
+            
+      <MetadataAuthority>10.5237/7718-CB5F</MetadataAuthority>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Director>
+                
+        <md:DisplayName>Stephen Crowe</md:DisplayName>
+              
+      </Director>
+            
+      <Actor>
+                
+        <md:DisplayName>Christopher Killerby</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Oliver Brignall</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Elspeth Wilkes</md:DisplayName>
+              
+      </Actor>
+          
+    </Credits>
+        
+    <RegistrantExtra>LE:True;ED:2012-08-01:AL:Pro;</RegistrantExtra>
+        
+    <Description lang="en">Crowe Stephen: Staged Opera Live</Description>
+      
+  </BaseObjectData>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/0000-D047-3A62-6A0A-CD4B-B</ID>
+        
+    <StructuralType>Abstraction</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>Movie</ReferentType>
+        
+    <ResourceName lang="en">Happy-End am Wolfgangsee</ResourceName>
+        
+    <AlternateResourceName lang="de">00-Sex am Wolfgangsee</AlternateResourceName>
+        
+    <AlternateResourceName lang="en" titleClass="internal">00-Sex at Lake Wolfgang</AlternateResourceName>
+        
+    <AlternateResourceName lang="de">Happy-End in St. Gilgen</AlternateResourceName>
+        
+    <AlternateResourceName lang="en" titleClass="internal">Happy ending in St. Gilgen</AlternateResourceName>
+        
+    <OriginalLanguage mode="Audio">de</OriginalLanguage>
+        
+    <AssociatedOrg role="producer">
+            
+      <md:DisplayName>Constantin Film</md:DisplayName>
+          
+    </AssociatedOrg>
+        
+    <AssociatedOrg role="producer">
+            
+      <md:DisplayName>MCP Sound &amp; Media AG</md:DisplayName>
+          
+    </AssociatedOrg>
+        
+    <AssociatedOrg role="producer">
+            
+      <md:DisplayName>Neue Delta</md:DisplayName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>1966-10-21</ReleaseDate>
+        
+    <CountryOfOrigin>AT</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT1H26M</ApproximateLength>
+        
+    <AlternateID domain="veronicamagazine.nl" xsi:type="Proprietary">754964</AlternateID>
+        
+    <AlternateID relation="IsSameAs" xsi:type="IMDB">tt0060041</AlternateID>
+        
+    <AlternateID domain="wikidata.org" xsi:type="Proprietary">Q161193</AlternateID>
+        
+    <AlternateID domain="kinopoisk.ru" xsi:type="Proprietary">251172</AlternateID>
+        
+    <AlternateID domain="csfd.cz" xsi:type="Proprietary">120310</AlternateID>
+        
+    <AlternateID domain="themoviedb.org/movie" xsi:type="Proprietary">261995</AlternateID>
+        
+    <AlternateID domain="internetvideoarchive.com" relation="Deprecated" xsi:type="Proprietary">Movie/198236</AlternateID>
+        
+    <AlternateID domain="ofdb.de" xsi:type="Proprietary">19016</AlternateID>
+        
+    <AlternateID domain="firstcenturyofcinema.com" xsi:type="Proprietary">516</AlternateID>
+        
+    <AlternateID domain="fabricorigin.com" xsi:type="Proprietary">Movie/198236</AlternateID>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gpx7pr</AlternateID>
+        
+    <AlternateID domain="bb-media.com" xsi:type="Proprietary">45cebcccd676d1889a1fb23f21b4a643</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/A406-32BD</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Director>
+                
+        <md:DisplayName>Franz Antel</md:DisplayName>
+              
+      </Director>
+            
+      <Actor>
+                
+        <md:DisplayName>Hans-Jürgen Bäumler</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Gunther Philipp</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Waltraut Haas</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Helga Anders</md:DisplayName>
+              
+      </Actor>
+          
+    </Credits>
+      
+  </BaseObjectData>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/004C-5238-046A-B8A9-8BE4-V</ID>
+        
+    <StructuralType>Abstraction</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>Series</ReferentType>
+        
+    <ResourceName lang="ru" titleClass="transliterated">Zvezda plenitel'nogo schast'ya</ResourceName>
+        
+    <AlternateResourceName lang="ru">Звезда пленительного счастья</AlternateResourceName>
+        
+    <AlternateResourceName lang="en" titleClass="internal">The star of captivating happiness</AlternateResourceName>
+        
+    <OriginalLanguage mode="Audio">ru</OriginalLanguage>
+        
+    <ReleaseDate>1975</ReleaseDate>
+        
+    <CountryOfOrigin>SUHH</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT0M</ApproximateLength>
+        
+    <AlternateID domain="thetvdb.com/series" relation="IsSameAs" xsi:type="Proprietary">402938</AlternateID>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/g4wjsp</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/0105-38B9</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Actor>
+                
+        <md:DisplayName>Irina Kupchenko</md:DisplayName>
+                
+        <md:SortName>Ирина Купченко</md:SortName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Alexey Batalov</md:DisplayName>
+                
+        <md:SortName>Алексей Баталов</md:SortName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Natalia Bondarchuk</md:DisplayName>
+                
+        <md:SortName>Наталья Бондарчук</md:SortName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Oleg Strizhenov</md:DisplayName>
+                
+        <md:SortName>Олег Стриженов</md:SortName>
+              
+      </Actor>
+          
+    </Credits>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <SeriesInfo>
+            
+      <NumberRequired>false</NumberRequired>
+          
+    </SeriesInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/0000-1009-4D63-692B-152D-5</ID>
+        
+    <StructuralType>Abstraction</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>Series</ReferentType>
+        
+    <ResourceName lang="en">Motel Paradis</ResourceName>
+        
+    <OriginalLanguage mode="Audio" type="primary">fr</OriginalLanguage>
+        
+    <AssociatedOrg role="producer">
+            
+      <md:DisplayName>Zone3</md:DisplayName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>2022</ReleaseDate>
+        
+    <CountryOfOrigin>CA</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT45M</ApproximateLength>
+        
+    <AlternateID relation="IsSameAs" xsi:type="IMDB">tt22746654</AlternateID>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gvhjw7</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/C889-DFAF</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Director>
+                
+        <md:DisplayName>Sophie Deraspe</md:DisplayName>
+              
+      </Director>
+            
+      <Actor>
+                
+        <md:DisplayName>Nahéma Ricci</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Stéphane Gagnon</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Vivi-Anne Riel</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Isabelle Guérard</md:DisplayName>
+              
+      </Actor>
+          
+    </Credits>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <SeriesInfo>
+            
+      <SeriesClass>Episodic</SeriesClass>
+            
+      <NumberRequired>true</NumberRequired>
+            
+      <DateRequired>false</DateRequired>
+            
+      <OriginalTitleRequired>false</OriginalTitleRequired>
+          
+    </SeriesInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/0002-7A27-7765-F644-0C0E-D</ID>
+        
+    <StructuralType>Abstraction</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>Season</ReferentType>
+        
+    <ResourceName lang="en" systemGenerated="true" titleClass="series numeric">Fat Albert and the Cosby Kids: Season 8</ResourceName>
+        
+    <AlternateResourceName lang="en" titleClass="broadcast">The Adventures of Fat Albert and the Cosby Kids</AlternateResourceName>
+        
+    <OriginalLanguage mode="Audio" type="primary">en</OriginalLanguage>
+        
+    <AssociatedOrg idType="EIDRPartyID" organizationID="10.5237/E54A-FA6D" role="broadcaster">
+            
+      <md:DisplayName>CBS</md:DisplayName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>1984</ReleaseDate>
+        
+    <CountryOfOrigin>US</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT25M</ApproximateLength>
+        
+    <AlternateID domain="tivo.com" relation="Other" xsi:type="Proprietary">See-TiVo</AlternateID>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gpx7sc</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/superparty</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Actor>
+                
+        <md:DisplayName>Bill Cosby</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Erika Scheimer</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Eric Suter</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Gerald Edwards</md:DisplayName>
+              
+      </Actor>
+          
+    </Credits>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <SeasonInfo>
+            
+      <Parent>10.5240/77D6-E278-3348-E2FC-0C28-H</Parent>
+            
+      <EndDate>1985</EndDate>
+            
+      <NumberRequired>true</NumberRequired>
+            
+      <DateRequired>false</DateRequired>
+            
+      <OriginalTitleRequired>false</OriginalTitleRequired>
+            
+      <SequenceNumber>8</SequenceNumber>
+          
+    </SeasonInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/0000-07C4-6E6A-3998-3C83-L</ID>
+        
+    <StructuralType>Abstraction</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>TV</ReferentType>
+        
+    <ResourceName lang="en">The Duchess of Wiltshire's Diamonds</ResourceName>
+        
+    <OriginalLanguage mode="Audio" type="primary">en</OriginalLanguage>
+        
+    <AssociatedOrg idType="EIDRPartyID" organizationID="10.5237/F012-89FD" role="producer">
+            
+      <md:DisplayName>Sony Pictures Entertainment</md:DisplayName>
+            
+      <md:AlternateName>Sony Pictures Studios</md:AlternateName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>1971</ReleaseDate>
+        
+    <CountryOfOrigin>US</CountryOfOrigin>
+        
+    <CountryOfOrigin>GB</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT50M</ApproximateLength>
+        
+    <AlternateID domain="spe.sony.com/ProductID" xsi:type="Proprietary">1205413</AlternateID>
+        
+    <AlternateID domain="spe.sony.com/MPM" xsi:type="Proprietary">XB208071004</AlternateID>
+        
+    <AlternateID xsi:type="IMDB">tt0687031</AlternateID>
+        
+    <AlternateID domain="tivo.com" relation="Other" xsi:type="Proprietary">See-TiVo</AlternateID>
+        
+    <AlternateID domain="allocine.fr/episode" xsi:type="Proprietary">293893</AlternateID>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gpx7nr</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/F012-89FD</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Director>
+                
+        <md:DisplayName>Jim Goddard</md:DisplayName>
+              
+      </Director>
+            
+      <Actor>
+                
+        <md:DisplayName>Peter Barkworth</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Peter Vaughan</md:DisplayName>
+              
+      </Actor>
+          
+    </Credits>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <EpisodeInfo>
+            
+      <Parent>10.5240/84CB-A285-C3AD-260F-FA69-A</Parent>
+            
+      <SequenceInfo>
+                
+        <md:DistributionNumber domain="spe.sony.com">4</md:DistributionNumber>
+                
+        <md:AlternateNumber domain="spe.sony.com">004</md:AlternateNumber>
+              
+      </SequenceInfo>
+          
+    </EpisodeInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/0000-485F-A427-609E-5D28-S</ID>
+        
+    <StructuralType>Abstraction</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>TV</ReferentType>
+        
+    <ResourceName lang="en" titleClass="release">Express Yourself</ResourceName>
+        
+    <OriginalLanguage mode="Audio" type="primary">en</OriginalLanguage>
+        
+    <AssociatedOrg idType="EIDRPartyID" organizationID="10.5237/6B2E-D421" role="producer">
+            
+      <md:DisplayName>Warner Bros Animation</md:DisplayName>
+            
+      <md:AlternateName>Warner Bros Television Animation</md:AlternateName>
+            
+      <md:AlternateName>Warner Brothers Feature Animation</md:AlternateName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>2021</ReleaseDate>
+        
+    <CountryOfOrigin>US</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT11M</ApproximateLength>
+        
+    <AlternateID domain="warnerbros.com/MPM" xsi:type="Proprietary">4158722</AlternateID>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gpx7n5</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/A929-C667</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Director>
+                
+        <md:DisplayName>Kevin A. Leman II</md:DisplayName>
+              
+      </Director>
+          
+    </Credits>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <EpisodeInfo>
+            
+      <Parent>10.5240/340D-691A-D285-A775-325B-Y</Parent>
+            
+      <EpisodeClass>Main</EpisodeClass>
+          
+    </EpisodeInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/0053-2654-EACE-1F5E-D1AC-7</ID>
+        
+    <StructuralType>Abstraction</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>TV</ReferentType>
+        
+    <ResourceName lang="en" systemGenerated="true" titleClass="series date">BBC London News [2012-04-17 21:25]</ResourceName>
+        
+    <OriginalLanguage mode="Audio" type="primary">en</OriginalLanguage>
+        
+    <AssociatedOrg idType="EIDRPartyID" organizationID="10.5237/68A3-01BF" role="producer">
+            
+      <md:DisplayName>British Broadcasting Corporation</md:DisplayName>
+            
+      <md:AlternateName>BBC</md:AlternateName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>2012-04-17</ReleaseDate>
+        
+    <CountryOfOrigin>GB</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT7M0S</ApproximateLength>
+        
+    <AlternateID domain="bbc.co.uk/PID" xsi:type="Proprietary">b01g7t6v</AlternateID>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gvnfq6</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/F793-47B9</Registrant>
+          
+    </Administrators>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <EpisodeInfo>
+            
+      <Parent>10.5240/629E-BCC6-3B72-CE81-51F1-0</Parent>
+            
+      <TimeSlot>21:25:00</TimeSlot>
+          
+    </EpisodeInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/000A-4EE6-8640-C63D-3737-7</ID>
+        
+    <StructuralType>Digital</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>Movie</ReferentType>
+        
+    <ResourceName lang="en" titleClass="release">Horrible Bosses</ResourceName>
+        
+    <OriginalLanguage mode="Audio" type="primary">en</OriginalLanguage>
+        
+    <VersionLanguage mode="Audio" type="primary">en-US</VersionLanguage>
+        
+    <VersionLanguage mode="Visual" type="normal">en-US</VersionLanguage>
+        
+    <AssociatedOrg idType="EIDRPartyID" organizationID="10.5237/0FD5-2E9A" role="producer">
+            
+      <md:DisplayName>Rat Entertainment</md:DisplayName>
+          
+    </AssociatedOrg>
+        
+    <AssociatedOrg idType="EIDRPartyID" organizationID="10.5237/A929-C667" role="producer">
+            
+      <md:DisplayName>Warner Bros</md:DisplayName>
+            
+      <md:AlternateName>WB</md:AlternateName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>2011-07-08</ReleaseDate>
+        
+    <CountryOfOrigin>US</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT1H38M0S</ApproximateLength>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gpx77b</AlternateID>
+        
+    <AlternateID domain="bb-media.com" xsi:type="Proprietary">5046cf1f692050995fd78dc613fd7f7b</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/9DD9-E249</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Director>
+                
+        <md:DisplayName>Seth Gordon</md:DisplayName>
+              
+      </Director>
+            
+      <Actor>
+                
+        <md:DisplayName>Jason Bateman</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Jason Sudeikis</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Jennifer Aniston</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Charlie Day</md:DisplayName>
+              
+      </Actor>
+          
+    </Credits>
+        
+    <Description lang="en">DECE CFF: Horrible_Bosses_HD_68EF-D3B6-6D51-235E-FABE-D.xml</Description>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <ManifestationInfo>
+            
+      <Parent>10.5240/68EF-D3B6-6D51-235E-FABE-D</Parent>
+            
+      <ManifestationClass>HD</ManifestationClass>
+            
+      <ManifestationClass>EST</ManifestationClass>
+            
+      <ManifestationDetails domain="decellc.com">DECE CFF: Horrible_Bosses_HD_68EF-D3B6-6D51-235E-FABE-D.xml</ManifestationDetails>
+            
+      <Digital>
+                
+        <Container>
+                    
+          <md:Type>CFF</md:Type>
+                    
+          <md:Track>
+                        
+            <md:InternalTrackReference/>
+                      
+          </md:Track>
+                  
+        </Container>
+                
+        <Track>
+                    
+          <md:Video>
+                        
+            <md:Type>primary</md:Type>
+                        
+            <md:Encoding>
+                            
+              <md:Codec>H.264</md:Codec>
+                            
+              <md:CodecType>IANA:h.264</md:CodecType>
+                            
+              <md:BitrateMax>18000000</md:BitrateMax>
+                          
+            </md:Encoding>
+                        
+            <md:Picture>
+                            
+              <md:AspectRatio>16:9</md:AspectRatio>
+                            
+              <md:FrameRate>24</md:FrameRate>
+                          
+            </md:Picture>
+                      
+          </md:Video>
+                  
+        </Track>
+                
+        <Track>
+                    
+          <md:Audio>
+                        
+            <md:Type>primary</md:Type>
+                        
+            <md:Encoding>
+                            
+              <md:Codec>AAC-LC</md:Codec>
+                            
+              <md:BitrateMax>157907</md:BitrateMax>
+                            
+              <md:SampleRate>48000</md:SampleRate>
+                            
+              <md:SampleBitDepth>16</md:SampleBitDepth>
+                          
+            </md:Encoding>
+                        
+            <md:Language dubbed="false">en-US</md:Language>
+                        
+            <md:Channels>2</md:Channels>
+                      
+          </md:Audio>
+                  
+        </Track>
+                
+        <Track>
+                    
+          <md:Subtitle>
+                        
+            <md:Format HDImage="true" SDImage="false">Image</md:Format>
+                        
+            <md:Type>normal</md:Type>
+                        
+            <md:FormatType>SMPTE 2052-1 Timed Text</md:FormatType>
+                        
+            <md:Language>en-US</md:Language>
+                      
+          </md:Subtitle>
+                  
+        </Track>
+              
+      </Digital>
+          
+    </ManifestationInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/00F5-491F-1DF8-7F83-1D33-P</ID>
+        
+    <StructuralType>Performance</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>Compilation</ReferentType>
+        
+    <ResourceName lang="en" titleClass="release">Kung Fu Panda 1-3</ResourceName>
+        
+    <OriginalLanguage mode="Audio" type="primary">en</OriginalLanguage>
+        
+    <AssociatedOrg role="producer">
+            
+      <md:DisplayName>20th Century Fox</md:DisplayName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>2016-06-17</ReleaseDate>
+        
+    <CountryOfOrigin>US</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT4H36M</ApproximateLength>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/g2r34v</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/2FE2-24F2</Registrant>
+          
+    </Administrators>
+        
+    <Description lang="en">Enjoy the three delightful "Kung Fu Panda" films featuring the voice talents of Jack Black.</Description>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <CompilationInfo>
+            
+      <md:Entry>
+                
+        <md:DisplayName>Kung Fu Panda</md:DisplayName>
+                
+        <md:EntryNumber>1</md:EntryNumber>
+                
+        <md:ContentID>10.5240/BABF-1B8C-FD1B-439F-24AD-5</md:ContentID>
+              
+      </md:Entry>
+            
+      <md:Entry>
+                
+        <md:DisplayName>Kung Fu Panda 2</md:DisplayName>
+                
+        <md:EntryNumber>2</md:EntryNumber>
+                
+        <md:ContentID>10.5240/4BB5-21B7-8BF2-FA1E-85C6-K</md:ContentID>
+              
+      </md:Entry>
+            
+      <md:Entry>
+                
+        <md:DisplayName>Kung Fu Panda 3</md:DisplayName>
+                
+        <md:EntryNumber>3</md:EntryNumber>
+                
+        <md:ContentID>10.5240/9EF4-915C-4F26-C5E1-30D7-L</md:ContentID>
+              
+      </md:Entry>
+            
+      <md:CompilationClass hasOtherInclusions="true">Home Entertainment</md:CompilationClass>
+          
+    </CompilationInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/0143-E805-8251-6123-C271-2</ID>
+        
+    <StructuralType>Abstraction</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>TV</ReferentType>
+        
+    <ResourceName lang="en">The Olden Days/ Snowy Mountain</ResourceName>
+        
+    <OriginalLanguage mode="Audio">en</OriginalLanguage>
+        
+    <AssociatedOrg idType="EIDRPartyID" organizationID="10.5237/2108-5189" role="producer">
+            
+      <md:DisplayName>Channel 5 Television</md:DisplayName>
+            
+      <md:AlternateName>Channel 5</md:AlternateName>
+            
+      <md:AlternateName>Channel 5 Uk</md:AlternateName>
+          
+    </AssociatedOrg>
+        
+    <AssociatedOrg idType="EIDRPartyID" organizationID="10.5237/9F8C-49C1" role="producer">
+            
+      <md:DisplayName>Nick Jr Productions</md:DisplayName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>2023</ReleaseDate>
+        
+    <CountryOfOrigin>GB</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT30M</ApproximateLength>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/g4zg8f</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/AD45-F060</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Actor>
+                
+        <md:DisplayName>John Sparkes</md:DisplayName>
+              
+      </Actor>
+          
+    </Credits>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <EpisodeInfo>
+            
+      <Parent>10.5240/75AD-8517-45A7-0EC3-0CBA-2</Parent>
+            
+      <SequenceInfo>
+                
+        <md:DistributionNumber>7</md:DistributionNumber>
+              
+      </SequenceInfo>
+            
+      <EpisodeClass>Recut</EpisodeClass>
+          
+    </EpisodeInfo>
+        
+    <CompositeInfo>
+            
+      <CompositeClass>Omnibus</CompositeClass>
+            
+      <Element>
+                
+        <ID>10.5240/117F-807F-C2C0-597B-35AF-S</ID>
+                
+        <ComponentsMode>AudioVisual</ComponentsMode>
+                
+        <Description>The Olden Days</Description>
+              
+      </Element>
+            
+      <Element>
+                
+        <ID>10.5240/82B8-A439-3C26-E721-5B10-8</ID>
+                
+        <ComponentsMode>AudioVisual</ComponentsMode>
+                
+        <Description>Snowy Mountain</Description>
+              
+      </Element>
+          
+    </CompositeInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/0000-5E61-F1AA-C5DA-162C-8</ID>
+        
+    <StructuralType>Abstraction</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>Supplemental</ReferentType>
+        
+    <ResourceName lang="en">Ghost in the Shell [Section 9: Cyber Defenders]</ResourceName>
+        
+    <OriginalLanguage mode="Audio">en</OriginalLanguage>
+        
+    <ReleaseDate>2017-07-25</ReleaseDate>
+        
+    <CountryOfOrigin>US</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT12M0S</ApproximateLength>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gpx7n9</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/C5C0-F4BC</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Director>
+                
+        <md:DisplayName>Rupert Sanders</md:DisplayName>
+              
+      </Director>
+            
+      <Actor>
+                
+        <md:DisplayName>Scarlet Johansson</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Beat Takeshi Kitano</md:DisplayName>
+              
+      </Actor>
+          
+    </Credits>
+        
+    <Description lang="en">VAM</Description>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <PromotionInfo>
+            
+      <ID>10.5240/8695-82BD-5C98-F402-4600-D</ID>
+            
+      <PromotionClass>Other</PromotionClass>
+          
+    </PromotionInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/EBD3-6F85-90E0-98DF-1101-M</ID>
+        
+    <StructuralType>Digital</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>Movie</ReferentType>
+        
+    <ResourceName lang="en">101 Dalmatians</ResourceName>
+        
+    <OriginalLanguage mode="Audio" type="primary">en</OriginalLanguage>
+        
+    <AssociatedOrg idType="EIDRPartyID" organizationID="10.5237/6163-CF6A" role="producer">
+            
+      <md:DisplayName>Walt Disney Pictures</md:DisplayName>
+            
+      <md:AlternateName>Walt Disney Studios Motion Pictures</md:AlternateName>
+            
+      <md:AlternateName>Disney</md:AlternateName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>1996-11-27</ReleaseDate>
+        
+    <CountryOfOrigin>US</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT1H42M49S</ApproximateLength>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gt9ntb</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/AD45-F060</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Director>
+                
+        <md:DisplayName>Stephen Herek</md:DisplayName>
+              
+      </Director>
+            
+      <Actor>
+                
+        <md:DisplayName>Jeff Daniels</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Glenn Close</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Joely Richardson</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Joan Plowright</md:DisplayName>
+              
+      </Actor>
+          
+    </Credits>
+        
+    <Description lang="en">101DALMATIANS_1080.mp4</Description>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <ManifestationInfo>
+            
+      <Parent>10.5240/3AB2-D320-FF17-33CC-75D4-F</Parent>
+            
+      <ManifestationClass>HD</ManifestationClass>
+            
+      <ManifestationClass>Proxy</ManifestationClass>
+            
+      <ManifestationDetails domain="disney.com">101DALMATIANS_1080.mp4</ManifestationDetails>
+            
+      <ManifestationDetails domain="disney.com">HD1</ManifestationDetails>
+          
+    </ManifestationInfo>
+        
+    <PackagingInfo>
+            
+      <ID>10.5240/FDDD-86CE-D1C8-9E75-248E-4</ID>
+            
+      <PackagingClass>HD</PackagingClass>
+          
+    </PackagingInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/DB80-AEE8-1CF5-03F3-7293-9</ID>
+        
+    <StructuralType>Abstraction</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>Supplemental</ReferentType>
+        
+    <ResourceName lang="en" titleClass="release">'A Walk Down Historic Jefferson St'</ResourceName>
+        
+    <AlternateResourceName lang="en" titleClass="internal">'A Walk Down Historic Jefferson St' | Facing North Extra</AlternateResourceName>
+        
+    <OriginalLanguage mode="Audio">en</OriginalLanguage>
+        
+    <AssociatedOrg idType="EIDRPartyID" organizationID="10.5237/99EC-15FD" role="producer">
+            
+      <md:DisplayName>Nashville Public Television</md:DisplayName>
+            
+      <md:AlternateName>NPT</md:AlternateName>
+            
+      <md:AlternateName>WNPT</md:AlternateName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>2020-10-29</ReleaseDate>
+        
+    <CountryOfOrigin>US</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT2M38S</ApproximateLength>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gt9mwh</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/99EC-15FD</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Director>
+                
+        <md:DisplayName>LaTonya Turner</md:DisplayName>
+              
+      </Director>
+          
+    </Credits>
+        
+    <Description lang="en">Extra content for Facing North: Jefferson Street, Nashville.</Description>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <SupplementalContentInfo>
+            
+      <ID>10.5240/F68F-9AA3-EA93-3480-0364-E</ID>
+            
+      <SupplementalContentClass>Deleted Scene</SupplementalContentClass>
+          
+    </SupplementalContentInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/2695-92EA-0A85-10D0-9A4E-E</ID>
+        
+    <StructuralType>Abstraction</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>TV</ReferentType>
+        
+    <ResourceName lang="en">Afraid of the Dark</ResourceName>
+        
+    <AlternateResourceName lang="en" titleClass="AKA">Profile of a Serial Killer</AlternateResourceName>
+        
+    <OriginalLanguage mode="Audio">en</OriginalLanguage>
+        
+    <AssociatedOrg idType="EIDRPartyID" organizationID="10.5237/D1AB-2339" role="distributor">
+            
+      <md:DisplayName>Lionsgate</md:DisplayName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>1998-09-06</ReleaseDate>
+        
+    <CountryOfOrigin>AU</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT1H40M</ApproximateLength>
+        
+    <AlternateID domain="veronicamagazine.nl" xsi:type="Proprietary">731262</AlternateID>
+        
+    <AlternateID relation="IsSameAs" xsi:type="IMDB">tt0205996</AlternateID>
+        
+    <AlternateID domain="wikidata.org" xsi:type="Proprietary">Q20084898</AlternateID>
+        
+    <AlternateID domain="kinopoisk.ru" xsi:type="Proprietary">326049</AlternateID>
+        
+    <AlternateID domain="ofdb.de" xsi:type="Proprietary">85914</AlternateID>
+        
+    <AlternateID relation="Other" xsi:type="IMDB">tt5212982</AlternateID>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gwsgnv</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/superparty</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Director>
+                
+        <md:DisplayName>Steve Jodrell</md:DisplayName>
+              
+      </Director>
+            
+      <Actor>
+                
+        <md:DisplayName>Rebecca Gibney</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Shane Feeney-Connor</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Hugh Jackman</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Susan Lyons</md:DisplayName>
+              
+      </Actor>
+          
+    </Credits>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <EpisodeInfo>
+            
+      <Parent>10.5240/23E7-C432-1F0E-9549-8007-D</Parent>
+            
+      <SequenceInfo>
+                
+        <md:DistributionNumber>12</md:DistributionNumber>
+              
+      </SequenceInfo>
+          
+    </EpisodeInfo>
+        
+    <AlternateContentInfo>
+            
+      <ID>10.5240/F183-7C2F-AABC-64A9-D4BE-Y</ID>
+            
+      <AlternateContentClass>Other</AlternateContentClass>
+          
+    </AlternateContentInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/01AB-EC3B-26F9-179E-7FE3-I</ID>
+        
+    <StructuralType>Abstraction</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>Movie</ReferentType>
+        
+    <ResourceName lang="ja" titleClass="transliterated">Night ★ King hosuto-ō hatenkō</ResourceName>
+        
+    <AlternateResourceName lang="ja">Night★King ホスト王 破天荒</AlternateResourceName>
+        
+    <AlternateResourceName lang="en" titleClass="internal">Night★King Host King Unconventional</AlternateResourceName>
+        
+    <OriginalLanguage mode="Audio" type="primary">und</OriginalLanguage>
+        
+    <ReleaseDate>2009-01-10</ReleaseDate>
+        
+    <CountryOfOrigin>XX</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT1H31M</ApproximateLength>
+        
+    <AlternateID domain="fabricorigin.com" xsi:type="Proprietary">Movie/431242</AlternateID>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/g4r74z</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/4641-C56E</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Director>
+                
+        <md:DisplayName>Kenichi Fujiwara</md:DisplayName>
+                
+        <md:SortName>藤原健一</md:SortName>
+              
+      </Director>
+            
+      <Actor>
+                
+        <md:DisplayName>Sano Daiki</md:DisplayName>
+                
+        <md:SortName>佐野大樹</md:SortName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Seiji Chihara</md:DisplayName>
+                
+        <md:SortName>千原せいじ</md:SortName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Issei Ishida</md:DisplayName>
+                
+        <md:SortName>いしだ壱成</md:SortName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Handa Sasa</md:DisplayName>
+                
+        <md:SortName>範田紗々</md:SortName>
+              
+      </Actor>
+          
+    </Credits>
+      
+  </BaseObjectData>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/0001-798B-29E1-0C0C-3BAC-5</ID>
+        
+    <StructuralType>Abstraction</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>Series</ReferentType>
+        
+    <ResourceName lang="en" titleClass="release">Summer Celebrations</ResourceName>
+        
+    <OriginalLanguage mode="Audio">en</OriginalLanguage>
+        
+    <AssociatedOrg idType="EIDRPartyID" organizationID="10.5237/F4E6-A57F" role="producer">
+            
+      <md:DisplayName>Martha Stewart Living Omnimedia</md:DisplayName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>2003</ReleaseDate>
+        
+    <CountryOfOrigin>US</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT7M</ApproximateLength>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gpx7qs</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/4C72-BE2C</Registrant>
+          
+    </Administrators>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <SeriesInfo>
+            
+      <EndDate>2012-05-11</EndDate>
+            
+      <NumberRequired>true</NumberRequired>
+          
+    </SeriesInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/0003-F8BC-024C-957A-84B2-B</ID>
+        
+    <StructuralType>Abstraction</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>Season</ReferentType>
+        
+    <ResourceName lang="da" systemGenerated="true" titleClass="series numeric">Hjælp - Mit hus skal sælges!: Season 1</ResourceName>
+        
+    <OriginalLanguage mode="Audio" type="primary">da</OriginalLanguage>
+        
+    <AssociatedOrg role="producer">
+            
+      <md:DisplayName>Strix Television AB</md:DisplayName>
+          
+    </AssociatedOrg>
+        
+    <AssociatedOrg role="distributor">
+            
+      <md:DisplayName>TV3 Danmark</md:DisplayName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>2013-04-29</ReleaseDate>
+        
+    <CountryOfOrigin>DK</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT45M</ApproximateLength>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gpx7t9</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/C889-DFAF</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Actor>
+                
+        <md:DisplayName>Ulrik Foss</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Louise Lehrmann</md:DisplayName>
+              
+      </Actor>
+          
+    </Credits>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <SeasonInfo>
+            
+      <Parent>10.5240/E3C3-2B19-004F-6B5B-BE4A-D</Parent>
+            
+      <EndDate>2013-06-10</EndDate>
+            
+      <SeasonClass>Main</SeasonClass>
+            
+      <NumberRequired>true</NumberRequired>
+            
+      <DateRequired>false</DateRequired>
+            
+      <OriginalTitleRequired>false</OriginalTitleRequired>
+            
+      <SequenceNumber>1</SequenceNumber>
+          
+    </SeasonInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/0000-7ADC-D6AE-83CD-27E9-B</ID>
+        
+    <StructuralType>Abstraction</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>TV</ReferentType>
+        
+    <ResourceName lang="en">Draw It Out</ResourceName>
+        
+    <OriginalLanguage mode="Audio">en</OriginalLanguage>
+        
+    <AssociatedOrg role="producer">
+            
+      <md:DisplayName>FOX First Run</md:DisplayName>
+          
+    </AssociatedOrg>
+        
+    <AssociatedOrg role="producer">
+            
+      <md:DisplayName>Bill’s Market &amp; Television Production</md:DisplayName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>2023-04-26</ReleaseDate>
+        
+    <CountryOfOrigin>US</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT30M</ApproximateLength>
+        
+    <AlternateID domain="fox.com/foxipedia" xsi:type="Proprietary">EPI153006BCSJ</AlternateID>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gzqhd6</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/BBBE-4B4A</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Actor>
+                
+        <md:DisplayName>Jerry O'Connell</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Jodie Sweetin</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Gabrielle Ruiz</md:DisplayName>
+              
+      </Actor>
+          
+    </Credits>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <EpisodeInfo>
+            
+      <Parent>10.5240/EAE8-7CE9-91EC-6471-EE1B-P</Parent>
+            
+      <SequenceInfo>
+                
+        <md:DistributionNumber domain="fox.com">160</md:DistributionNumber>
+                
+        <md:HouseSequence domain="fox.com">160</md:HouseSequence>
+              
+      </SequenceInfo>
+          
+    </EpisodeInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/000A-2BF8-0370-CEA2-2164-X</ID>
+        
+    <StructuralType>Performance</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>TV</ReferentType>
+        
+    <ResourceName lang="en">Momotarou Mystery Solving Tour, Part 1</ResourceName>
+        
+    <OriginalLanguage mode="Audio">ja</OriginalLanguage>
+        
+    <AssociatedOrg idType="EIDRPartyID" organizationID="10.5237/8427-2245" role="broadcaster">
+            
+      <md:DisplayName>Disney+</md:DisplayName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>2004-11-08</ReleaseDate>
+        
+    <CountryOfOrigin>JP</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT30M</ApproximateLength>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/g2xnpf</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/AD45-F060</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Director>
+                
+        <md:DisplayName>Gôshô Aoyama</md:DisplayName>
+              
+      </Director>
+            
+      <Actor>
+                
+        <md:DisplayName>Mimi Takayama</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Waka Yamazaki</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Kappei Yamaguchi</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Akira Kamiya</md:DisplayName>
+              
+      </Actor>
+          
+    </Credits>
+        
+    <Description lang="ja">Original</Description>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <EditInfo>
+            
+      <Parent>10.5240/BB69-FDB7-003C-4C9D-B844-9</Parent>
+            
+      <EditUse>Broadcast</EditUse>
+            
+      <EditClass>Original</EditClass>
+            
+      <EditDetails domain="waltdisneystudio.com">Original</EditDetails>
+            
+      <ColorType>color</ColorType>
+            
+      <ThreeD>false</ThreeD>
+          
+    </EditInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+<FullMetadata xmlns="http://www.eidr.org/schema" xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    
+  <BaseObjectData>
+        
+    <ID>10.5240/0099-848D-715C-D6D9-A485-I</ID>
+        
+    <StructuralType>Digital</StructuralType>
+        
+    <Mode>AudioVisual</Mode>
+        
+    <ReferentType>TV</ReferentType>
+        
+    <ResourceName lang="en" titleClass="release">Our Father</ResourceName>
+        
+    <OriginalLanguage mode="Audio" type="primary">en</OriginalLanguage>
+        
+    <AssociatedOrg role="broadcaster">
+            
+      <md:DisplayName>Showtime Networks</md:DisplayName>
+          
+    </AssociatedOrg>
+        
+    <ReleaseDate>2008-09-28</ReleaseDate>
+        
+    <CountryOfOrigin>US</CountryOfOrigin>
+        
+    <Status>valid</Status>
+        
+    <ApproximateLength>PT59M</ApproximateLength>
+        
+    <AlternateID relation="IsSameAs" xsi:type="ShortDOI">10/gxncv3</AlternateID>
+        
+    <Administrators>
+            
+      <Registrant>10.5237/75BF-5FB9</Registrant>
+          
+    </Administrators>
+        
+    <Credits>
+            
+      <Director>
+                
+        <md:DisplayName>Keith Gordon</md:DisplayName>
+              
+      </Director>
+            
+      <Actor>
+                
+        <md:DisplayName>Michael C. Hall</md:DisplayName>
+              
+      </Actor>
+            
+      <Actor>
+                
+        <md:DisplayName>Julie Benz</md:DisplayName>
+              
+      </Actor>
+          
+    </Credits>
+      
+  </BaseObjectData>
+    
+  <ExtraObjectMetadata>
+        
+    <ManifestationInfo>
+            
+      <Parent>10.5240/E962-63C1-2E88-7B49-C3A8-O</Parent>
+            
+      <ManifestationClass>EST</ManifestationClass>
+            
+      <ManifestationClass>HD</ManifestationClass>
+            
+      <MadeForRegion>Domestic</MadeForRegion>
+            
+      <ManifestationDetails domain="showtime.com">EST HD Domestic</ManifestationDetails>
+          
+    </ManifestationInfo>
+      
+  </ExtraObjectMetadata>
+  
+</FullMetadata>
+</EIDRToolResults>

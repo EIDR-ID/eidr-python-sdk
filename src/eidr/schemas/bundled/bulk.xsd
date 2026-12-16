@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:md="http://www.movielabs.com/schema/md/v2.8/md" xmlns:doi="http://www.doi.org/2010/DOISchema" xmlns:iso3166a2="http://www.doi.org/2010/iso3166a2"
+	xmlns:eidr="http://www.eidr.org/schema" xmlns:xs="http://www.w3.org/2001/XMLSchema"
+	targetNamespace="http://www.eidr.org/schema" elementFormDefault="qualified" attributeFormDefault="unqualified" version="2.7.0-localimport">
+	<xs:include schemaLocation="api-common.xsd"/>
+	<xs:redefine schemaLocation="eidr-base.xsd">
+		<xs:annotation>
+			<xs:documentation>
+			</xs:documentation>
+		</xs:annotation>
+		<xs:complexType name="assetDOIType">
+			<xs:annotation>
+				<xs:documentation>
+					Restrict assetDOIType to be proper DOIs,and the special bulk ingestion pattern
+					see assetDOIType.xsd for this and for localIDType
+				</xs:documentation>
+			</xs:annotation>
+			<xs:simpleContent>
+				<xs:restriction base="eidr:assetDOIType">
+					<xs:pattern value="10\.5240/[\dA-F]{4}-[\dA-F]{4}-[\dA-F]{4}-[\dA-F]{4}-[\dA-F]{4}-[\dA-Z]"/>
+					<xs:pattern value="10\.5240/[\dA-F]{20}[\dA-Z]"/>
+					<xs:pattern value="LOCAL:[0-9a-zA-Z_#/\.\-\(\)]{1,128}"/>
+					<!-- uncomment to allow non-DOI handle prefixes -->
+					<!-- <xs:pattern value="[^/]+/[\dA-F]{4}-[\dA-F]{4}-[\dA-F]{4}-[\dA-F]{4}-[\dA-F]{4}-[\dA-Z]"/> -->
+					<!-- <xs:pattern value="[^/]+/[\dA-F]{20}[\dA-Z]"/> -->
+				</xs:restriction>
+			</xs:simpleContent>
+		</xs:complexType>
+	</xs:redefine>
+	<xs:simpleType name="localIDType">
+		<xs:restriction base="xs:string">
+			<xs:pattern value="LOCAL:[0-9a-zA-Z_#/\.\-\(\)]{1,128}"/>
+		</xs:restriction>
+	</xs:simpleType>
+	<xs:element name="BulkIngestFile" type="eidr:bulkIngestFileType"/>
+	<xs:element name="BulkIngestStatusFile" type="eidr:bulkStatusFileType"/>
+	<xs:complexType name="bulkIngestFileType">
+		<xs:sequence>
+			<xs:element name="Filename" type="eidr:string64Type"/>
+			<xs:element name="Registrant" type="eidr:registrantType"/>
+			<xs:element name="NumItems" type="xs:integer"/>
+			<xs:element name="Item" type="eidr:bulkItemType" maxOccurs="5000"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="bulkItemType">
+		<xs:sequence>
+			<xs:element name="LocalID" type="eidr:localIDType"/>
+			<xs:choice>
+				<xs:element name="CreateBasic" type="eidr:createBasicDataType"/>
+				<xs:element name="CreateSeason" type="eidr:createSeasonDataType"/>
+				<xs:element name="CreateInteractive" type="eidr:createInteractiveDataType"/>
+				<xs:element name="CreateSeries" type="eidr:createSeriesDataType"/>
+				<xs:element name="CreateManifestation" type="eidr:createManifestationDataType"/>
+				<xs:element name="CreateEdit" type="eidr:createEditDataType"/>
+				<xs:element name="CreateClip" type="eidr:createClipDataType"/>
+				<xs:element name="CreateComposite" type="eidr:createCompositeDataType"/>
+				<xs:element name="CreateEpisode" type="eidr:createEpisodeDataType"/>
+                                <xs:element name="CreateCompilation" type="eidr:createCompilationDataType"/>
+				<xs:element name="CompositeInfo" type="eidr:compositeInfoType"/>
+			</xs:choice>
+		</xs:sequence>
+		<xs:attribute name="dedupMode" type="eidr:dedupModeType" use="optional"/>
+	</xs:complexType>
+	<xs:complexType name="bulkStatusFileType">
+		<xs:sequence>
+			<xs:element name="StatusFile" type="xs:anyURI"/>
+			<xs:element name="OriginalFileName" type="xs:string"/>
+			<xs:element name="StartedProcessing" type="xs:dateTime"/>
+			<xs:element name="LastUpdated" type="xs:dateTime"/>
+			<xs:choice>
+				<xs:element name="Preprocessing" type="eidr:bulkStatusFilePreprocessingType"/>
+				<xs:element name="Rejected" type="eidr:bulkStatusFileRejectedType"/>
+				<xs:element name="Processing" type="eidr:bulkStatusFileProcessingType"/>
+				<xs:element name="Done" type="eidr:bulkStatusFileDoneType"/>
+			</xs:choice>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="bulkStatusFilePreprocessingType">
+		<xs:sequence>
+			<!-- no standard information to put here yet -->
+			<xs:element name="Detail" type="xs:string"/>
+		</xs:sequence>
+		<xs:attribute name="status">
+			<xs:simpleType>
+				<xs:restriction base="eidr:bulkFileStatusType">
+					<xs:enumeration value="Pre-processing"/>
+				</xs:restriction>
+			</xs:simpleType>
+		</xs:attribute>
+	</xs:complexType>
+	<xs:complexType name="bulkStatusFileRejectedType">
+		<xs:sequence>
+			<!-- gives details of the rejection; should be more structured one day -->
+			<xs:element name="Detail" type="xs:string"/>
+		</xs:sequence>
+		<xs:attribute name="status">
+			<xs:simpleType>
+				<xs:restriction base="eidr:bulkFileStatusType">
+					<xs:enumeration value="Rejected"/>
+				</xs:restriction>
+			</xs:simpleType>
+		</xs:attribute>
+	</xs:complexType>
+	<xs:complexType name="bulkStatusFileProcessingType">
+		<xs:sequence>
+			<!-- Optional comments -->
+			<xs:element name="Detail" type="xs:string"/>
+			<!-- one per item in input file -->
+			<xs:element name="Item" type="eidr:bulkItemStatusType" minOccurs="0" maxOccurs="5000"/>
+		</xs:sequence>
+		<xs:attribute name="status">
+			<xs:simpleType>
+				<xs:restriction base="eidr:bulkFileStatusType">
+					<xs:enumeration value="Processing"/>
+				</xs:restriction>
+			</xs:simpleType>
+		</xs:attribute>
+	</xs:complexType>
+	<xs:complexType name="bulkStatusFileDoneType">
+		<xs:sequence>
+			<!-- Optional comments -->
+			<xs:element name="Detail" type="xs:string"/>
+			<!-- one per item in input file -->
+			<xs:element name="Item" type="eidr:bulkItemStatusType" minOccurs="0" maxOccurs="5000"/>
+		</xs:sequence>
+		<xs:attribute name="status">
+			<xs:simpleType>
+				<xs:restriction base="eidr:bulkFileStatusType">
+					<xs:enumeration value="Done"/>
+				</xs:restriction>
+			</xs:simpleType>
+		</xs:attribute>
+	</xs:complexType>
+	<xs:simpleType name="bulkFileStatusType">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="Pre-processing"/>
+			<xs:enumeration value="Rejected"/>
+			<xs:enumeration value="Processing"/>
+			<xs:enumeration value="Done"/>
+		</xs:restriction>
+	</xs:simpleType>
+	<xs:complexType name="bulkItemStatusType">
+		<xs:sequence>
+			<xs:element name="LocalID" type="eidr:localIDType"/>
+			<xs:element name="LastUpdated" type="xs:dateTime"/>
+			<xs:element name="Info" type="eidr:bulkItemInfoType"/>
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="bulkItemInfoType">
+		<xs:annotation>
+			<xs:documentation>
+				For file status of Processing and Done, each item has one of the following as status:
+					--Waiting on dependencies: list of dependencies that have ot be resolvedbefore this item can be registered
+					--Ready to submit: all dependencies are cleared, and the item can be submitted
+					--Success: object registered successfully, and a DOI is returned
+					--Failed (duplicate): an identical object already exists. a single duplicate is a valid replacement for the object's localID in
+					dependent items in the bulk file, but multiple duplicates are a real failure. the DOIs are in the one or more Duplicate fields in this element
+					--Failed (other): returns status/error information from the registry
+					--Failed (dependency: one of the objects on which the item depends failed to register. list on or more localIDs of failed items on which
+					there is a dependency
+					--Pending: details returned by Registry with this state, including the transaction token, which other applications can
+					use (if they have the appropriate permissions.)
+					--Rejected: object was rejected due to incorrect or insufficient metadata.
+			</xs:documentation>
+		</xs:annotation>
+		<xs:choice>
+			<xs:element name="Waiting" type="eidr:waitingOnDependenciesType"/>
+			<xs:element name="Ready" type="eidr:readyToSubmitType"/>
+			<xs:element name="Success" type="eidr:operationStatusType" />
+			<xs:element name="FailedDuplicate" type="eidr:operationStatusType"/>
+			<xs:element name="FailedOther" type="eidr:operationStatusType"/>
+			<xs:element name="FailedDependency" type="eidr:failedDependencyType"/>
+			<xs:element name="Pending" type="eidr:operationStatusType"/>
+			<xs:element name="Rejected" type="eidr:operationStatusType"/>
+		</xs:choice>
+	</xs:complexType>
+
+	<xs:complexType name="waitingOnDependenciesType">
+		<xs:annotation>
+			<xs:documentation>
+				This has a list of items on which this item depends.  It will have at least one, but is not (in the 1.0 registry) guaranteed to have all of them.
+				The Dependency will be of the form LOCAL:
+			</xs:documentation>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="Dependency" type="eidr:assetDOIType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+
+	<xs:complexType name="readyToSubmitType">
+		<xs:annotation>
+			<xs:documentation>
+				This type has no data -- it is just an indicator that things are ready to go
+			</xs:documentation>
+		</xs:annotation>
+	</xs:complexType>
+
+	<xs:complexType name="failedDependencyType">
+		<xs:annotation>
+			<xs:documentation>
+				This has a list of items on which this item depends but have failed to register.  It will have at least one, but is not guaranteed to have all of them.
+				The IDs will be of the form LOCAL:
+			</xs:documentation>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="Dependency" type="eidr:assetDOIType" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<!-- because of some tool issues (LiquidXML and Altova allow redefine of assetDOIType from api.xsd, which
+		itself redefines assetDOIType in common.xsd; Oxygen and Stylus do not, with different errors)
+		these types are all copied from api.xsd; it would be better to include api.xsd with a redefinition of assetDOIType.
+		until that's sorted out, these will have to be kept up-to-date with the equivalents in api.xsd
+
+		the second best choice would be moving these into api-common.xsd, but they have too many dependencies for
+		api-common validate easily on its own.
+
+		so they're here, which is third best
+	-->
+	<xs:complexType name="operationStatusType">
+		<xs:annotation>
+			<xs:documentation>
+                This element type is used to return the status of an operation. The elements within this type are
+                (1) Token: the token of the operation
+                (2) Status: the status of the operation
+                (3) ID: an optional DOI returned only when the request is to create an object. The DOI corresponds to the object created
+                (4) Duplicate: Optional, but possibly multiple, duplicates are returned when the metadata in the request is found not to be unique
+            </xs:documentation>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="Token" type="xs:string"/>
+			<xs:element name="Status" type="eidr:operationStatusDetailsType" minOccurs="0"/>
+			<xs:element name="ID" type="eidr:assetDOIType" minOccurs="0"/>
+			<xs:element name="Duplicate" type="eidr:duplicateType" minOccurs="0" maxOccurs="unbounded"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:complexType name="operationStatusDetailsType">
+		<xs:sequence>
+			<!-- update these with error and status codes and descriptions -->
+			<xs:element name="Code" type="eidr:operationStatusCodeType"/>
+			<xs:element name="Type" type="eidr:operationStatusTypeType"/>
+			<xs:element name="DetailsCode" type="eidr:operationStatusDetailsCodeType" minOccurs="0"/>
+			<xs:element name="Details" type="eidr:detailsType" minOccurs="0"/>
+		</xs:sequence>
+	</xs:complexType>
+	<xs:attributeGroup name="scoreAttributeGroup">
+		<xs:attribute name="score" type="eidr:scoreType" />
+		<xs:attribute name="lowThreshold" type="eidr:scoreType" />
+		<xs:attribute name="highThreshold" type="eidr:scoreType" />
+	</xs:attributeGroup>
+	<xs:complexType name="duplicateType">
+		<xs:annotation>
+			<xs:documentation>
+                This element captures the IDs of the duplicates. Textual details about the reason for identifying as a duplicate may optionally be returned.
+            </xs:documentation>
+		</xs:annotation>
+		<xs:sequence>
+			<xs:element name="ID" type="eidr:assetDOIType"/>
+			<xs:element name="Details" type="eidr:detailsType" minOccurs="0"/>
+		</xs:sequence>
+		<xs:attributeGroup ref="eidr:scoreAttributeGroup" />
+	</xs:complexType>
+	<xs:simpleType name="scoreType">
+		<xs:restriction base="eidr:percentageType">
+		</xs:restriction>
+	</xs:simpleType>
+	<xs:simpleType name="percentageType">
+		<xs:restriction base="xs:nonNegativeInteger">
+			<xs:minInclusive value="0"/>
+			<xs:maxInclusive value="100"/>
+		</xs:restriction>
+	</xs:simpleType>
+	<!-- hack until some include/inport things get sorted out -->
+	<xs:simpleType name="detailsType">
+		<xs:restriction base="xs:string">
+			<xs:maxLength value="256"/>
+		</xs:restriction>
+	</xs:simpleType>
+	<xs:simpleType name="dedupModeType">
+		<xs:restriction base="xs:string">
+			<xs:enumeration value="normal"/>
+			<xs:enumeration value="manual"/>
+			<xs:enumeration value="accept"/>
+			<xs:enumeration value="review"/>
+		</xs:restriction>
+	</xs:simpleType>
+</xs:schema>
