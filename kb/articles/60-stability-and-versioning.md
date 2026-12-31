@@ -80,7 +80,7 @@ a breaking change. See [Error Handling](error-handling).
   `Credentials.base_url`. Fixes: `ResolutionType.SELF` and `SIMPLE`
   now send the values the registry accepts (`SelfDefined`, `Simple`);
   the DOI-kernel view no longer raises; `rejected` (including
-  cancelled) and `duplicate` operations are terminal instead of
+  canceled) and `duplicate` operations are terminal instead of
   pending until timeout; `parse("altids")` means the plain
   `AlternateIDs` view. See
   [Deferred Operations and Status Polling](deferred-operations-and-status).

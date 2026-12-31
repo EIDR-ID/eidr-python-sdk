@@ -78,7 +78,7 @@ withdrawal of the DOI kernel view.
 
 **`1.2.0`:**
 
-- **Changed (behaviour):** the user-ID suffix accepted by `EIDRID` is
+- **Changed (behavior):** the user-ID suffix accepted by `EIDRID` is
   schema 2.7.0 `userDOIType` — 3–32 characters of `[0-9a-zA-Z_#.\-()]`.
   Names of 1–2 or 33–64 characters that the old pattern accepted are now
   refused (the registry refused them anyway); `#`, `(`, `)` are now
@@ -98,9 +98,9 @@ withdrawal of the DOI kernel view.
   `Credentials.base_url`; `registries.by_url`;
   `remove_relationship(target_id=)`; new fields on
   `OperationStatusEntry` and `OperationResult`. All additive.
-- **Changed (behaviour, same signatures):** token verdicts follow the
+- **Changed (behavior, same signatures):** token verdicts follow the
   registry's operation `Type` table — `rejected` (including a
-  cancelled write) and `duplicate` are terminal (FAILURE and SUCCESS
+  canceled write) and `duplicate` are terminal (FAILURE and SUCCESS
   respectively) where they previously stayed PENDING until timeout.
   `ResolutionType.parse("altids")` means the plain `AlternateIDs`
   view. Party / Service IDs accept only the `Full` and `DOIKernel`
@@ -116,7 +116,7 @@ withdrawal of the DOI kernel view.
   member and the old `ADJUNCT` value were rejected by the registry, so
   no working code depended on them. A successful `<AdminResponse>`
   no longer raises.
-- **Changed (behaviour):** `delete_party`, `alias_party`,
+- **Changed (behavior):** `delete_party`, `alias_party`,
   `activate_party`, `deactivate_party`, `change_party_password`,
   `delete_service`, `alias_service`, and `set_service_parent` now raise
   the typed registry exception when the registry refuses the write;
@@ -174,14 +174,14 @@ withdrawal of the DOI kernel view.
 - **Added:** query and traversal arguments — `root_id=` and
   `extended_family=` on `query`, `iter_query`, `iter_query_ids`;
   `extended_family=` and `id_only=` on `graph_traversal`. All keyword
-  with defaults that preserve the previous behaviour.
+  with defaults that preserve the previous behavior.
 - **Changed, non-breaking:** `graph_traversal` returns `GraphResults`
   instead of `QueryResults`. `GraphResults` **is a** `QueryResults`, so
   `records`, `ids`, `current_size` and `total_matches` behave as
   before; it adds `rows` (per-result generation distances) and
   `series_ancestry`. Callers annotating the return as `QueryResults`
   remain correct.
-- **Fixed, behaviour-changing in the caller's favour:**
+- **Fixed, behavior-changing in the caller's favor:**
   `graph_traversal` previously raised `EIDRProtocolError` on every
   traversal that returned a record, because it looked for a
   `<QueryResults>` wrapper the registry does not send; and its three

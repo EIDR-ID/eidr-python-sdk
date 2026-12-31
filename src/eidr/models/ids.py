@@ -96,7 +96,7 @@ class IDCategory(Enum):
 # vendored as eidr._core.ids at the pin in vendor.toml. Until 2026-10-02
 # this module also kept its own Content, Party and Service suffix patterns
 # beside the vendored ones, composing only the User rule from upstream.
-# Behaviour was identical -- this module normalizes case BEFORE it
+# Behavior was identical -- this module normalizes case BEFORE it
 # validates, so its upper-case-only patterns and the vendored
 # either-case ones accepted the same set -- but a second copy of a shared
 # rule is a second chance to drift. eidr-core's dictionary audit flagged
@@ -198,7 +198,7 @@ class EIDRID:
         # still validate the final shape and (for Content IDs) the check char.
         object.__setattr__(self, "prefix", self.prefix.strip())
         raw = self.suffix.strip()
-        # Same normalisation as parse(): hex suffixes upper-case; user IDs
+        # Same normalization as parse(): hex suffixes upper-case; user IDs
         # keep their case; the one non-hex party keeps its lower-case
         # literal. Until 2026-09-11 this upper-cased unconditionally, so
         # EIDRID(prefix="10.5237", suffix="superparty", category=PARTY),

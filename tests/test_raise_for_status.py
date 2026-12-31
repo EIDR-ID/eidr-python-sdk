@@ -4,7 +4,7 @@ The registry answers **HTTP 200 even when reporting a failure**, so a
 caller holding a raw response has to read the status itself. The SDK
 already did that inside :func:`parse_response`, but only alongside a
 root-element check that raises ``EIDRProtocolError`` for any root it
-does not recognise — which is not what a caller with a caller-built
+does not recognize — which is not what a caller with a caller-built
 write envelope wants.
 
 That coupling had a cost. The EIDR command-line suite wrote its own

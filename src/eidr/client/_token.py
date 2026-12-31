@@ -88,7 +88,7 @@ class TokenStatus(StrEnum):
 # the caller's timeout; what a duplicate MEANS is the caller's decision.
 #
 # Terminal FAILURE includes ``rejected``. Until 1.2.0 the classifier
-# keyed on the substring "error", so a cancelled operation — which the
+# keyed on the substring "error", so a canceled operation — which the
 # registry reports as ``Code 6 rejected`` / ``Details cancelled``
 # (captured on sandbox2, 2026-09-07) — read as PENDING until timeout.
 #

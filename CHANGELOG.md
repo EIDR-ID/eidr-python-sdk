@@ -534,7 +534,7 @@ captured, so the test fixture is assembled from the Handbook.
 Additive upstream changes only: `TOMBSTONE_ID` (the content tombstone,
 `10.5240/0000-0000-0000-0000-0000-X`) and documentation, including the
 ruling that `find_content_ids` does not match an ID after `/`, which the
-SDK does not call. No SDK behaviour changes; the full suite passes
+SDK does not call. No SDK behavior changes; the full suite passes
 unchanged.
 
 ## [1.3.1] — 2026-11-25
@@ -587,7 +587,7 @@ the last of them: 0.47.0 exports `CONTENT_ID_SUFFIX`, the bare Content
 rule this SDK asked for, so Content no longer rebuilds a full ID to match
 it against the anchored pattern.
 
-**No behaviour change**, and that is measured rather than asserted:
+**No behavior change**, and that is measured rather than asserted:
 `EIDRID.parse` was run over 300 inputs (the committed ID corpus plus
 synthetic Content, Party, Service and User IDs, case variants and
 garbage) before and after each step, the pin move included, and no
@@ -714,7 +714,7 @@ raised an error on an offline machine instead of skipping. "Offline" was
 being read as a TLS finding. It now raises a distinct internal error that
 the gate turns into a skip saying the path could not be classified.
 
-Test-only; no library behaviour changes.
+Test-only; no library behavior changes.
 
 ### Fixed — a batch token is no longer lost to an operation-level error
 
@@ -755,7 +755,7 @@ under a wrapper that was not there. `PartyRecord`, `ServiceRecord` and
 Found by BMR-Review's first live sandbox2 run on 2026-09-13 and routed
 through eidr-core. Twelve of their unit tests passed against a stub
 registry, because the parse happens in the SDK one line before the stub.
-The failure surfaced only on the wire, where `match()` re-serialised the
+The failure surfaced only on the wire, where `match()` re-serialized the
 original `<Message>` root and refused it.
 
 `from_xml()` now raises `EIDRClientError` for a root the model cannot
@@ -825,7 +825,7 @@ half of the referent choice.
 comes with it. The registry answers HTTP 200 even when reporting a
 failure, so any caller holding a raw response has to read the status;
 `parse_response` does that but also raises for any root element it
-does not recognise, which is wrong for a caller-built write envelope.
+does not recognize, which is wrong for a caller-built write envelope.
 
 Use it for a response the SDK has no typed method for. For the reads
 it does cover, `query_xml`, `graph_traversal_xml`,
@@ -1142,9 +1142,9 @@ fixtures are built from captured response bodies.
   (duplicate candidates on `operation_statuses()[i].duplicates`);
   `authorization error`, `validation error`, `other error`, and
   **`rejected`** are terminal FAILURE; `pending` and unrecognized
-  types stay PENDING (unknown types are logged once). Behaviour
+  types stay PENDING (unknown types are logged once). Behavior
   change: a `rejected` operation — which is how the registry reports
-  a cancelled write (`Details cancelled`) — previously reported
+  a canceled write (`Details cancelled`) — previously reported
   PENDING until the caller's timeout; a `duplicate` verdict likewise.
   A batch-token lookup whose operations are not yet listed is PENDING
   (received / queued) or FAILURE (invalid batch) rather than taking
@@ -1165,9 +1165,9 @@ fixtures are built from captured response bodies.
   `from_base64url()` of the superparty ID were rejected** by
   `__post_init__`, which validated the suffix against the XXXX-XXXX
   shape that `parse()` already special-cased. Direct construction now
-  normalises like `parse()`.
+  normalizes like `parse()`.
 * **`build_find_parties_from_catalog("")`** raised `ValueError`; an
-  empty catalogue name means the whole catalogue, exactly as the
+  empty catalog name means the whole catalog, exactly as the
   service sibling documented and allowed.
 * **`ResolutionType.SELF` sent `Self` and `SIMPLE_METADATA` sent
   `SimpleMetadata`; the registry rejects both** with code 3 `invalid

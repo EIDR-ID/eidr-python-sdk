@@ -187,7 +187,7 @@ def raise_for_status(body: str | bytes, *, operation: str = "request") -> None:
     """Raise the SDK's typed exception if a response reports a failure.
 
     The status check from :func:`parse_response`, without the part
-    that insists the root element be one the SDK recognises.
+    that insists the root element be one the SDK recognizes.
 
     The EIDR registry answers **HTTP 200 even when it is reporting a
     failure**, with the verdict in the body. Any caller holding a raw
@@ -202,7 +202,7 @@ def raise_for_status(body: str | bytes, *, operation: str = "request") -> None:
     :meth:`~eidr.client.Client.modification_base_xml` or
     :meth:`~eidr.client.Client.resolve_xml`, which do this for you.
 
-    Recognises the two envelope shapes the registry uses: a
+    Recognizes the two envelope shapes the registry uses: a
     ``<Response>`` (or any root) with a ``<Status><Code>`` child, and
     the flat ``<AdminResponse><Code>`` the party and user
     administrative endpoints answer with. A body with neither is left

@@ -116,7 +116,7 @@ iterators return async iterators. See [Async Usage](async-usage).
 | `BatchStatus` | `BatchToken.batch_poll().batch_status` | The batch's own state: `batch received`, `batch queued`, or `invalid batch` |
 | `DuplicateCandidate` | `OperationStatusEntry.duplicates` | A possible duplicate's `id`, `score`, and the thresholds |
 | `RequestEcho` | `StatusPage.request` | The status request the registry says it answered |
-| `CancellationResult` | `cancel_tokens` | Which tokens were cancelled |
+| `CancellationResult` | `cancel_tokens` | Which tokens were canceled |
 | `UserRecord`, `CredentialValidation` | `resolve_user`, `validate_credentials` | See the table above |
 
 ## Pull mirror

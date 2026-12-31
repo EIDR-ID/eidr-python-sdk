@@ -6,7 +6,7 @@ envelope, ``<Message><Operation><FullMetadata>…</Message>``, and
 returned a ``ContentRecord`` whose every accessor answered ``None``.
 Twelve of their unit tests passed against a stub registry, because the
 parse happens in the SDK one line before the stub. The failure surfaced
-only on the wire, where ``match()`` re-serialised the original
+only on the wire, where ``match()`` re-serialized the original
 ``<Message>`` root and refused it.
 
 So the SDK was lenient where the write path was strict, and the cost of

@@ -444,7 +444,7 @@ class CancellationResult:
     """Outcome of :meth:`Client.cancel_tokens`.
 
     The registry answers a ``TokenCancellationRequest`` with status 0
-    whether or not anything was cancelled; the verdict is the list of
+    whether or not anything was canceled; the verdict is the list of
     ``<CancelledToken>`` elements (``api.xsd``
     ``tokenCancellationResultsType``). A token that was already
     transmitted to de-duplication, already terminal, unknown, or not
@@ -452,7 +452,7 @@ class CancellationResult:
 
     Attributes:
         requested: The tokens the caller asked to cancel, in order.
-        cancelled: The tokens the registry reports as cancelled.
+        cancelled: The tokens the registry reports as canceled.
         not_cancelled: ``requested`` minus ``cancelled``, in order.
         raw_response: The parsed ``<Response>`` envelope.
     """

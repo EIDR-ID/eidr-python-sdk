@@ -55,7 +55,13 @@ jobs:
       - name: mypy
         run: mypy src/eidr
 
-  # ─── Test matrix: every supported Python on every OS ───
+  # ─── Test matrix: every supported Python on Linux and Windows, and the
+  # newest on macOS ───
+  # macOS runs one job, not four (operator, 2026-12-30). GitHub's macOS
+  # arm64 runners were short of capacity: from 2026-12-28 every run lost
+  # one to four macOS jobs ("not acquired by Runner ... after multiple
+  # attempts"), which failed the run and mailed the maintainer. One job
+  # waits for one machine. Restore all four when the shortage is over.
   # Deliberately NOT `needs: lint`. It used to be, and from 2026-09-13 to
   # 2026-10-14 a mypy failure on main skipped every test job without anyone
   # noticing, which is how a Python 3.11/3.12-only defect shipped in 1.3.0.
@@ -67,7 +73,10 @@ jobs:
       fail-fast: false
       matrix:
         python-version: ["3.11", "3.12", "3.13", "3.14"]
-        os: [ubuntu-latest, macos-latest, windows-latest]
+        os: [ubuntu-latest, windows-latest]
+        include:
+          - os: macos-latest
+            python-version: "3.14"
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0

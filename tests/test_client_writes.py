@@ -755,7 +755,7 @@ class TestRemoveReplaceRelationship:
 
 
 # ─────────────────────────────────────────────────────────────────────────────
-# wait_timeout polling behaviour
+# wait_timeout polling behavior
 # ─────────────────────────────────────────────────────────────────────────────
 
 

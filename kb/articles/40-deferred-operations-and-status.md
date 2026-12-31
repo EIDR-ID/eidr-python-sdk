@@ -90,7 +90,7 @@ numeric code and not by whether a token is present:
 | `duplicate` | yes | `SUCCESS` — de-duplication reached a verdict; the candidate records are on `operation_statuses()[i].duplicates`, each with `score`, `low_threshold`, `high_threshold` |
 | `pending` | no | `PENDING` |
 | `authorization error`, `validation error`, `other error` | yes | `FAILURE` |
-| `rejected` | yes | `FAILURE` — including a write you cancelled with `cancel_tokens()` (`Details` reads `cancelled`) |
+| `rejected` | yes | `FAILURE` — including a write you canceled with `cancel_tokens()` (`Details` reads `cancelled`) |
 | anything else | no | `PENDING` (logged once) |
 
 Before 1.2.0 a `rejected` or `duplicate` operation stayed `PENDING`
@@ -230,7 +230,7 @@ known, the SDK raises `EIDRUncertainWriteError`. Do not blindly retry —
 check registry state first (resolve the record, or look up the status
 token) to see whether the write landed. See [Error Handling](error-handling).
 
-## Cancelling a pending operation
+## Canceling a pending operation
 
 `cancel_tokens()` (SDK 1.2.0) cancels operations that have not yet
 reached de-duplication. It accepts operation tokens, batch tokens,
@@ -243,7 +243,7 @@ print(result.cancelled, result.not_cancelled)
 
 Nothing in `cancelled` means the operation was already past
 de-duplication, already terminal, unknown, or not your party's to
-cancel; the registry does not say which. A cancelled operation then
+cancel; the registry does not say which. A canceled operation then
 reads `rejected` / `cancelled` — a terminal `FAILURE`.
 
 ## Correlating with your own tokens

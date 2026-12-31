@@ -1552,7 +1552,7 @@ def build_find_parties_from_catalog(
 
     Same fields as :func:`build_find_parties_by_name` except no
     ``include_alt_names`` (the catalog already normalizes alternate
-    names). An EMPTY ``party_name`` means the whole catalogue, exactly as
+    names). An EMPTY ``party_name`` means the whole catalog, exactly as
     :func:`build_find_services_from_catalog` documents and the registry
     accepts (python-tools measured both against sandbox2, 2026-09-10);
     the guard that used to raise here made the two catalog builders

@@ -840,7 +840,7 @@ class Client:
 
         POSTs a ``<TokenCancellationRequest>`` to ``/status/`` (the
         ``<Request><Operation>`` wrapper is required; verified on
-        sandbox2 2026-09-07, where cancelling a just-submitted
+        sandbox2 2026-09-07, where canceling a just-submitted
         registration returned ``CancelledTokenCount 1`` and the
         operation then read ``rejected`` / ``cancelled``). Operation,
         batch, and caller-defined user tokens may all be named.
@@ -848,9 +848,9 @@ class Client:
         superparty may cancel any.
 
         The registry answers status 0 whether or not anything was
-        cancelled: a token already transmitted to de-duplication,
+        canceled: a token already transmitted to de-duplication,
         already terminal, unknown, or not the caller's simply does not
-        appear in the cancelled list. Read
+        appear in the ``cancelled`` list. Read
         :attr:`CancellationResult.not_cancelled` for those.
 
         Args:
@@ -858,7 +858,7 @@ class Client:
 
         Returns:
             A :class:`CancellationResult` naming what was and was not
-            cancelled.
+            canceled.
 
         Raises:
             ValueError: ``tokens`` is empty or contains an empty token.
@@ -2806,7 +2806,7 @@ class Client:
         the registry sent instead of a :class:`ContentRecord`.
 
         Use this when the bytes themselves matter. :meth:`modification_base`
-        parses the body and re-serialises it through
+        parses the body and re-serializes it through
         :class:`~eidr.models.content.ContentRecord`, which is
         infoset-faithful but chooses its own namespace prefixes — so a
         tool writing the base to a file for a human to edit gets a

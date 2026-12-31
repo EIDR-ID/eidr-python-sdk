@@ -449,7 +449,7 @@ class TestAsyncTokenResultFailureParity:
 # Terminal-state table (1.2.0) — the async token shares the classifier
 # ─────────────────────────────────────────────────────────────────────────────
 
-# Captured verbatim from sandbox2 (probe run 2026-09-07 12:20): a cancelled
+# Captured verbatim from sandbox2 (probe run 2026-09-07 12:20): a canceled
 # async registration reads "Code 6 rejected / Details cancelled".
 _CANCELLED_OPERATION = (
     f'<Response {NS} version="2.7.1">'

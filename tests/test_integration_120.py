@@ -194,7 +194,7 @@ class TestSandboxBatch:
         # 2026-09-10: the second batch was ACCEPTED and succeeded. So the
         # SDK does not promise uniqueness across requests (only within one
         # request, which it checks itself); this test records the observed
-        # behaviour either way and cleans up whatever was created.
+        # behavior either way and cleans up whatever was created.
         creds = _sandbox_credentials()
         stamp = time.strftime("%Y%m%d%H%M%S")
         token = f"zz-sdk-dup-{stamp}"

@@ -183,7 +183,7 @@ class AsyncToken:
                 timeout elapses. The token's :attr:`status` remains
                 ``PENDING`` and can be polled again later.
             asyncio.CancelledError: If the surrounding task is
-                cancelled during a sleep. Not converted — the caller's
+                canceled during a sleep. Not converted — the caller's
                 cancellation intent should not be swallowed.
 
         Example::

@@ -8,10 +8,10 @@ read the verdict. The verdict is three-way: ``SUCCESS``, ``FAILURE``
 (the registry rejected the operation; ``operation_statuses()`` says
 why), or ``PENDING`` (no verdict yet, poll again later). A
 ``duplicate`` verdict is terminal SUCCESS with the candidate records
-listed; a cancelled operation is terminal FAILURE (``rejected``).
+listed; a canceled operation is terminal FAILURE (``rejected``).
 
 The write is a registration of a throwaway in-development record on
-SANDBOX2, cancelled straight away so nothing is left behind — the
+SANDBOX2, canceled straight away so nothing is left behind — the
 cancellation itself is the terminal verdict we poll for.
 
 Run with::
@@ -89,7 +89,7 @@ def main() -> None:
         # leaves nothing behind. The registry then reports the
         # operation as "rejected" / "cancelled" — a terminal verdict.
         cancelled = client.cancel_tokens([token.value])
-        print(f"Cancelled: {cancelled.cancelled or 'nothing (already past de-duplication)'}")
+        print(f"Canceled: {cancelled.cancelled or 'nothing (already past de-duplication)'}")
 
         # 1. One non-blocking poll.
         print(f"poll() -> {token.poll()}")
@@ -114,7 +114,7 @@ def main() -> None:
         if status is TokenStatus.SUCCESS:
             print(f"Registered as {token.result_id()}")
         elif status is TokenStatus.FAILURE:
-            print("Terminal failure (expected here: the write was cancelled).")
+            print("Terminal failure (expected here: the write was canceled).")
 
         # 4. The raw primitive underneath poll()/wait(): the parsed envelope.
         envelope = client.status_lookup(token.value)

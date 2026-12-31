@@ -12,7 +12,7 @@ passed their submission envelope,
 ``ContentRecord.from_xml()``. It returned a ``ContentRecord``. Every
 field on it was ``None``. Their unit tests against a stub registry
 passed, and the failure surfaced only on the wire, where the write path
-re-serialised the original ``<Message>`` root and refused it:
+re-serialized the original ``<Message>`` root and refused it:
 
     Expected record XML to have root <FullMetadata>,
     <SelfDefinedMetadata>, <ProvenanceMetadata>, or <BaseObjectData>;

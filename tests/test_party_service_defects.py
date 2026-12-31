@@ -3,9 +3,9 @@
 1. ``ContactInfo.from_codec`` only read bare field names; the wire form
    is the MovieLabs namespace (``<md:Name>``), so ``contact_info`` was
    ``None`` for every real party record.
-2. ``service_parent`` only recognised ``Code 4`` as "no parent"; the
+2. ``service_parent`` only recognized ``Code 4`` as "no parent"; the
    registry answers ``Code 18 no parent`` for a root-level service.
-3. ``service_children`` did not recognise ``Code 19 no children`` at all.
+3. ``service_children`` did not recognize ``Code 19 no children`` at all.
 4. The parameter-only party / service writes discarded the response
    body, so a registry rejection (HTTP 200, non-zero ``<Code>``) read as
    success.

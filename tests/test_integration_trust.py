@@ -310,7 +310,7 @@ class TestWhatTheRegistryServes:
 
 class TestCaBundle:
     def test_a_valid_but_wrong_bundle_rejects_the_registry(self, tmp_path: pathlib.Path) -> None:
-        """A ca_bundle is honoured, proved by one that cannot work.
+        """A ca_bundle is honored, proved by one that cannot work.
 
         The bundle holds a real, well-formed CA certificate that is
         simply not eidr.org's issuer (nor any inspecting proxy's), so the failure is a genuine

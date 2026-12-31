@@ -220,7 +220,7 @@ class TestRawXmlVariants:
         assert b"<QueryResults>" not in raw
 
     def test_modification_base_xml_is_not_the_reserialised_record(self, client: Client) -> None:
-        """Why the raw variant exists: the typed one re-serialises.
+        """Why the raw variant exists: the typed one re-serializes.
 
         ``modification_base`` parses and re-emits through
         ``ContentRecord``, which is infoset-faithful but picks its own

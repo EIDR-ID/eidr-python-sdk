@@ -1,7 +1,7 @@
 """Tests for :class:`eidr.client.OperationResult`.
 
 Covers the structured-view factory, the convenience properties, and
-``Token.operation_result()`` polling behaviour.
+``Token.operation_result()`` polling behavior.
 
 **Fixture provenance (audited 2026-09-22).** The
 envelopes below are **assembled**, not captured. They exercise this

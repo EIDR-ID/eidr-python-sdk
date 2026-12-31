@@ -370,7 +370,7 @@ def parse_graph_results(parsed: ParsedResponse) -> GraphResults:
     from eidr.models.content import ContentRecord
 
     def _record(elem: _Element, *, relabel: bool = False) -> ContentRecord:
-        # ContentRecord recognises a handful of wrapper element names,
+        # ContentRecord recognizes a handful of wrapper element names,
         # and SimpleMetadata is the one these carry the shape of. The
         # <SeriesAncestry> children are simpleInfoType too but are
         # named <Origin> / <SeasonBasicData> / ..., so relabel a COPY

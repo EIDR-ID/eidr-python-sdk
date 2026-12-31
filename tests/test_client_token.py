@@ -426,7 +426,7 @@ class TestRejectedWriteIsNotPending:
 
 
 # Captured verbatim from sandbox2 (probe run 2026-09-07 12:20, token
-# 1788808825910002744): an async registration that was cancelled via
+# 1788808825910002744): an async registration that was canceled via
 # TokenCancellationRequest before it reached de-duplication. The type is
 # "rejected" -- no "error" substring -- so the 1.1.x classifier read this
 # as PENDING and Token.wait spun until the caller's timeout.

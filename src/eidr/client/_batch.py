@@ -29,7 +29,7 @@ Operations", and the sandbox2 probe of 2026-09-07):
 5. ``userToken`` on ``<Request>`` and on each ``<Operation>`` are
    caller-defined correlation tokens (see
    :func:`~eidr.client._envelope.validate_user_token`); a user token
-   can be looked up and cancelled like a system token.
+   can be looked up and canceled like a system token.
 6. ``dedupMode`` per operation: ``normal``, ``manual``, ``accept``,
    ``review``; the last two are superparty-only, and all four are
    async-only.
@@ -456,7 +456,7 @@ class BatchToken(Token):
 
     :meth:`wait` (inherited) completes when every operation is terminal
     or the batch is invalid; ``duplicate`` counts as terminal SUCCESS,
-    ``rejected`` (including cancelled) as terminal FAILURE — see
+    ``rejected`` (including canceled writes) as terminal FAILURE — see
     :func:`~eidr.client._token.classify_operation`.
 
     Attributes:
