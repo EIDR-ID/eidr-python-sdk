@@ -111,6 +111,12 @@ remain the registry's job. `mode="create"` additionally requires the
 ID to be absent, and `mode="modify"` requires it to be present. Any
 other `mode` value raises `ValueError`.
 
+A few fields the schema makes optional are reported in
+`report.warnings` when absent, not as errors: `SeriesClass` on a
+Series, `SequenceNumber` on a Season, and `EditClass` on an Edit (SDK
+1.5.0; earlier releases refused records without them). Warnings never
+make the report truthy, and `validate=True` ignores them.
+
 The registry refuses any empty element outright. To see where a record
 has them, `eidr.models.find_empty_tags(record.data)` returns the path of
 each one; `eidr.models.strip_empty_tags(record.data)` removes them in place

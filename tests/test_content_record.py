@@ -462,6 +462,27 @@ class TestRealCorpusAcceptance:
             assert not flagged, f"{rec.id}: {flagged}"
         assert "true" in inclusions
 
+    def test_no_registered_record_misses_a_required_field(
+        self, records: list[ContentRecord]
+    ) -> None:
+        # Every record here is registered, so none can lack a field the
+        # registry requires. Before 1.5.0, 26 were reported as missing
+        # SeriesClass, EditClass, or SequenceNumber, which the schema makes
+        # optional; those are warnings now.
+        missing = [
+            (str(rec.id), e.path)
+            for rec in records
+            for e in rec.validate(mode="modify")
+            if e.code == "content.required_field.missing"
+        ]
+        assert not missing, missing[:5]
+        warned = {w.path for rec in records for w in rec.validate(mode="modify").warnings}
+        assert warned == {
+            "ExtraObjectMetadata/SeriesInfo/SeriesClass",
+            "ExtraObjectMetadata/EditInfo/EditClass",
+            "ExtraObjectMetadata/SeasonInfo/SequenceNumber",
+        }
+
     def test_round_trip_preserves_data(self, records: list[ContentRecord]) -> None:
         """Every record's ContentRecord wrapper must round-trip XML→ContentRecord→XML losslessly.
 

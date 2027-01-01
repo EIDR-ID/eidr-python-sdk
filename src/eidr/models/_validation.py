@@ -26,6 +26,12 @@ Each :class:`ValidationError` carries:
 * an optional ``value`` showing what was found (redacted for
   sensitive fields — never applicable at this layer, but the field is
   kept optional for future-proofing)
+
+A report also carries :attr:`ValidationReport.warnings` (1.5.0): findings
+that do not make a record invalid, such as a field the schema makes
+optional but that registered records usually carry. Warnings never
+count as errors: they do not make the report truthy and
+:meth:`ValidationReport.raise_if_errors` ignores them.
 """
 
 from __future__ import annotations
@@ -123,18 +129,26 @@ class ValidationReport:
     A cap of 1 gives the same fail-fast shape as the registry:
     the first real error, no sentinel.
 
+    :attr:`warnings` (1.5.0) holds findings that do not make the record
+    invalid. They are kept apart from :attr:`errors`: iteration,
+    ``len()``, truthiness, and :meth:`raise_if_errors` see errors only,
+    and ``max_errors`` does not count warnings.
+
     Example::
 
         report = record.validate()
         if report:
             for err in report:
                 print(f"{err.code}: {err.message} at {err.path}")
+        for warning in report.warnings:
+            print(f"warning {warning.code}: {warning.message}")
         report.raise_if_errors()  # no-op if empty, else raises
     """
 
     errors: list[ValidationError] = field(default_factory=list)
     max_errors: int = 50
     truncated: bool = False
+    warnings: list[ValidationError] = field(default_factory=list)
 
     def __post_init__(self) -> None:
         if self.max_errors < 1:
@@ -166,12 +180,29 @@ class ValidationReport:
         """
         self._append(ValidationError(code=code, message=message, path=path, value=value))
 
-    def extend(self, other: ValidationReport) -> None:
-        """Merge another report's errors into this one, honoring max_errors.
+    def add_warning(
+        self,
+        code: str,
+        message: str,
+        *,
+        path: str | None = None,
+        value: Any = None,
+    ) -> None:
+        """Append a warning: a finding that does not make the record invalid.
 
-        Goes through the same truncation rule (and sentinel message) as
-        :meth:`add`, without rebuilding each error.
+        Warnings go to :attr:`warnings`, never to :attr:`errors`, and are
+        not counted against :attr:`max_errors`.
         """
+        self.warnings.append(ValidationError(code=code, message=message, path=path, value=value))
+
+    def extend(self, other: ValidationReport) -> None:
+        """Merge another report's errors and warnings into this one.
+
+        Errors go through the same truncation rule (and sentinel message)
+        as :meth:`add`, without rebuilding each error; warnings are
+        appended as they are.
+        """
+        self.warnings.extend(other.warnings)
         for err in other.errors:
             if self.truncated:
                 return
@@ -243,4 +274,6 @@ class ValidationReport:
         return self.errors[index]
 
     def __repr__(self) -> str:
+        if self.warnings:
+            return f"ValidationReport({len(self.errors)} error(s), {len(self.warnings)} warning(s))"
         return f"ValidationReport({len(self.errors)} error(s))"

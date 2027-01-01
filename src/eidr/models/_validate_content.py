@@ -194,13 +194,23 @@ _NON_INHERITABLE_FOR: dict[CreationType, frozenset[str]] = {}
 # and the codec key is "md:CompilationClass". Until 1.5.0 the bare name was
 # looked up, and every real Compilation failed validation.
 _BLOCK_REQUIREMENTS: dict[str, tuple[str, ...]] = {
-    "SeriesInfo": ("SeriesClass",),
-    "SeasonInfo": ("Parent", "SequenceNumber"),
+    "SeasonInfo": ("Parent",),
     "EpisodeInfo": ("Parent",),
-    "EditInfo": ("Parent", "EditClass", "EditUse"),
+    "EditInfo": ("Parent", "EditUse"),
     "ClipInfo": ("Parent",),
     "ManifestationInfo": ("Parent", "ManifestationClass"),
     "CompilationInfo": ("md:CompilationClass",),
+}
+
+# Block fields the schema makes optional (minOccurs="0" in common.xsd) that
+# releases before 1.5.0 required. A missing one is a warning, not an error:
+# registered records lack them (12 of 14 Series, 13 Edits, and a Season in
+# the captured corpus), and on sandbox2 a Series with no SeriesClass
+# registered (2026-12-31). Operator ruling, 2026-12-31.
+_BLOCK_RECOMMENDATIONS: dict[str, tuple[str, ...]] = {
+    "SeriesInfo": ("SeriesClass",),
+    "SeasonInfo": ("SequenceNumber",),
+    "EditInfo": ("EditClass",),
 }
 
 # Schema cardinality (common.xsd maxOccurs on Credits/Director and Actor)
@@ -467,6 +477,9 @@ def _check_block_required_fields(extra: CodecValue, report: ValidationReport) ->
 
     A field listed with its ``md:`` prefix is also found under its bare
     name, for hand-built records, and is reported by its bare name.
+
+    The optional fields in ``_BLOCK_RECOMMENDATIONS`` are reported as
+    warnings (``content.optional_field.missing``) when absent.
     """
     if not isinstance(extra, dict):
         return
@@ -480,6 +493,17 @@ def _check_block_required_fields(extra: CodecValue, report: ValidationReport) ->
                 report.add(
                     code="content.required_field.missing",
                     message=f"{block_name}/{name} is required",
+                    path=f"ExtraObjectMetadata/{block_name}/{name}",
+                )
+    for block_name, recommended in _BLOCK_RECOMMENDATIONS.items():
+        block = extra.get(block_name)
+        if not isinstance(block, dict):
+            continue
+        for name in recommended:
+            if not _is_structurally_present(block, name):
+                report.add_warning(
+                    code="content.optional_field.missing",
+                    message=f"{block_name}/{name} is absent; the schema makes it optional",
                     path=f"ExtraObjectMetadata/{block_name}/{name}",
                 )
 

@@ -260,20 +260,26 @@ class TestBlockRequiredFields:
             for e in report
         )
 
-    def test_series_requires_series_class(self) -> None:
-        # SeriesInfo present with a different (unrelated) required-optional
-        # field, but no SeriesClass. An empty <SeriesInfo/> would instead
-        # trigger the empty-tag check, which is a separate validation rule.
+    def test_series_without_series_class_is_a_warning(self) -> None:
+        # SeriesInfo present with a different optional field, but no
+        # SeriesClass. An empty <SeriesInfo/> would instead trigger the
+        # empty-tag check, which is a separate validation rule. The schema
+        # makes SeriesClass optional, and a Series without one registers
+        # (sandbox2, 2026-12-31), so since 1.5.0 this is a warning.
         rec = ContentRecord.from_xml(
             _wrap(
                 _minimal_valid_base(),
-                "<SeriesInfo><DateRequired>true</DateRequired></SeriesInfo>",
+                "<SeriesInfo><NumberRequired>false</NumberRequired></SeriesInfo>",
             )
         )
         report = rec.validate()
-        assert any(e.path == "ExtraObjectMetadata/SeriesInfo/SeriesClass" for e in report)
+        assert not any("SeriesClass" in (e.path or "") for e in report)
+        assert [(w.code, w.path) for w in report.warnings] == [
+            ("content.optional_field.missing", "ExtraObjectMetadata/SeriesInfo/SeriesClass")
+        ]
+        report.raise_if_errors()
 
-    def test_edit_requires_edit_class_and_use(self) -> None:
+    def test_edit_requires_edit_use_and_warns_on_edit_class(self) -> None:
         rec = ContentRecord.from_xml(
             _wrap(
                 _minimal_valid_base(),
@@ -282,8 +288,31 @@ class TestBlockRequiredFields:
         )
         report = rec.validate()
         paths = {e.path for e in report}
-        assert "ExtraObjectMetadata/EditInfo/EditClass" in paths
         assert "ExtraObjectMetadata/EditInfo/EditUse" in paths
+        assert "ExtraObjectMetadata/EditInfo/EditClass" not in paths
+        assert [w.path for w in report.warnings] == ["ExtraObjectMetadata/EditInfo/EditClass"]
+
+    def test_season_without_sequence_number_is_a_warning(self) -> None:
+        rec = ContentRecord.from_xml(
+            _wrap(
+                _minimal_valid_base(),
+                f"<SeasonInfo><Parent>{PARENT_ID}</Parent></SeasonInfo>",
+            )
+        )
+        report = rec.validate()
+        assert not any("SeasonInfo" in (e.path or "") for e in report)
+        assert [w.path for w in report.warnings] == [
+            "ExtraObjectMetadata/SeasonInfo/SequenceNumber"
+        ]
+
+    def test_present_optional_fields_give_no_warning(self) -> None:
+        rec = ContentRecord.from_xml(
+            _wrap(
+                _minimal_valid_base(),
+                "<SeriesInfo><SeriesClass>Episodic</SeriesClass></SeriesInfo>",
+            )
+        )
+        assert rec.validate().warnings == []
 
     def test_compilation_requires_compilation_class(self) -> None:
         # CompilationInfo present with other content but missing CompilationClass
@@ -511,3 +540,31 @@ class TestValidationErrorRecord:
         )
         report = ContentRecord.from_xml(xml).validate()
         assert len(report) >= 2  # at minimum, 2 vocabulary errors + missing fields
+
+
+class TestReportWarnings:
+    """``ValidationReport.warnings`` (1.5.0) stays apart from the errors."""
+
+    def test_warnings_do_not_count_as_errors(self) -> None:
+        report = ValidationReport(max_errors=1)
+        report.add_warning("w.one", "first", path="A")
+        report.add_warning("w.two", "second")
+        assert not report
+        assert len(report) == 0
+        assert list(report) == []
+        assert not report.truncated
+        report.raise_if_errors()
+        assert [w.code for w in report.warnings] == ["w.one", "w.two"]
+        assert repr(report) == "ValidationReport(0 error(s), 2 warning(s))"
+
+    def test_extend_carries_warnings(self) -> None:
+        a = ValidationReport()
+        b = ValidationReport()
+        b.add("e.one", "an error")
+        b.add_warning("w.one", "a warning")
+        a.extend(b)
+        assert [e.code for e in a] == ["e.one"]
+        assert [w.code for w in a.warnings] == ["w.one"]
+
+    def test_repr_without_warnings_is_unchanged(self) -> None:
+        assert repr(ValidationReport()) == "ValidationReport(0 error(s))"
