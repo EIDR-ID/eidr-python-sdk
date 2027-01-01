@@ -287,8 +287,9 @@ class ServiceChildrenResults:
     - :attr:`service_id` — the parent Service ID that was queried.
       Echoed back from the request so callers can correlate
       results across multiple concurrent calls.
-    - :attr:`child_ids` — extracted child Service DOIs as strings.
-      Always populated (or empty if the parent has no children).
+    - :attr:`child_ids` — the child Service IDs as strings, in
+      response order, whether the registry sent ID-only entries or
+      full records. Empty only if the parent has no children.
     - :attr:`children` — list of full child Service record XML
       strings (one ``<Service>`` body per child), populated when
       the registry returns full child records. Empty when the
@@ -298,12 +299,16 @@ class ServiceChildrenResults:
     - :attr:`raw_response` — the underlying :class:`ParsedResponse`,
       retained as an escape hatch for advanced inspection.
 
-    Note that the registry's response shape for ``/service/children/``
-    isn't pinned by the published XSD as tightly as the query-result
-    shapes are; this wrapper extracts ``<ID>`` elements (for ID-only
-    responses) and ``<Service>`` elements (for full responses) from
-    anywhere in the envelope, defensively. If the live response
-    shape evolves, ``raw_response`` is the escape hatch.
+    The registry answers ``/service/children/`` with a
+    ``<ServiceQueryResults>`` holding one full ``<Service>`` record per
+    child (captured from sandbox2, 2026-12-31). Before 1.5.0,
+    :attr:`child_ids` was filled only from ID-only entries, so it was
+    empty against the live registry. The response shape isn't pinned by
+    the published XSD as tightly as the query-result shapes are, so this
+    wrapper still extracts ``<ID>`` elements (for ID-only responses) and
+    ``<Service>`` elements (for full responses) from anywhere in the
+    envelope, defensively. If the live response shape evolves,
+    ``raw_response`` is the escape hatch.
     """
 
     service_id: str
@@ -330,10 +335,14 @@ class ServiceChildrenResults:
              child-IDs list;
            - deduplicate the IDs.
 
-        Without a live wire trace pinning the exact container shape
-        for ``/service/children/`` we keep both paths active. If
-        the registry's response evolves, ``raw_response`` is the
-        escape hatch.
+        Each full ``<Service>`` record adds its own ``<ID>`` (its
+        direct child, not any ID nested deeper) to :attr:`child_ids`.
+
+        The live registry sends full records inside
+        ``<ServiceQueryResults>``, which is none of the containers in
+        step 1, so the broad scan does the work. Both paths stay active
+        in case the shape changes. If the registry's response evolves,
+        ``raw_response`` is the escape hatch.
 
         Args:
             response: Parsed registry response from
@@ -365,27 +374,33 @@ class ServiceChildrenResults:
         children: list[str] = []
         parent_id_normalized = service_id.lower()
 
+        def add_id(text: str | None) -> None:
+            if not text or not text.startswith("10.5239/"):
+                return
+            # Skip the parent's own ID — defensive in case the
+            # registry echoes it.
+            if text.lower() == parent_id_normalized:
+                return
+            # Deduplicate.
+            if text in seen_ids:
+                return
+            seen_ids.add(text)
+            child_ids.append(text)
+
         for el in scan_root.iter():
             local_name = etree.QName(el).localname
             if local_name == "ID":
-                # Skip <ID> elements that have a <Service> ancestor.
+                # Skip <ID> elements that have a <Service> ancestor:
+                # a full record's own ID is taken below, with its body.
                 if any(
                     etree.QName(ancestor).localname == "Service" for ancestor in el.iterancestors()
                 ):
                     continue
-                text = _scalar_text(el)
-                if not text or not text.startswith("10.5239/"):
-                    continue
-                # Skip the parent's own ID — defensive in case the
-                # registry echoes it.
-                if text.lower() == parent_id_normalized:
-                    continue
-                # Deduplicate.
-                if text in seen_ids:
-                    continue
-                seen_ids.add(text)
-                child_ids.append(text)
+                add_id(_scalar_text(el))
             elif local_name == "Service":
+                own_id = el.find("eidr:ID", _NS)
+                if own_id is not None:
+                    add_id(_scalar_text(own_id))
                 xml_str = etree.tostring(el, encoding="unicode")
                 assert isinstance(xml_str, str)
                 children.append(xml_str)
@@ -413,11 +428,11 @@ class ServiceChildrenResults:
         return [ServiceRecord.from_xml(xml) for xml in self.children]
 
     def __len__(self) -> int:
-        """Total children — the union of child_ids and children.
+        """Total children.
 
-        Both are populated only if the registry mixes shapes; in
-        practice it's one or the other, so this matches whichever
-        is populated.
+        :attr:`child_ids` holds every child's ID, and :attr:`children`
+        holds the full records when the registry sends them, so the
+        larger of the two is the count.
         """
         return max(len(self.child_ids), len(self.children))
 

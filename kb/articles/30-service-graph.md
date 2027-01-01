@@ -25,7 +25,10 @@ with Client("resolve") as client:
   has none (parent/child is one-to-many: a service has at most one
   parent).
 - `service_children()` returns a `ServiceChildrenResults`. Pass
-  `include_inactive=True` to include services no longer active.
+  `include_inactive=True` to include services no longer active. The
+  registry sends a full record for each child: `child_records` holds
+  them parsed, and `child_ids` their IDs (SDK 1.5.0; before that,
+  `child_ids` was empty).
 
 ## The Video Service hierarchy
 

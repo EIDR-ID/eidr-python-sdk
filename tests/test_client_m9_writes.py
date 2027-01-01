@@ -586,12 +586,12 @@ class TestServiceChildren:
         with make_client(handler) as client:
             result = client.service_children("10.5239/AAAA-BBBB")
 
-        # 0.1.0rc1 (R1#3): when the registry returns full <Service>
-        # bodies, the IDs inside them belong to the records, NOT to
-        # a separate child_ids list. The ID-only list (`child_ids`)
-        # is empty here; the inner IDs are accessible via
-        # `child_records[i].id` after parsing.
-        assert result.child_ids == []
+        # 1.5.0: each full record's own <ID> goes into child_ids, as the
+        # class docstring promises. Until then child_ids was empty for
+        # full records, which is what the live registry sends
+        # (tests/test_service_children_captured.py).
+        assert result.child_ids == ["10.5239/CCCC-1111", "10.5239/CCCC-2222"]
+        assert len(result) == 2
         assert len(result.children) == 2
         records = result.child_records
         assert len(records) == 2
