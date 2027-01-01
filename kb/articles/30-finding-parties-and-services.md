@@ -55,6 +55,24 @@ services = client.find_services("(/Service/ServiceName/DisplayName tv)", page_si
 The grammar is the registry's own (see the Registry Technical
 Overview); the SDK passes the expression through verbatim.
 
+## How service searches match
+
+Measured on sandbox2 in December 2026:
+
+- `find_services_by_name()` matches **any** word of the name, and
+  matches alternate names too: "BBC One" returned 73 services, most of
+  them other BBC channels. To find one service, check the names in the
+  results.
+- `find_services_from_catalog()` behaves as a phrase or prefix match:
+  the same "BBC One" returned 23.
+- In an expression, write an attribute test with no slash before the
+  `@`: `/Service/AlternateID@domain` works, and
+  `/Service/AlternateID/@domain` is refused (status code 7). The
+  registry also refuses `/Service/ServiceName/AlternateName` and
+  `/Service/ServiceName/@abbreviation` with code 7.
+- `(/Service/PrimaryAudioLanguage en-GB)` is a loose match (11,710
+  services on sandbox2), so check each result's language yourself.
+
 ## Catalog lookups
 
 `find_parties_from_catalog()` and `find_services_from_catalog()` search
