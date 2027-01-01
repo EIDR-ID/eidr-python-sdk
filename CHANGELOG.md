@@ -87,6 +87,19 @@ the twelve Compilations in the captured corpus.
   `validate()` used to refuse for these alone now passes. `EditUse` and
   each block's `Parent` stay required.
 
+### Fixed — a batch's `wait()` no longer ends at the first refusal
+
+`BatchToken.wait()` and `AsyncBatchToken.wait()` returned as soon as one
+operation had failed, while others were still pending, and so did
+`operation_results()`, which waits first. `BatchPoll.status` was FAILURE
+and `BatchPoll.terminal` was `True` at the first refusal, against their
+documentation ("every operation has a verdict"). A batch is now PENDING
+while any listed operation is pending, or while fewer operations are
+listed than the token submitted; then FAILURE if any failed, else
+SUCCESS. An invalid batch is FAILURE at once, as before. Single-operation
+tokens are unchanged. Seen on sandbox2: a 100-operation batch returned
+after about three seconds with 1 refused and 99 pending.
+
 ### Fixed — `ServiceChildrenResults.child_ids` is filled from full records
 
 The registry answers `service_children()` with a full `<Service>` record

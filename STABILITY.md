@@ -300,6 +300,13 @@ withdrawal of the DOI kernel view.
   `content.required_field.missing` error. The schema makes all three
   optional, and registered records lack them. A report can only get
   shorter: no record that passed before fails now.
+- **Fixed:** a batch token's `wait()` and `operation_results()` no longer
+  return at the first refused operation while others are pending.
+  `BatchPoll.status` stays PENDING until every operation the token
+  submitted is listed with a verdict, as `BatchPoll.terminal` and
+  `BatchToken` always documented. A caller that polled a batch by hand
+  and stopped at the first FAILURE now sees PENDING until the batch is
+  done; `BatchPoll.operations` still shows each refusal as it happens.
 - **Fixed:** `ServiceChildrenResults.child_ids` holds each child's ID when
   the registry sends full records, as its docstring always said. It was
   empty against the live registry. Extraction from this endpoint remains

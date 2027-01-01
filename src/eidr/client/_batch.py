@@ -312,8 +312,10 @@ class BatchPoll:
             order (submission order in practice). Empty until the batch
             has been queued.
         status: The aggregate verdict — FAILURE if the batch is
-            invalid or any operation failed, PENDING if any operation
-            is still pending (or none are listed yet), else SUCCESS.
+            invalid; otherwise PENDING while any operation is still
+            pending, none are listed yet, or fewer are listed than the
+            token submitted; otherwise FAILURE if any operation failed,
+            else SUCCESS.
         responses: Every page fetched for this poll, first page first.
     """
 
@@ -338,7 +340,14 @@ class BatchPoll:
         return [op.token for op in self.operations if op.token]
 
 
-def _aggregate(pages: list[ParsedResponse]) -> BatchPoll:
+def _aggregate(pages: list[ParsedResponse], *, expected: int = 0) -> BatchPoll:
+    """One :class:`BatchPoll` from every page of a status lookup.
+
+    ``expected`` is the number of operations submitted, when known (a
+    token rebuilt from its string has 0): until that many are listed,
+    the batch is PENDING, as :func:`_absorb` waits for the same count
+    before it caches the operation tokens.
+    """
     batch_status = next((s for s in (extract_batch_status(p) for p in pages) if s), None)
     entries = [
         OperationStatusEntry.from_element(op)
@@ -347,7 +356,11 @@ def _aggregate(pages: list[ParsedResponse]) -> BatchPoll:
     ]
     if batch_status is BatchStatus.INVALID:
         status = TokenStatus.FAILURE
-    elif not entries:
+    elif not entries or len(entries) < expected or any(not entry.terminal for entry in entries):
+        # A batch is done only when every listed operation has a verdict.
+        # classify_entries() puts FAILURE first, which is right for the
+        # final verdict but, before 1.5.0, ended wait() at the first
+        # refusal while other operations were still pending.
         status = TokenStatus.PENDING
     else:
         status = classify_entries(entries, batch_status=batch_status)
@@ -491,7 +504,7 @@ class BatchToken(Token):
             page = parse_response(body, operation=f"status_lookup {self.value} page {page_number}")
             pages.append(page)
             seen += len(page.operation_status_elements())
-        _absorb(self, _aggregate(pages))
+        _absorb(self, _aggregate(pages, expected=self.operation_count))
         return self.status
 
     def batch_poll(self) -> BatchPoll:
@@ -599,7 +612,7 @@ class AsyncBatchToken(AsyncToken):
             page = parse_response(body, operation=f"status_lookup {self.value} page {page_number}")
             pages.append(page)
             seen += len(page.operation_status_elements())
-        _absorb(self, _aggregate(pages))
+        _absorb(self, _aggregate(pages, expected=self.operation_count))
         return self.status
 
     async def batch_poll(self) -> BatchPoll:

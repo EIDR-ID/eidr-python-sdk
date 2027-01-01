@@ -358,7 +358,77 @@ OPS_DONE = [
 ]
 
 
+# One operation already refused while two are still pending: what the
+# registry listed on sandbox2 early in a 100-operation batch (2027-01-01).
+OPS_REFUSED_AND_PENDING = [
+    _op("1788808825910002745", 2, "pending"),
+    _op("1788808825910002746", 2, "pending"),
+    _op("1788808825910002747", 4, "validation error"),
+]
+
+
 class TestPolling:
+    def test_one_refusal_among_pending_keeps_the_batch_pending(self) -> None:
+        # Until 1.5.0 the first refusal made the batch FAILURE, terminal,
+        # so wait() returned with operations still pending.
+        reg = FakeRegistry()
+        reg.batch_pages = [
+            _batch_lookup(2, "batch queued", OPS_REFUSED_AND_PENDING),
+            _batch_lookup(2, "batch queued", OPS_REFUSED_AND_PENDING),
+            _batch_lookup(2, "batch queued", OPS_DONE),
+        ]
+        with make_client(reg) as client:
+            tok = client.register_batch([_record(), _record(), _record()])
+            poll = tok.batch_poll()
+            assert poll.status is TokenStatus.PENDING
+            assert not poll.terminal
+            assert len(poll.pending) == 2
+            assert tok.wait(timeout=5, initial_delay=0.001, max_delay=0.002) is TokenStatus.FAILURE
+        batch = tok.last_batch
+        assert batch is not None and batch.pending == []
+        lookups = [r for r in reg.requests if "/status/token/" in str(r.url)]
+        assert len(lookups) == 3
+
+    def test_async_one_refusal_among_pending_keeps_the_batch_pending(self) -> None:
+        reg = FakeRegistry()
+        reg.batch_pages = [
+            _batch_lookup(2, "batch queued", OPS_REFUSED_AND_PENDING),
+            _batch_lookup(2, "batch queued", OPS_DONE),
+        ]
+
+        async def run() -> tuple[TokenStatus, int]:
+            async with make_async_client(reg) as client:
+                tok = await client.register_batch([_record(), _record(), _record()])
+                status = await tok.wait(timeout=5, initial_delay=0.001, max_delay=0.002)
+                assert tok.last_batch is not None
+                return status, len(tok.last_batch.pending)
+
+        assert asyncio.run(run()) == (TokenStatus.FAILURE, 0)
+
+    def test_batch_is_pending_until_every_submitted_operation_is_listed(self) -> None:
+        # Never seen on the wire; a precaution matching _absorb(), which
+        # caches the operation tokens only once every operation is listed.
+        reg = FakeRegistry()
+        reg.batch_pages = [
+            _batch_lookup(2, "batch queued", OPS_DONE[:2]),
+            _batch_lookup(2, "batch queued", OPS_DONE),
+        ]
+        with make_client(reg) as client:
+            tok = client.register_batch([_record(), _record(), _record()])
+            assert tok.poll() is TokenStatus.PENDING
+            assert tok.poll() is TokenStatus.FAILURE
+
+    def test_rebuilt_token_goes_by_the_listed_operations(self) -> None:
+        # A token rebuilt from its string does not know how many operations
+        # were sent, so the listed ones are all it can go by.
+        reg = FakeRegistry()
+        reg.batch_pages = [_batch_lookup(2, "batch queued", OPS_DONE[:2])]
+        with make_client(reg) as client:
+            tok = BatchToken(value=BATCH_TOKEN)
+            tok.attach(client)
+            assert tok.operation_count == 0
+            assert tok.poll() is TokenStatus.SUCCESS
+
     def test_received_batch_polls_pending_with_no_operations(self) -> None:  # T6
         reg = FakeRegistry()
         with make_client(reg) as client:
