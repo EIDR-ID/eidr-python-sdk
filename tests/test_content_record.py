@@ -446,6 +446,22 @@ class TestRealCorpusAcceptance:
                 mismatches.append((str(rec.id), ct.value, type(block).__name__))
         assert not mismatches, f"Block/type mismatches: {mismatches[:3]}"
 
+    def test_every_compilation_reads_its_class(self, records: list[ContentRecord]) -> None:
+        # md:CompilationClass carries its prefix on the wire. Until 1.5.0 the
+        # bare name was looked up, so every Compilation here read None and
+        # failed validate() for a missing CompilationClass.
+        comps = [r for r in records if r.creation_type == CreationType.Compilation]
+        assert len(comps) == 12
+        inclusions = []
+        for rec in comps:
+            block = rec.creation_block
+            assert isinstance(block, CompilationInfo)
+            assert block.compilation_class, f"No CompilationClass read on {rec.id}"
+            inclusions.append(block.has_other_inclusions)
+            flagged = [e.path for e in rec.validate(mode="modify") if "CompilationClass" in e.path]
+            assert not flagged, f"{rec.id}: {flagged}"
+        assert "true" in inclusions
+
     def test_round_trip_preserves_data(self, records: list[ContentRecord]) -> None:
         """Every record's ContentRecord wrapper must round-trip XML→ContentRecord→XML losslessly.
 

@@ -190,6 +190,9 @@ _NON_INHERITABLE_FOR: dict[CreationType, frozenset[str]] = {}
 # CreationTypes and the block-level required fields specific to each.
 # Reported as paths relative to the block itself (e.g., "SeriesInfo/SeriesClass").
 # ExtraObjectMetadata is NEVER inherited — these are always required directly.
+# CompilationInfo is md:CompObj-type, so its children are MovieLabs elements
+# and the codec key is "md:CompilationClass". Until 1.5.0 the bare name was
+# looked up, and every real Compilation failed validation.
 _BLOCK_REQUIREMENTS: dict[str, tuple[str, ...]] = {
     "SeriesInfo": ("SeriesClass",),
     "SeasonInfo": ("Parent", "SequenceNumber"),
@@ -197,7 +200,7 @@ _BLOCK_REQUIREMENTS: dict[str, tuple[str, ...]] = {
     "EditInfo": ("Parent", "EditClass", "EditUse"),
     "ClipInfo": ("Parent",),
     "ManifestationInfo": ("Parent", "ManifestationClass"),
-    "CompilationInfo": ("CompilationClass",),
+    "CompilationInfo": ("md:CompilationClass",),
 }
 
 # Schema cardinality (common.xsd maxOccurs on Credits/Director and Actor)
@@ -461,6 +464,9 @@ def _check_block_required_fields(extra: CodecValue, report: ValidationReport) ->
     — they are caught by the dedicated empty-tag check, which reports
     them as schema-violating regardless of what their required fields
     would have been.
+
+    A field listed with its ``md:`` prefix is also found under its bare
+    name, for hand-built records, and is reported by its bare name.
     """
     if not isinstance(extra, dict):
         return
@@ -469,11 +475,12 @@ def _check_block_required_fields(extra: CodecValue, report: ValidationReport) ->
         if not isinstance(block, dict):
             continue
         for req in required:
-            if not _is_structurally_present(block, req):
+            name = req.removeprefix("md:")
+            if not (_is_structurally_present(block, req) or _is_structurally_present(block, name)):
                 report.add(
                     code="content.required_field.missing",
-                    message=f"{block_name}/{req} is required",
-                    path=f"ExtraObjectMetadata/{block_name}/{req}",
+                    message=f"{block_name}/{name} is required",
+                    path=f"ExtraObjectMetadata/{block_name}/{name}",
                 )
 
 

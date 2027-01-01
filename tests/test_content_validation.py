@@ -2,10 +2,14 @@
 
 from __future__ import annotations
 
+from pathlib import Path
+
 import pytest
 
 from eidr.errors import EIDRValidationError
-from eidr.models import ContentRecord, ValidationError, ValidationReport
+from eidr.models import CompilationInfo, ContentRecord, ValidationError, ValidationReport
+
+FIXTURES = Path(__file__).parent / "fixtures"
 
 CONTENT_ID = "10.5240/7791-8534-2C23-9030-8610-5"
 PARENT_ID = "10.5240/0000-0000-0000-0000-0000-X"
@@ -293,6 +297,49 @@ class TestBlockRequiredFields:
         )
         report = rec.validate()
         assert any(e.path == "ExtraObjectMetadata/CompilationInfo/CompilationClass" for e in report)
+
+    def test_compilation_class_is_read_with_its_md_prefix(self) -> None:
+        # CompilationInfo is md:CompObj-type, so the wire spelling is
+        # md:CompilationClass. Until 1.5.0 only the bare name was found.
+        rec = ContentRecord.from_xml(
+            _wrap(
+                _minimal_valid_base(),
+                "<CompilationInfo><md:Entry><md:ContentID>"
+                f"{PARENT_ID}</md:ContentID></md:Entry>"
+                "<md:CompilationClass>Series</md:CompilationClass>"
+                "</CompilationInfo>",
+            )
+        )
+        assert not any("CompilationClass" in e.path for e in rec.validate())
+
+
+class TestCapturedCompilation:
+    """A Compilation exactly as the registry returns it.
+
+    ``content_full_compilation.xml`` is the Full view of
+    ``10.5240/611B-88B0-5F59-A7D1-4C72-S``, resolved anonymously on sandbox2
+    on 2026-12-31 and committed byte for byte. Until 1.5.0 the SDK looked
+    for ``CompilationClass`` without its ``md:`` prefix, so this record
+    failed ``validate()`` in create and modify mode, and
+    ``compilation_class`` was None.
+    """
+
+    @pytest.fixture(scope="class")
+    def record(self) -> ContentRecord:
+        return ContentRecord.from_xml((FIXTURES / "content_full_compilation.xml").read_bytes())
+
+    def test_modify_is_clean(self, record: ContentRecord) -> None:
+        assert list(record.validate(mode="modify")) == []
+
+    def test_create_reports_only_the_id(self, record: ContentRecord) -> None:
+        assert [e.code for e in record.validate(mode="create")] == ["content.id.unexpected"]
+
+    def test_accessors_read_the_block(self, record: ContentRecord) -> None:
+        block = record.creation_block
+        assert isinstance(block, CompilationInfo)
+        assert block.compilation_class == "Series"
+        assert block.has_other_inclusions is None
+        assert len(block.entries) == 4
 
 
 # ─────────────────────────────────────────────────────────────────────────────

@@ -64,7 +64,7 @@ from typing import TYPE_CHECKING, Any
 
 from eidr.codecs import json as _json_codec
 from eidr.codecs import xml as _xml_codec
-from eidr.codecs._rules import ATTR_PREFIX, CodecDict
+from eidr.codecs._rules import ATTR_PREFIX, CodecDict, CodecValue
 from eidr.codecs.json import WrapperMode
 from eidr.errors import EIDRClientError, EIDRIDFormatError
 from eidr.models._mddf import MddfMixin
@@ -416,15 +416,26 @@ class ManifestationInfo(_BlockView):
 
 
 class CompilationInfo(_BlockView):
-    """View over a CompilationInfo block (CreationType=Compilation)."""
+    """View over a CompilationInfo block (CreationType=Compilation).
+
+    The block is ``md:CompObj-type``, so its children are MovieLabs
+    elements: the wire spelling is ``md:CompilationClass``. The bare name
+    is accepted for hand-built records. Until 1.5.0 only the bare name was
+    read, so both properties below were ``None`` for every record the
+    registry returned.
+    """
+
+    def _compilation_class(self) -> CodecValue:
+        raw = self._d.get("md:CompilationClass")
+        return raw if raw is not None else self._d.get("CompilationClass")
 
     @property
     def compilation_class(self) -> str | None:
-        return _scalar_text(self._d.get("CompilationClass"))
+        return _scalar_text(self._compilation_class())
 
     @property
     def has_other_inclusions(self) -> str | None:
-        cc = self._d.get("CompilationClass")
+        cc = self._compilation_class()
         if isinstance(cc, dict):
             return _scalar_text(cc.get(f"{ATTR_PREFIX}hasOtherInclusions"))
         return None

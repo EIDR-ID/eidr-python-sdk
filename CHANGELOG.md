@@ -53,6 +53,19 @@ eleven files. The cardinality maps and the typed
 Digital model are unchanged (the model's header records the new manifest
 hash). (Operator rulings, 2026-12-05.)
 
+### Fixed — `CompilationClass` is read with its `md:` prefix
+
+`CompilationInfo` is `md:CompObj-type`, so the registry sends
+`<md:CompilationClass>`, and the codec key is `md:CompilationClass`. The
+SDK looked for `CompilationClass`, so every Compilation the registry
+returned failed `ContentRecord.validate()` in create and modify mode with
+`content.required_field.missing` at
+`ExtraObjectMetadata/CompilationInfo/CompilationClass`, and
+`CompilationInfo.compilation_class` and `has_other_inclusions` were `None`.
+Both spellings are now read, as `ContactInfo` already does; the reported
+path is unchanged. Tested against a Compilation captured from sandbox2 and
+the twelve Compilations in the captured corpus.
+
 ## [1.4.0] — 2026-12-04
 
 ### Changed — `RemoteSchemaSource` reads from `https://schema.eidr.org/` (operator ruling D31)
