@@ -8,7 +8,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 Pre-1.0 releases may introduce breaking changes in any version bump.
 From 1.0.0 onward, the public API stability policy takes effect.
 
-## [Unreleased]
+## [1.5.0] — 2026-12-31
+
+The first release from the public repository,
+https://github.com/EIDR-ID/eidr-python-sdk. The package metadata, the
+README, and the knowledge base point there, and `SECURITY.md` says how to
+report a security problem privately.
 
 ### Added — strict MovieLabs MDDF JSON (operator ruling, 2026-12-05)
 
@@ -65,6 +70,40 @@ returned failed `ContentRecord.validate()` in create and modify mode with
 Both spellings are now read, as `ContactInfo` already does; the reported
 path is unchanged. Tested against a Compilation captured from sandbox2 and
 the twelve Compilations in the captured corpus.
+
+### Changed — `validate()` warns where the schema makes a block field optional (operator ruling, 2026-12-31)
+
+- **`ValidationReport.warnings`** and **`ValidationReport.add_warning()`**
+  are new: findings that do not make a record invalid. Warnings are kept
+  apart from errors: iteration, `len()`, truthiness, `raise_if_errors()`,
+  `validate_strict()`, and `validate=True` on the write methods see errors
+  only, and `max_errors` does not count warnings. `extend()` carries both.
+- A missing `SeriesInfo/SeriesClass`, `SeasonInfo/SequenceNumber`, or
+  `EditInfo/EditClass` is now a warning (`content.optional_field.missing`,
+  same path), no longer a `content.required_field.missing` error. The
+  schema declares all three `minOccurs="0"`; registered records lack them
+  (26 of the 229 in the captured corpus were refused by `validate()`), and
+  a Series with no `SeriesClass` registered on sandbox2. A record that
+  `validate()` used to refuse for these alone now passes. `EditUse` and
+  each block's `Parent` stay required.
+
+### Fixed — `ServiceChildrenResults.child_ids` is filled from full records
+
+The registry answers `service_children()` with a full `<Service>` record
+for each child. `child_ids` was filled only from ID-only entries, so it
+was always empty against the live registry, though its docstring said it
+is always populated. Each full record's own `<ID>` is now added, in
+response order, so `child_ids` and `child_records` agree. Tested against
+a response captured from sandbox2.
+
+### Documentation
+
+- *Finding Parties and Services* gains "How service searches match":
+  name searches match any word and alternate names, catalog searches
+  match a phrase or prefix, and which attribute paths the registry
+  refuses in a query expression (measured on sandbox2).
+- *Registering Content* describes the new warnings; *Navigating the
+  Video Service Graph* says what `child_ids` holds.
 
 ## [1.4.0] — 2026-12-04
 

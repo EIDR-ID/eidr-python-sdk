@@ -38,6 +38,15 @@ a breaking change. See [Error Handling](error-handling).
 
 `CHANGELOG.md` records every release. Recent history:
 
+- **1.5.0** — the first release from the public repository. Strict
+  MovieLabs MDDF JSON: `to_mddf_json()`, `to_mddf_dict()`, and
+  `from_mddf_json()` on the records, and `eidr.codecs.mddf` (see
+  [Access Modes](access-modes-xml-json-objects)). `validate()` reports a
+  missing `SeriesClass`, `SequenceNumber`, or `EditClass` in
+  `report.warnings` instead of as an error, because the schema makes them
+  optional. Fixes: Compilation records validate and `compilation_class`
+  reads the registry's `md:CompilationClass`; `service_children()` fills
+  `child_ids`.
 - **1.4.0** — the `trust` extra: with it installed, the SDK verifies TLS
   with the operating system's trust store by default (`trust="certifi"`
   opts out), and `eidr.trust` covers a program's other HTTPS.
@@ -115,7 +124,8 @@ pending one, or `eidr>=1.2.0` for batch writes, token cancellation,
 and the corrected resolution views, `eidr>=1.3.0` for rooted queries,
 the raw-XML reads, or system trust, `eidr>=1.3.1` on Python 3.11
 or 3.12 if you call `BatchToken.operation_statuses()` before polling,
-or `eidr>=1.4.0` for the `trust` extra and `eidr.trust`.
+`eidr>=1.4.0` for the `trust` extra and `eidr.trust`, or `eidr>=1.5.0`
+for strict MDDF JSON and validation warnings.
 
 ## Related
 

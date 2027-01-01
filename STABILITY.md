@@ -243,15 +243,6 @@ withdrawal of the DOI kernel view.
 - **Removed:** the `docs` optional-dependency extra (it installed only
   Sphinx). pip warns about a missing extra and installs without it.
 
-**Unreleased (after 1.4.0):**
-
-- **Added:** `eidr.codecs.mddf` and the records' `to_mddf_dict`,
-  `to_mddf_json`, and `from_mddf_json`. Additive. Their output follows a
-  draft specification and may change with it (see "Codec layer").
-- **Removed:** four unpublished schema files from the bundled set (see the
-  CHANGELOG); `BundledSchemaSource().read()` on one of their names raises
-  `FileNotFoundError`.
-
 **`1.4.0`:**
 
 - **Changed, typing only (operator ruling D24, 2026-12-04):** annotations
@@ -292,6 +283,33 @@ withdrawal of the DOI kernel view.
 - **Fixed:** `SystemStatus.exceptions` now counts an `<Exception>` that
   has child elements and no text of its own, so `healthy` no longer
   reads `True` for a registry reporting one.
+
+**`1.5.0`:**
+
+- **Added:** `eidr.codecs.mddf` and the records' `to_mddf_dict`,
+  `to_mddf_json`, and `from_mddf_json`. Additive. Their output follows a
+  draft specification and may change with it (see "Codec layer").
+- **Added:** `ValidationReport.warnings` and
+  `ValidationReport.add_warning()`. `warnings` is a new dataclass field
+  with a default, placed last, so existing keyword or positional
+  construction is unaffected. Iteration, `len()`, truthiness, and
+  `raise_if_errors()` still see errors only.
+- **Changed (operator ruling, 2026-12-31):** `validate()` reports a
+  missing `SeriesClass`, `SequenceNumber`, or `EditClass` as a warning
+  (`content.optional_field.missing`) instead of a
+  `content.required_field.missing` error. The schema makes all three
+  optional, and registered records lack them. A report can only get
+  shorter: no record that passed before fails now.
+- **Fixed:** `ServiceChildrenResults.child_ids` holds each child's ID when
+  the registry sends full records, as its docstring always said. It was
+  empty against the live registry. Extraction from this endpoint remains
+  heuristic (see "Heuristic-based behavior").
+- **Fixed:** `CompilationInfo.compilation_class` and
+  `has_other_inclusions` read `md:CompilationClass`, and `validate()`
+  finds it; both had missed every Compilation the registry returned.
+- **Removed:** four unpublished schema files from the bundled set (see the
+  CHANGELOG); `BundledSchemaSource().read()` on one of their names raises
+  `FileNotFoundError`.
 
 ## Public API surface
 
@@ -434,7 +452,7 @@ batch is never split are part of the contract.
   `DeprecationWarning` and is likewise slated for removal in 2.0.
 - `eidr.codecs.mddf` (`xml_to_mddf_dict`, `xml_to_mddf_json`,
   `mddf_json_to_xml`, `SPEC_VERSION`, `MddfProfile`) and the records'
-  `to_mddf_dict` / `to_mddf_json` / `from_mddf_json` (unreleased). Their
+  `to_mddf_dict` / `to_mddf_json` / `from_mddf_json` (1.5.0). Their
   **signatures** are stable. Their **output** follows the MovieLabs MDDF
   JSON Encoding Best Practice as eidr-core's `specs/mddf-json.md` states
   it, at the version in `eidr.codecs.mddf.SPEC_VERSION`. When that version

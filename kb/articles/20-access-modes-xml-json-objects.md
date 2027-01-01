@@ -60,8 +60,7 @@ their namespace prefix (`md:DisplayName`), and an element any bundled
 schema repeats is always a list. Do not hand it to a consumer that
 expects practice-conformant MDDF JSON.
 
-For that, use the strict MDDF methods (**not yet released**; on `main`,
-for the release after 1.4.0):
+For that, use the strict MDDF methods (SDK 1.5.0):
 
 ```python
 js = rec.to_mddf_json()                    # the practice's standalone form

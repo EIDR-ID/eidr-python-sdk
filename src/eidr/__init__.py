@@ -238,7 +238,7 @@ from eidr.models import (
 )
 from eidr.models.ids import EIDRID, IDCategory
 
-__version__ = "1.4.0"
+__version__ = "1.5.0"
 
 if TYPE_CHECKING:
     # The static view of the lazy names below (FCR CM-01). Without it a

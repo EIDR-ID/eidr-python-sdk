@@ -23,6 +23,9 @@ ID registries over the native XML REST API.
   guaranteed to conform to the MDDF JSON Best Practice. Supports
   both infoset round-trip and canonical output (W3C Canonical XML 2.0
   for XML; RFC 8785 JCS for JSON, when ``rfc8785`` is installed).
+- **Strict MDDF JSON** (1.5.0) — `eidr.codecs.mddf` and the records'
+  `to_mddf_json()` / `from_mddf_json()` follow the MovieLabs MDDF JSON
+  Encoding Best Practice (a draft; `SPEC_VERSION` names the version).
 - **Typed records** — `ContentRecord`, `PartyRecord`, `ServiceRecord`
   wrappers over the codec dict, with structured property accessors,
   pre-submission validation per the EIDR submission profile, and a
@@ -468,8 +471,9 @@ with Client(registry, creds) as client:
     client.alias_service("10.5239/AAAA-BBBB", target_id="10.5239/CCCC-DDDD")
     client.delete_service("10.5239/AAAA-BBBB")
 
-    # service_children returns the parsed envelope
-    response = client.service_children("10.5239/AAAA-BBBB")
+    # service_children returns a ServiceChildrenResults
+    children = client.service_children("10.5239/AAAA-BBBB")
+    print(children.child_ids)
 ```
 
 ### Party writes
