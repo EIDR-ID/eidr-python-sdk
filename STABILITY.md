@@ -318,6 +318,13 @@ withdrawal of the DOI kernel view.
   CHANGELOG); `BundledSchemaSource().read()` on one of their names raises
   `FileNotFoundError`.
 
+**Unreleased (after 1.5.0):**
+
+- **Fixed:** `find_empty_tags()` and `strip_empty_tags()` leave an empty
+  `md:InternalTrackReference` alone, so `validate()` no longer flags it and
+  stripping no longer removes it. The registry requires a single empty one
+  on a container track with no reference. Fewer findings, never more.
+
 ## Public API surface
 
 These are the symbols and behaviors that callers can rely on

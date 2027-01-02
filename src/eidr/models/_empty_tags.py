@@ -36,6 +36,15 @@ An element is considered empty when:
 Namespace declarations (``_xmlns`` and ``_xmlns:<prefix>`` keys) are
 preserved as-is on any non-empty element; they are not themselves
 content that keeps an element alive.
+
+One element is exempt (1.5.1): an empty ``md:InternalTrackReference``.
+A container ``Track`` with no track reference must carry a single empty
+one; the registry says so when refusing anything else ("or else there
+must be a single empty InternalTrackReference"), while it refuses other
+empty elements ("Empty tag ... not permitted"). Both answers were
+measured with ``match()`` on sandbox2, 2027-01-01. Neither function
+touches it: removing it would leave the ``Track``, and then the
+``Container``, incomplete, which the schema refuses.
 """
 
 from __future__ import annotations
@@ -55,6 +64,10 @@ class _Empty:
 
 
 _EMPTY = _Empty()
+
+# Element keys that may be empty; see the module docstring. The element
+# occurs only in md:ContainerTrackMetadata-type, so its key alone is enough.
+_EMPTY_ALLOWED = frozenset({"md:InternalTrackReference"})
 
 
 def _is_namespace_key(key: str) -> bool:
@@ -82,7 +95,8 @@ def strip_empty_tags(codec_dict: CodecDict) -> CodecDict:
     "Empty" is defined as: no text, no non-namespace attributes, and
     no non-empty children (after recursive stripping). Whitespace-only
     text is treated as empty. Namespace declarations alone do not
-    count as content.
+    count as content. An empty ``md:InternalTrackReference`` is kept:
+    the registry requires it on a container track with no reference.
 
     Args:
         codec_dict: The codec dict to modify. Modified in place.
@@ -108,7 +122,8 @@ def _strip_dict(d: CodecDict) -> None:
         value = d[key]
         stripped = _strip_value(value)
         if stripped is _EMPTY:
-            del d[key]
+            if key not in _EMPTY_ALLOWED:
+                del d[key]
         else:
             d[key] = stripped
 
@@ -161,7 +176,9 @@ def find_empty_tags(codec_dict: CodecDict, *, path: str = "") -> list[str]:
 
     Returns:
         A list of XPath-like paths; empty iff the record has no
-        empty tags.
+        empty tags. An empty ``md:InternalTrackReference`` is not
+        reported: the registry requires it on a container track with no
+        reference.
     """
     results: list[str] = []
     _walk_empty_dict(codec_dict, path, results)
@@ -170,7 +187,7 @@ def find_empty_tags(codec_dict: CodecDict, *, path: str = "") -> list[str]:
 
 def _walk_empty_dict(d: CodecDict, path: str, results: list[str]) -> None:
     for key, value in d.items():
-        if _is_attr_key(key) or key == TEXT_KEY:
+        if _is_attr_key(key) or key == TEXT_KEY or key in _EMPTY_ALLOWED:
             continue
         child_path = f"{path}/{key}" if path else key
         _walk_empty_value(value, child_path, results)

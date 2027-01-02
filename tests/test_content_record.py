@@ -483,6 +483,16 @@ class TestRealCorpusAcceptance:
             "ExtraObjectMetadata/SeasonInfo/SequenceNumber",
         }
 
+    def test_every_registered_record_validates_clean(self, records: list[ContentRecord]) -> None:
+        # The registry accepted all of these, so validate() should find no
+        # error in any. Before 1.5.1, 14 Manifestations were flagged for the
+        # empty md:InternalTrackReference the registry requires on a
+        # container track with no reference.
+        errors = [
+            (str(rec.id), e.code, e.path) for rec in records for e in rec.validate(mode="modify")
+        ]
+        assert errors == [], errors[:5]
+
     def test_round_trip_preserves_data(self, records: list[ContentRecord]) -> None:
         """Every record's ContentRecord wrapper must round-trip XML→ContentRecord→XML losslessly.
 

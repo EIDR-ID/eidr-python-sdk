@@ -8,6 +8,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 Pre-1.0 releases may introduce breaking changes in any version bump.
 From 1.0.0 onward, the public API stability policy takes effect.
 
+## [Unreleased]
+
+### Fixed — an empty `md:InternalTrackReference` is no longer flagged or stripped
+
+A container `Track` in a Manifestation's `Digital` block needs a track
+reference, and one with none must carry a single empty
+`<md:InternalTrackReference>`: the registry requires it ("or else there
+must be a single empty InternalTrackReference") while it refuses other
+empty elements. `find_empty_tags()` reported it, so `validate()` flagged
+the registered records that carry one, and `strip_empty_tags()` (and
+`strip_empty=True`) removed it, then the emptied `Track`, leaving a
+`Container` the registry refuses as incomplete. Both now leave it alone;
+every other empty element is handled as before. Measured with `match()`
+on sandbox2; tested against a captured record, and every record in the
+captured corpus now validates without error.
+
 ## [1.5.0] — 2026-12-31
 
 The first release from the public repository,

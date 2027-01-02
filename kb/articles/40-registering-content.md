@@ -122,6 +122,12 @@ has them, `eidr.models.find_empty_tags(record.data)` returns the path of
 each one; `eidr.models.strip_empty_tags(record.data)` removes them in place
 (or pass `strip_empty=True` to the write call).
 
+There is one exception. In a Manifestation's `Digital` block, each
+container `Track` needs a track reference, and a track with none must
+carry a single empty `<md:InternalTrackReference>`. The registry requires
+that element and refuses the record without it. From SDK 1.5.1, neither
+function touches it, and `validate()` does not flag it.
+
 ## Prerequisites
 
 - [Credentials and Authentication](credentials-and-auth)

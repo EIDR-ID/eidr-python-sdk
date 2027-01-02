@@ -536,7 +536,9 @@ def _check_empty_tags(record: ContentRecord, report: ValidationReport) -> None:
     An element with no text, no attributes, and no children is a
     schema-validation error. Users who built records programmatically
     should call :func:`~eidr.models.strip_empty_tags` before
-    submission to remove them.
+    submission to remove them. The one exception, an empty
+    ``md:InternalTrackReference``, is left out by
+    :func:`~eidr.models.find_empty_tags` (1.5.1).
     """
     paths = find_empty_tags(record._data)
     for path in paths:

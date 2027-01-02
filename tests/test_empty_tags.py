@@ -13,6 +13,9 @@ fine. Only present-but-empty tags are the schema problem.
 
 from __future__ import annotations
 
+from pathlib import Path
+from typing import Any
+
 from eidr.codecs._rules import ATTR_PREFIX
 from eidr.models import (
     ContentRecord,
@@ -355,3 +358,57 @@ def test_module_all_lists_name_the_public_surface() -> None:
     }
     assert "SUPERPARTY_SUFFIX" in ids.__all__
     assert ids.SUPERPARTY_SUFFIX == "superparty"
+
+
+class TestEmptyInternalTrackReference:
+    """An empty ``md:InternalTrackReference`` is exempt (1.5.1).
+
+    ``fixtures/content_self_cff_manifestation.xml`` is the SelfDefined view
+    of sandbox2 ``10.5240/000A-4EE6-8640-C63D-3737-7``, captured byte for
+    byte on 2027-01-02: a CFF Manifestation whose only container Track holds
+    an empty ``md:InternalTrackReference``. Measured with ``match()`` on
+    sandbox2, 2027-01-01, on this body with its ID removed: accepted as
+    registered; refused with ``InternalTrackReference`` "1" ("...or else
+    there must be a single empty InternalTrackReference"); refused after
+    ``strip_empty_tags()`` (Container incomplete, Track expected); and an
+    empty ``<md:AlternateName>`` refused ("Empty tag ... not permitted").
+    """
+
+    @staticmethod
+    def _record() -> ContentRecord:
+        path = Path(__file__).parent / "fixtures" / "content_self_cff_manifestation.xml"
+        return ContentRecord.from_xml(path.read_bytes())
+
+    @staticmethod
+    def _container(rec: ContentRecord) -> dict[str, Any]:
+        root = rec.data["SelfDefinedMetadata"]
+        container = root["ExtraObjectMetadata"]["ManifestationInfo"]["Digital"]["Container"]
+        return container[0] if isinstance(container, list) else container
+
+    def test_not_reported(self) -> None:
+        assert find_empty_tags(self._record().data) == []
+
+    def test_not_stripped(self) -> None:
+        rec = self._record()
+        before = rec.to_xml()
+        strip_empty_tags(rec.data)
+        assert "md:Track" in self._container(rec)
+        assert rec.to_xml() == before
+        assert b"<md:InternalTrackReference" in rec.to_xml()
+
+    def test_validate_does_not_flag_it(self) -> None:
+        report = self._record().validate()
+        assert not [e for e in report if e.code == "content.empty_tag.forbidden"]
+
+    def test_other_empty_elements_are_still_caught(self) -> None:
+        # The control: the registry refused an empty <md:AlternateName>.
+        rec = self._record()
+        orgs = rec.data["SelfDefinedMetadata"]["BaseObjectData"]["AssociatedOrg"]
+        warner = next(o for o in orgs if "md:AlternateName" in o)
+        warner["md:AlternateName"] = [""]
+        assert find_empty_tags(rec.data) == [
+            "SelfDefinedMetadata/BaseObjectData/AssociatedOrg[1]/md:AlternateName[0]"
+        ]
+        strip_empty_tags(rec.data)
+        assert "md:AlternateName" not in warner
+        assert "md:Track" in self._container(rec)
